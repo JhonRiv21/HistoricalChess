@@ -303,6 +303,19 @@
     "steinitz-1896",
     "lasker-1908"
   ],
+  "cover": [
+    {
+      "photo": "lasker-steinitz-1894-philadelphia",
+      "focus": "0% 30%",
+      "zoom": {
+        "scale": 2,
+        "origin": "37% 22%"
+      }
+    },
+    {
+      "photo": "steinitz-1896"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "UyV6jx6NlZU",

@@ -85,7 +85,7 @@ const tableGames = d.games;
     {!pair && d.games.length > 0 && (
       <section class="section">
         <h2 class="section-title">{t(lang, 'kind.tournament')}</h2>
-        <div class="games-wrap">
+        <div class="games-wrap" tabindex="0" data-scroll-handoff>
           <table class="games-table">
             <tbody>{standings(d).map((row, i) => <tr><td class="num">{i + 1}</td><td>{row.player.name}</td><td class="num">{row.points}</td></tr>)}</tbody>
           </table>
@@ -129,7 +129,7 @@ const tableGames = d.games;
     {tableGames.length > 0 && (
       <section class="section">
         <h2 class="section-title">{t(lang, 'match.games')}</h2>
-        <div class="games-wrap">
+        <div class="games-wrap" tabindex="0" data-scroll-handoff>
           <table class="games-table">
             <thead><tr>
               <th scope="col" class="num">#</th><th scope="col">{t(lang, 'match.white')}</th><th scope="col">{t(lang, 'match.black')}</th>
@@ -184,3 +184,6 @@ const tableGames = d.games;
     </section>
   </div>
 </BaseLayout>
+<script>
+  import '../../../lib/scroll-handoff';
+</script>

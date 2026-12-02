@@ -233,6 +233,14 @@
     "carlsen-tata-2013",
     "anand-2013"
   ],
+  "cover": [
+    {
+      "photo": "anand-2013"
+    },
+    {
+      "photo": "carlsen-tata-2013"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "fUwOfGlz8-Q",

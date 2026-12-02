@@ -363,6 +363,16 @@
     "smyslov-1956",
     "botvinnik-euwe-1962-schiphol"
   ],
+  "cover": [
+    {
+      "photo": "botvinnik-smyslov-1957",
+      "focus": "96% 50%"
+    },
+    {
+      "photo": "botvinnik-smyslov-1957",
+      "focus": "3% 50%"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "x0uPvbk9m3k",

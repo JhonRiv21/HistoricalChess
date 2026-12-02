@@ -344,6 +344,11 @@
     "anand-1992",
     "kasparov-1993"
   ],
+  "cover": [
+    {
+      "photo": "kasparov-anand-1995"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "-EuFOM0s4MI",

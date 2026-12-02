@@ -376,6 +376,14 @@
     "petrosian-1973-ibm",
     "spassky-1973"
   ],
+  "cover": [
+    {
+      "photo": "petrosian-1971-hoogovens"
+    },
+    {
+      "photo": "spassky-larsen-1970"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "sVl9-4iV-Ug",

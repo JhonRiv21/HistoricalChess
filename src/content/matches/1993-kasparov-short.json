@@ -352,6 +352,15 @@
     "short-timman-1989",
     "short-1986"
   ],
+  "cover": [
+    {
+      "photo": "kasparov-1993"
+    },
+    {
+      "photo": "short-timman-1989",
+      "focus": "72% 40%"
+    }
+  ],
   "videos": [],
   "sources": [
     {

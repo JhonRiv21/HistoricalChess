@@ -290,6 +290,14 @@
     "ding-2024",
     "wcc-2023-ding"
   ],
+  "cover": [
+    {
+      "photo": "ding-2024"
+    },
+    {
+      "photo": "gukesh-2024"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "wWkhcOOKC70",

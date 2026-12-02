@@ -1,0 +1,23 @@
+---
+// A title match as a picture card: the match photo, or both players at that age split down the middle.
+import type { matchCard } from '../lib/match-cards';
+
+interface Props { card: Awaited<ReturnType<typeof matchCard>> }
+const { card } = Astro.props;
+---
+
+<a class="match-card" href={card.href}>
+  <span class:list={['match-card-media', { 'is-split': card.cover.length > 1, 'is-empty': !card.cover.length }]}>
+    {!card.cover.length && card.names.map((name) => <span class="match-card-name">{name}</span>)}
+    {card.cover.map((img) => (
+      <span class="match-card-frame">
+        <img src={img.src} srcset={img.srcset} sizes={card.cover.length > 1 ? '(max-width: 600px) 60vw, 240px' : '(max-width: 600px) 90vw, 320px'} alt="" style={`object-position:${img.focus}${img.zoom ? `;--zoom:${img.zoom.scale};transform-origin:${img.zoom.origin}` : ''}`} loading="lazy" decoding="async" />
+      </span>
+    ))}
+  </span>
+  <span class="match-card-text">
+    <span class="match-card-year">{card.year}</span>
+    <strong class="match-card-title">{card.title}</strong>
+    <span class="match-card-result">{card.result}</span>
+  </span>
+</a>

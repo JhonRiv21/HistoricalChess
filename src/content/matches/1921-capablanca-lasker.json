@@ -298,6 +298,14 @@
     "lasker-1921-rol",
     "capablanca-derujinsky-1922"
   ],
+  "cover": [
+    {
+      "photo": "lasker-1921-rol"
+    },
+    {
+      "photo": "capablanca-1921-rol"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "6ZGmJklWhso",

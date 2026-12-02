@@ -257,6 +257,11 @@
     "anand-2008",
     "kramnik-2008"
   ],
+  "cover": [
+    {
+      "photo": "anand-kramnik-2008"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "xSXXoOxmV58",

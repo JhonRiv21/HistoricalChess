@@ -364,6 +364,14 @@
     "steinitz-1883",
     "zukertort-portrait"
   ],
+  "cover": [
+    {
+      "photo": "steinitz-1883"
+    },
+    {
+      "photo": "zukertort-1888-iln"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "iFCFwkqjDOc",

@@ -343,6 +343,16 @@
     "tal-1964",
     "botvinnik-euwe-1962-schiphol"
   ],
+  "cover": [
+    {
+      "photo": "botvinnik-tal-1960",
+      "focus": "100% 40%"
+    },
+    {
+      "photo": "botvinnik-tal-1960",
+      "focus": "5% 40%"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "wTK4iA0l5pw",

@@ -373,6 +373,14 @@
     "fischer-1971",
     "spassky-1973"
   ],
+  "cover": [
+    {
+      "photo": "spassky-1973"
+    },
+    {
+      "photo": "fischer-1972"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "o-bUPCvigKg",

@@ -344,6 +344,14 @@
     "topalov-2007",
     "kramnik-anand-2004"
   ],
+  "cover": [
+    {
+      "photo": "topalov-2005"
+    },
+    {
+      "photo": "kramnik-2006"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "ap77WvxkotY",

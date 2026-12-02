@@ -4,7 +4,9 @@ import { Picture } from 'astro:assets';
 import { getEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { championUrl, championsUrl, hasMemorialAnalysis, memorialGameUrl, resultText, type Champion } from '../../lib/champions';
-import { getMatches, matchUrl, photoAsset } from '../../lib/content';
+import { getMatches, photoAsset } from '../../lib/content';
+import { matchCard } from '../../lib/match-cards';
+import MatchCard from '../MatchCard.astro';
 import { pick, t, type Lang } from '../../i18n/ui';
 
 interface Props { lang: Lang; champion: Champion }
@@ -12,7 +14,7 @@ const { lang, champion } = Astro.props;
 const d = champion.data;
 const other: Lang = lang === 'es' ? 'en' : 'es';
 const photo = await getEntry(d.photo);
-const titleMatches = (await getMatches()).filter((m) => d.matches.includes(m.id));
+const titleMatches = await Promise.all((await getMatches()).filter((m) => d.matches.includes(m.id)).map((m) => matchCard(m, lang)));
 const lifespan = d.died ? `${d.born.slice(0, 4)}–${d.died.slice(0, 4)}` : `${t(lang, 'memorial.born')} ${d.born.slice(0, 4)}`;
 ---
 
@@ -52,7 +54,7 @@ const lifespan = d.died ? `${d.born.slice(0, 4)}–${d.died.slice(0, 4)}` : `${t
       <section class="section">
         <h2 class="section-title">{t(lang, 'memorial.titleMatches')}</h2>
         <ul class="match-links">
-          {titleMatches.map((m) => <li><a class="btn" href={matchUrl(lang, m.id)}>{m.data.year}: {m.data.players.map((p) => p.short).join(' – ')}</a></li>)}
+          {titleMatches.map((card) => <li><MatchCard {card} /></li>)}
         </ul>
       </section>
     )}

@@ -352,6 +352,15 @@
     "petrosian-1962",
     "botvinnik-euwe-1962-schiphol"
   ],
+  "cover": [
+    {
+      "photo": "botvinnik-tal-1960",
+      "focus": "5% 40%"
+    },
+    {
+      "photo": "petrosian-1962"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "Pu4b77EMTj0",

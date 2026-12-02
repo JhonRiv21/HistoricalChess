@@ -376,6 +376,14 @@
     "karpov-korchnoi-1987",
     "kasparov-timman-karpov-1988"
   ],
+  "cover": [
+    {
+      "photo": "kasparov-1988-optiebeurs"
+    },
+    {
+      "photo": "karpov-1986-interpolis"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "sW6lRpAcN-w",

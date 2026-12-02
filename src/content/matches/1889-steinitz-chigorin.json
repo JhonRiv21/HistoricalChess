@@ -324,6 +324,19 @@
     "steinitz-1883",
     "steinitz-1896"
   ],
+  "cover": [
+    {
+      "photo": "steinitz-1892"
+    },
+    {
+      "photo": "chigorin-ascharin-1892",
+      "zoom": {
+        "scale": 1.8,
+        "origin": "23% 25%"
+      },
+      "focus": "0% 0%"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "3GHDikzFFFk",

@@ -385,6 +385,14 @@
     "kasparov-1985",
     "karpov-1986-interpolis"
   ],
+  "cover": [
+    {
+      "photo": "kasparov-1985"
+    },
+    {
+      "photo": "karpov-1986-interpolis"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "vsH4bSwiwnY",

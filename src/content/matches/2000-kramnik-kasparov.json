@@ -299,6 +299,16 @@
     "anand-kasparov-2000",
     "kasparov-linares-2005"
   ],
+  "cover": [
+    {
+      "photo": "anand-kasparov-2000",
+      "focus": "100% 30%"
+    },
+    {
+      "photo": "kasparov-kramnik-2001",
+      "focus": "100% 40%"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "fr3PtIuPlQY",

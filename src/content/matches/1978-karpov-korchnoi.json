@@ -468,6 +468,14 @@
     "karpov-kavalek-1979",
     "korchnoi-1981-meran"
   ],
+  "cover": [
+    {
+      "photo": "karpov-1979"
+    },
+    {
+      "photo": "korchnoi-1976"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "ZH1UzXl7YNE",

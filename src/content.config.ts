@@ -68,6 +68,13 @@ const matches = defineCollection({
     moments: z.array(moment).default([]),
     facts: z.array(z.object({ text: localized, source })).default([]),
     photos: z.array(reference('photos')).default([]),
+    // Card image: one photo of the match itself, or one portrait per player from those years (split in two).
+    // `zoom` closes in on one face when the photo shows more than that player (scale and CSS transform-origin).
+    cover: z.array(z.object({
+      photo: reference('photos'),
+      focus: z.string().optional(),
+      zoom: z.object({ scale: z.number().min(1).max(3), origin: z.string() }).optional(),
+    })).min(1).max(2).optional(),
     videos: z.array(video).default([]),
     sources: z.array(source).min(1),
   }),

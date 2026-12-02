@@ -41,6 +41,10 @@ const ui = {
   'timeline.label': { es: 'Línea de tiempo de los campeonatos, desplazable', en: 'Scrollable championship timeline' },
   'timeline.beats': { es: 'vence a', en: 'beats' },
   'timeline.rapid': { es: 'rápidas', en: 'rapid' },
+  'timeline.winsTournament': { es: 'gana el torneo', en: 'wins the tournament' },
+  'timeline.gap': { es: '{n} años sin match', en: '{n} years without a match' },
+  'timeline.prev': { es: 'Ver campeonatos anteriores', en: 'Show earlier championships' },
+  'timeline.next': { es: 'Ver campeonatos posteriores', en: 'Show later championships' },
   'kind.tournament': { es: 'Torneo', en: 'Tournament' },
   'kind.forfeit': { es: 'Sin match', en: 'No match' },
   'kind.knockout': { es: 'Eliminatorio', en: 'Knockout' },
@@ -62,6 +66,7 @@ const ui = {
   'match.sources': { es: 'Fuentes', en: 'Sources' },
   'match.tiebreak': { es: 'Desempate', en: 'Tiebreak' },
   'match.rapidGame': { es: 'Rápida {n} de desempate', en: 'Rapid tiebreak game {n}' },
+  'card.tiebreak': { es: 'y {score} en rápidas', en: 'then {score} in rapid' },
   'match.tiebreakTitle': { es: 'Desempate en partidas rápidas', en: 'Rapid tiebreak' },
   'match.tiebreakNote': {
     es: 'Las partidas clásicas terminaron empatadas, así que el título se decidió en partidas rápidas, con mucho menos tiempo en el reloj.',

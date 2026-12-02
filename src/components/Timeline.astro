@@ -1,5 +1,6 @@
 ---
-// Horizontal rail of every championship, grouped by era. Pure HTML: no JavaScript needed.
+// Every championship on one horizontal time axis, grouped by era. Each match is a dot on the axis with its
+// card hanging below; long pauses between matches get more room and a note. Arrows scroll the rail.
 import { matchUrl, playerOf, type Match } from '../lib/content';
 import { scoreLine } from '../lib/format';
 import { pick, t, type Lang } from '../i18n/ui';
@@ -10,53 +11,104 @@ const { lang, matches } = Astro.props;
 const ERAS = ['classic', 'fide', 'split', 'unified'] as const;
 const KIND_TAG = { tournament: 'kind.tournament', forfeit: 'kind.forfeit', knockout: 'kind.knockout', upcoming: 'kind.upcoming' } as const;
 const TITLE_TAG = { pca: 'title.pca', fide: 'title.fide', classical: 'title.classical' } as const;
+// Pauses of this many years or more get a note on the axis.
+const LONG_GAP = 6;
 
-function card(match: Match) {
+function card(match: Match, index: number, all: Match[]) {
   const d = match.data;
   const winner = playerOf(d, d.winner);
   const loser = d.kind === 'match' && winner ? d.players.find((p) => p.id !== winner.id) : undefined;
   const [first, second] = winner && loser ? [winner, loser] : d.players;
   const score = d.score && first && second && d.kind === 'match' ? scoreLine(d.score[first.id] ?? 0, d.score[second.id] ?? 0) : null;
   const tiebreak = d.tiebreak && first && second ? scoreLine(d.tiebreak[first.id] ?? 0, d.tiebreak[second.id] ?? 0) : null;
+  const previous = all[index - 1]?.data.year;
+  const gap = previous ? d.year - previous : 0;
   return {
     id: match.id,
     year: d.year,
+    gap,
+    gapNote: gap >= LONG_GAP ? t(lang, 'timeline.gap').replace('{n}', String(gap)) : null,
     href: matchUrl(lang, match.id),
     title: d.title !== 'undisputed' ? t(lang, TITLE_TAG[d.title]) : null,
-    winner: winner && loser ? winner.short : null,
-    loser: loser?.short ?? null,
+    winner: winner && (loser || d.kind === 'tournament' || d.kind === 'knockout') ? winner.short : null,
+    // Who lost the match, or what the winner did in a tournament.
+    against: loser ? `${t(lang, 'timeline.beats')} ${loser.short}` : t(lang, 'timeline.winsTournament'),
     names: d.players.slice(0, 2).map((p) => p.short).join(' – '),
-    score: score && tiebreak ? `${score}, ${t(lang, 'timeline.rapid')} ${tiebreak}` : score,
+    score,
+    rapid: score && tiebreak ? `${t(lang, 'timeline.rapid')} ${tiebreak}` : null,
     site: pick(d.site, lang),
-    note: d.note ? pick(d.note, lang) : null,
     tag: d.kind !== 'match' ? t(lang, KIND_TAG[d.kind]) : null,
     upcoming: d.kind === 'upcoming',
   };
 }
+
+const cards = matches.map(card);
+const eras = ERAS.map((era) => {
+  const list = cards.filter((_, i) => matches[i]!.data.era === era);
+  return { era, list, span: list.length ? `${list[0]!.year}–${list.at(-1)!.year}` : '' };
+}).filter((e) => e.list.length);
 ---
 
-<div class="timeline">
-  <ol class="tl-rail" tabindex="0" aria-label={t(lang, 'timeline.label')}>
-    {ERAS.map((era) => (
-      <li class={`tl-era era-${era}`}>
-        <h3 class="tl-era-title">{t(lang, `era.${era}`)}</h3>
-        <ol class="tl-cards">
-          {matches.filter((m) => m.data.era === era).map(card).map((c) => (
-            <li id={`y-${c.id}`}>
-              <a class:list={['tl-card', { 'has-page': c.upcoming }]} href={c.href}>
-                <span class="tl-year">{c.year}</span>
-                {c.title && <span class="tl-line">{c.title}</span>}
-                <span class="tl-players">
-                  {c.winner ? <><strong>{c.winner}</strong><span class="vs"> {t(lang, 'timeline.beats')} {c.loser}</span></> : <strong>{c.names}</strong>}
-                </span>
-                {c.score && <span class="tl-score">{c.score}</span>}
-                <span class="tl-site">{c.site}</span>
-                {c.tag && <span class:list={['tl-tag', { 'tag-upcoming': c.upcoming }]}>{c.tag}</span>}
-              </a>
-            </li>
-          ))}
-        </ol>
-      </li>
-    ))}
-  </ol>
+<div class="timeline" data-timeline>
+  <div class="tl-scroller" data-tl-scroller tabindex="0" role="region" aria-label={t(lang, 'timeline.label')}>
+    <ol class="tl-track">
+      {eras.map(({ era, list, span }) => (
+        <li class={`tl-era era-${era}`}>
+          <h3 class="tl-era-title">{t(lang, `era.${era}`)} <span class="tl-era-span">{span}</span></h3>
+          <ol class="tl-items">
+            {list.map((c) => (
+              <li class:list={['tl-item', { 'is-upcoming': c.upcoming }]} id={`y-${c.id}`} style={`--gap:${Math.min(c.gap, 12)}`}>
+                {c.gapNote && <span class="tl-gap">{c.gapNote}</span>}
+                <a class="tl-link" href={c.href}>
+                  <span class="tl-year">{c.year}</span>
+                  <span class="tl-node" aria-hidden="true"></span>
+                  <span class="tl-card">
+                    {c.title && <span class="tl-line">{c.title}</span>}
+                    <span class="tl-players">
+                      {c.winner ? <><strong>{c.winner}</strong><span class="vs"> {c.against}</span></> : <strong>{c.names}</strong>}
+                    </span>
+                    {c.score && <span class="tl-score">{c.score}{c.rapid && <span class="tl-rapid">, {c.rapid}</span>}</span>}
+                    <span class="tl-site">{c.site}</span>
+                    {c.tag && <span class:list={['tl-tag', { 'tag-upcoming': c.upcoming }]}>{c.tag}</span>}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </li>
+      ))}
+    </ol>
+  </div>
+  <div class="tl-nav">
+    <button type="button" class="ctrl" data-tl-step="-1" aria-label={t(lang, 'timeline.prev')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-7 6 7 6" /></svg></button>
+    <button type="button" class="ctrl" data-tl-step="1" aria-label={t(lang, 'timeline.next')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l7 6-7 6" /></svg></button>
+  </div>
 </div>
+
+<script>
+  // Arrow buttons scroll by most of a screen; they switch off at either end, and the edges fade only
+  // where there is more to see. Runs on every page load because the router swaps the page in place.
+  function setup() {
+    for (const root of document.querySelectorAll<HTMLElement>('[data-timeline]')) {
+      const scroller = root.querySelector<HTMLElement>('[data-tl-scroller]')!;
+      const buttons = root.querySelectorAll<HTMLButtonElement>('[data-tl-step]');
+      const update = () => {
+        const max = scroller.scrollWidth - scroller.clientWidth - 2;
+        root.dataset.start = String(scroller.scrollLeft <= 2);
+        root.dataset.end = String(scroller.scrollLeft >= max);
+        buttons[0]!.disabled = scroller.scrollLeft <= 2;
+        buttons[1]!.disabled = scroller.scrollLeft >= max;
+      };
+      for (const button of buttons) {
+        button.addEventListener('click', () => {
+          const reduced = document.documentElement.dataset.motion === 'reduced' || matchMedia('(prefers-reduced-motion: reduce)').matches;
+          scroller.scrollBy({ left: Number(button.dataset.tlStep) * scroller.clientWidth * 0.8, behavior: reduced ? 'auto' : 'smooth' });
+        });
+      }
+      scroller.addEventListener('scroll', update, { passive: true });
+      new ResizeObserver(update).observe(scroller);
+      update();
+    }
+  }
+  document.addEventListener('astro:page-load', setup);
+</script>

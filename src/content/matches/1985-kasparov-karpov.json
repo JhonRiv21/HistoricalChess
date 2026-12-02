@@ -386,6 +386,14 @@
     "karpov-1986-interpolis",
     "kasparov-timman-karpov-1988"
   ],
+  "cover": [
+    {
+      "photo": "karpov-1986-interpolis"
+    },
+    {
+      "photo": "kasparov-1985"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "_FNhqKtDtLw",

@@ -132,6 +132,19 @@
     "karpov-1993",
     "anand-1992"
   ],
+  "cover": [
+    {
+      "photo": "karpov-1993",
+      "zoom": {
+        "scale": 1.6,
+        "origin": "50% 36%"
+      },
+      "focus": "50% 40%"
+    },
+    {
+      "photo": "anand-1997-dortmund"
+    }
+  ],
   "videos": [],
   "sources": [
     {

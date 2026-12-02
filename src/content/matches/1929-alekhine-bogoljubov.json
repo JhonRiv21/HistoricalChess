@@ -422,6 +422,15 @@
     "alekhine-colle-1925",
     "alekhine-1924-bain"
   ],
+  "cover": [
+    {
+      "photo": "alekhine-1928-rol"
+    },
+    {
+      "photo": "euwe-bogoljubov-1928",
+      "focus": "100% 30%"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "hsXwSWYIiU0",

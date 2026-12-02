@@ -419,6 +419,15 @@
     "euwe-bogoljubov-1928",
     "alekhine-1924-bain"
   ],
+  "cover": [
+    {
+      "photo": "alekhine-1932-pasadena"
+    },
+    {
+      "photo": "euwe-bogoljubov-1928",
+      "focus": "100% 30%"
+    }
+  ],
   "videos": [],
   "sources": [
     {

@@ -73,10 +73,13 @@ const copy = {
       <p>{copy.games}</p>
       <h2>{copy.photosTitle}</h2>
       <p>{copy.photosIntro}</p>
-      <ul class="credits-list">
-        {photos.map((p) => <li>{pick(p.data.caption, lang)} {credit(p)}. <a href={p.data.sourceUrl} target="_blank" rel="noopener">Commons</a></li>)}
+      <ul class="credits-list photo-credits-box" tabindex="0" data-scroll-handoff>
+        {photos.map((p) => <li>{pick(p.data.caption, lang)} <span class="photo-credit-source">{credit(p)}. <a href={p.data.sourceUrl} target="_blank" rel="noopener">Commons</a></span></li>)}
       </ul>
       <p>{t(lang, 'footer.credits')}</p>
     </article>
   </div>
 </BaseLayout>
+<script>
+  import '../lib/scroll-handoff';
+</script>

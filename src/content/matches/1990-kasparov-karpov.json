@@ -387,6 +387,14 @@
     "karpov-1993",
     "kasparov-1993"
   ],
+  "cover": [
+    {
+      "photo": "kasparov-1993"
+    },
+    {
+      "photo": "karpov-1993"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "4b_8Or7m4MQ",

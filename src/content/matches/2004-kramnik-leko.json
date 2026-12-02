@@ -280,6 +280,16 @@
     "leko-2008",
     "kramnik-2006"
   ],
+  "cover": [
+    {
+      "photo": "kramnik-anand-2004",
+      "focus": "4% 30%"
+    },
+    {
+      "photo": "leko-topalov-2002",
+      "focus": "16% 40%"
+    }
+  ],
   "videos": [
     {
       "youtubeId": "v26xeF4_eKk",
