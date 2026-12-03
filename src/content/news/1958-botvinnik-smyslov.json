@@ -1,0 +1,38 @@
+{
+  "match": "1958-botvinnik-smyslov",
+  "champions": [
+    "botvinnik",
+    "smyslov"
+  ],
+  "photo": "botvinnik-euwe-1962-schiphol",
+  "title": {
+    "es": "Smyslov ganó más partidas, Botvinnik se quedó con la corona",
+    "en": "Smyslov won more games, Botvinnik kept the crown"
+  },
+  "lead": {
+    "es": "En tres matches, Smyslov le ganó 18 partidas a Botvinnik y perdió 17. Fue campeón solo un año.",
+    "en": "Over three matches, Smyslov beat Botvinnik 18 times and lost 17. He was champion for just one year."
+  },
+  "body": {
+    "es": [
+      "La cuenta parece un error, pero es exacta: 18 victorias de Smyslov, 17 de Botvinnik y 34 tablas entre 1954, 1957 y 1958. El empate de 1954 y el derecho a revancha hicieron el resto.",
+      "En 1958, Smyslov jugó enfermo y pasó una neumonía durante el match. Lo contó después, pero también reconoció que Botvinnik se había preparado a fondo.",
+      "El premio para el ganador eran 5.000 rublos. En la URSS, el regreso del viejo campeón se leyó como símbolo de la edad de oro de su ajedrez."
+    ],
+    "en": [
+      "The count looks like a mistake, but it is exact: 18 wins for Smyslov, 17 for Botvinnik and 34 draws across 1954, 1957 and 1958. The tie of 1954 and the right to a rematch did the rest.",
+      "In 1958 Smyslov played while ill and went through pneumonia during the match. He said so later, but also admitted that Botvinnik had prepared thoroughly.",
+      "The winner’s prize was 5,000 roubles. In the USSR, the old champion’s return was read as a symbol of the golden age of its chess."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1958",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1958"
+    },
+    {
+      "label": "Wikipedia: Vasily Smyslov",
+      "url": "https://en.wikipedia.org/wiki/Vasily_Smyslov"
+    }
+  ]
+}

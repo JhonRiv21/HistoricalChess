@@ -1,0 +1,38 @@
+{
+  "match": "2000-kramnik-kasparov",
+  "champions": [
+    "kramnik",
+    "kasparov"
+  ],
+  "photo": "kramnik-2000-dortmund",
+  "title": {
+    "es": "Kasparov pierde el título sin ganar una partida",
+    "en": "Kasparov loses the title without winning a game"
+  },
+  "lead": {
+    "es": "Dos victorias, trece tablas y ninguna derrota: así lo destronó Kramnik.",
+    "en": "Two wins, thirteen draws and no losses: that is how Kramnik dethroned him."
+  },
+  "body": {
+    "es": [
+      "El retador pudo ser otro. En 1998, Alexei Shirov le había ganado a Kramnik el match que daba derecho a enfrentar a Kasparov, pero ese duelo nunca se concretó y la oportunidad volvió a manos del que había perdido.",
+      "Kramnik la aprovechó con una defensa poco usada, la Berlinesa, que apagó el ataque de Kasparov. Después del match se volvió una de las favoritas de las negras.",
+      "Todo ocurrió en un estudio de televisión, el Riverside de Hammersmith, en Londres, con 2 millones de dólares en juego."
+    ],
+    "en": [
+      "The challenger could have been someone else. In 1998, Alexei Shirov had beaten Kramnik in the match that gave the right to face Kasparov, but that contest never happened and the chance went back to the man who had lost.",
+      "Kramnik took it with a rarely used defence, the Berlin, which put out Kasparov’s attack. After the match it became a favourite with Black.",
+      "It all took place in a television studio, Riverside in Hammersmith, London, with $2 million at stake."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2000"
+    },
+    {
+      "label": "Mark Weeks – World Chess Championship",
+      "url": "https://www.mark-weeks.com/chess/a0a1kkix.htm"
+    }
+  ]
+}

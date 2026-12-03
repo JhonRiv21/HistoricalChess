@@ -197,38 +197,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Garry Kasparov y otros celebraron el resultado como el inicio de una nueva era: Carlsen fue el primer campeón formado en la época de las computadoras de ajedrez muy fuertes.",
-        "en": "Garry Kasparov and others hailed the result as the start of a new era: Carlsen was the first champion to develop his game in the age of super-strong chess computers."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2013"
-      }
-    },
-    {
-      "text": {
-        "es": "Carlsen se clasificó al ganar el Torneo de Candidatos de Londres 2013 por desempate: él y Kramnik perdieron en la última ronda y Carlsen quedó primero por tener más victorias.",
-        "en": "Carlsen qualified by winning the 2013 London Candidates on tiebreak: he and Kramnik both lost in the last round, and Carlsen placed first on number of wins."
-      },
-      "source": {
-        "label": "Mark Weeks – World Chess Championship",
-        "url": "https://www.mark-weeks.com/chess/b1b3$wix.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "El match lo organizaron la FIDE y la federación india, con el patrocinio del gobierno de Tamil Nadu.",
-        "en": "The match was organized by FIDE and the All India Chess Federation, sponsored by the Government of Tamil Nadu."
-      },
-      "source": {
-        "label": "Mark Weeks – World Chess Championship",
-        "url": "https://www.mark-weeks.com/chess/b1b3$wix.htm"
-      }
-    }
-  ],
   "photos": [
     "carlsen-tata-2013",
     "anand-2013"

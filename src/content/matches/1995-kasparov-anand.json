@@ -297,48 +297,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El match se jugó en el piso 107 de la Torre Sur del World Trade Center de Nueva York.",
-        "en": "The match was played on the 107th floor of the South Tower of the World Trade Center in New York."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_1995"
-      }
-    },
-    {
-      "text": {
-        "es": "Las ocho tablas con que empezó el match fueron un récord para un Campeonato del Mundo hasta el Carlsen–Caruana de 2018.",
-        "en": "The eight draws that opened the match were a World Championship record until Carlsen–Caruana in 2018."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_1995"
-      }
-    },
-    {
-      "text": {
-        "es": "Fue el único ciclo de campeonato completo que llegó a organizar la PCA.",
-        "en": "It was the only full championship cycle the PCA ever ran."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_1995"
-      }
-    },
-    {
-      "text": {
-        "es": "Kasparov ganó la partida 13 de nuevo contra el Dragón: Anand volvió a jugar mal ante esa defensa y quedó dos puntos abajo.",
-        "en": "Kasparov won game 13 against the Dragon again: Anand once more played poorly against it and fell two points behind."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_1995"
-      }
-    }
-  ],
   "photos": [
     "kasparov-anand-1995",
     "anand-1992",

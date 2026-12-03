@@ -1,0 +1,46 @@
+{
+  "match": "1935-euwe-alekhine",
+  "champions": [
+    "euwe",
+    "alekhine"
+  ],
+  "photo": "alekhine-euwe-phoenix-1935",
+  "title": {
+    "es": "El profesor de matemáticas que destronó a Alekhine",
+    "en": "The mathematics teacher who dethroned Alekhine"
+  },
+  "lead": {
+    "es": "Max Euwe daba clases en un liceo de Ámsterdam. En 1935 fue campeón del mundo.",
+    "en": "Max Euwe taught at a girls’ school in Amsterdam. In 1935 he became world champion."
+  },
+  "body": {
+    "es": [
+      "Antes del match, Capablanca dejó su pronóstico en una filmación: en el juego de Alekhine había una parte de engaño; el de Euwe era claro y directo. Pocos esperaban que esa claridad alcanzara.",
+      "Fue el primer campeonato en que los jugadores tuvieron ayudantes para estudiar las partidas aplazadas. En la última, en el Teatro Bellevue, Alekhine ofreció tablas en la jugada 40. Euwe tenía dos peones de más, pero aceptó: el empate lo hacía campeón.",
+      "Siempre se dijo que Alekhine había perdido por la bebida. En 1978 el propio Euwe lo puso en duda. No creía que bebiera más de lo habitual, y contó que muchos lo veían caminar raro porque tenía mala vista y no quería usar lentes."
+    ],
+    "en": [
+      "Before the match, Capablanca gave his verdict on film: part of Alekhine’s play was bluff, while Euwe’s was clear and direct. Few expected clarity to be enough.",
+      "It was the first championship in which the players had assistants to study adjourned games. In the last one, at the Bellevue Theatre, Alekhine offered a draw on move 40. Euwe was two pawns up but accepted: a draw made him champion.",
+      "It was always said that Alekhine had lost because of drink. In 1978 Euwe himself questioned it. He did not think Alekhine drank more than usual, and explained that people saw him walk oddly because his sight was poor and he disliked wearing glasses."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1935"
+    },
+    {
+      "label": "Wikipedia (Max Euwe)",
+      "url": "https://en.wikipedia.org/wiki/Max_Euwe"
+    },
+    {
+      "label": "Edward Winter",
+      "url": "https://www.chesshistory.com/winter/extra/alekhinealcohol.html"
+    },
+    {
+      "label": "Wikipedia (neerlandés)",
+      "url": "https://nl.wikipedia.org/wiki/Wereldkampioenschap_schaken_1935"
+    }
+  ]
+}

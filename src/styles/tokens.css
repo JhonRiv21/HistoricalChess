@@ -1,123 +1,176 @@
-/* Panel tokens. Four modes: dark (default), dark high contrast, light, light high contrast.
+/* Tournament-poster tokens. Four modes: light (default), light high contrast, dark, dark high contrast.
    The site sets data-mode / data-contrast / data-board on <html> from the accessibility panel.
-   Every pair below was checked against WCAG 2.2 (text 4.5:1, UI and board squares 3:1). */
+   scripts/check-contrast.mjs checks every pair against WCAG 2.2 (text 4.5:1, UI and board squares 3:1). */
 :root {
-  --bg: #0d1411;
-  --surface: #141f1a;
-  --surface-2: #1c2b24;
-  --ink: #e3ede7;
-  --ink-2: #b8cabf;
-  --ink-3: #8aa396;
-  --line: #26372e;
-  --line-strong: #55735f;
-  --accent: #6fd49b;
-  --accent-ink: #0d1411;
-  --sq-l: #eeeed2;
-  --sq-d: #6b8a4e;
-  --hl: rgba(246, 236, 110, 0.5);
-  --arrow: rgba(20, 120, 75, 0.9);
-  --series-a: #4a96d4;
-  --series-b: #d0782f;
-  --graph-white: #dfe9e3;
-  --graph-black: #0a100d;
-  --warn: #e7c75e;
-  --bad: #f0954a;
-  --worst: #ff7b7b;
-  --brilliant: #2fc7b8;
-  --great: #7aaeff;
-  --best: #9ad38a;
-  --scrim: rgba(13, 20, 17, 0.88);
-  --photo-filter: grayscale(1) contrast(1.08) brightness(0.94);
+  --bg: #e4ebf0;
+  --surface: #f6f9fb;
+  --surface-2: #d0dde6;
+  --ink: #14213d;
+  --ink-2: #33435f;
+  --ink-3: #465672;
+  --line: #a9bccb;
+  --line-strong: #4a5f7d;
+  /* accent fills squares and bands; accent-text is the same red, readable as text and as a focus ring. */
+  --accent: #f0522f;
+  --accent-ink: #0f1a33;
+  --accent-text: #a8240e;
+  --band: #14213d;
+  --band-ink: #ffffff;
+  /* Photo tints: the paper color a black-and-white photo is printed on. */
+  --tint-a: #f0522f;
+  --tint-b: #bfd3e0;
+  --photo-filter: grayscale(1) contrast(1.12) brightness(1.15);
+  --hero-a: #f0522f;
+  --hero-b: #f6f9fb;
+  --hero-hatch: 0.18;
+  /* Squares of the results board: plain for White, hatched for Black. */
+  --cell-white: #ffffff;
+  --cell-white-ink: #14213d;
+  --cell-black: #e4ebf0;
+  --cell-black-ink: #14213d;
+  --hatch-ink: #14213d;
+  --hatch-width: 1.5px;
+  --sq-l: #e6edf2;
+  --sq-d: #5d7f9d;
+  --hl: rgba(246, 214, 80, 0.5);
+  --arrow: rgba(20, 33, 61, 0.82);
+  --series-won: #c2361a;
+  --series-lost: #2a5c94;
+  --graph-white: #ffffff;
+  --graph-black: #14213d;
+  --warn: #725400;
+  --bad: #964000;
+  --worst: #b00f2e;
+  --brilliant: #00665f;
+  --great: #1d55ab;
+  --best: #2c6a2c;
 
-  --font-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
-  --font-body: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+  --font-display: 'Sofia Sans Extra Condensed', 'Arial Narrow', 'Helvetica Neue', sans-serif;
+  --font-body: 'Sofia Sans', 'Helvetica Neue', Arial, sans-serif;
   --text-scale: 1;
-  --leading: 1.6;
-  --tracking: 0;
-  --radius: 14px;
-  --radius-sm: 8px;
-  color-scheme: dark;
-}
-
-:root[data-contrast='high'] {
-  --bg: #000000;
-  --surface: #0a0f0c;
-  --surface-2: #141c18;
-  --ink: #ffffff;
-  --ink-2: #e8f2ec;
-  --ink-3: #c9d8cf;
-  --line: #6f8f7e;
-  --line-strong: #c9e6d6;
-  --accent: #8ff0b8;
-  --sq-l: #ffffff;
-  --sq-d: #557341;
-  --graph-white: #ffffff;
-  --graph-black: #000000;
-  --warn: #ffe08a;
-  --bad: #ffb070;
-  --worst: #ff9a9a;
-  --brilliant: #5ff0e0;
-  --great: #a8ccff;
-  --best: #b4f2a8;
-  --scrim: rgba(0, 0, 0, 0.92);
-  --photo-filter: grayscale(1) contrast(1.15);
-}
-
-:root[data-mode='light'] {
-  --bg: #f3f6f4;
-  --surface: #ffffff;
-  --surface-2: #e6eee9;
-  --ink: #0f1d17;
-  --ink-2: #34493f;
-  --ink-3: #52685d;
-  --line: #d3ded8;
-  --line-strong: #7a9486;
-  --accent: #1b7a4b;
-  --accent-ink: #ffffff;
-  --hl: rgba(230, 200, 40, 0.45);
-  --arrow: rgba(21, 110, 70, 0.85);
-  --series-a: #1f6fb2;
-  --series-b: #b8571a;
-  --graph-white: #ffffff;
-  --graph-black: #1f2d27;
-  --warn: #8a6d00;
-  --bad: #b35400;
-  --worst: #c62828;
-  --brilliant: #0b7a70;
-  --great: #1f5fbf;
-  --best: #2d7a3a;
-  --scrim: rgba(243, 246, 244, 0.9);
-  --photo-filter: grayscale(1) contrast(1.05);
+  --leading: 1.55;
+  --tracking: 0em;
+  --rule: 3px;
   color-scheme: light;
 }
 
-:root[data-mode='light'][data-contrast='high'] {
+:root[data-contrast='high'] {
   --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #eef2f0;
+  --surface-2: #e6ecf1;
   --ink: #000000;
-  --ink-2: #111111;
-  --ink-3: #2c3a33;
-  --line: #5c7468;
-  --line-strong: #1f2d27;
-  --accent: #00582f;
+  --ink-2: #0c1426;
+  --ink-3: #1e2a42;
+  --line: #4a5f7d;
+  --line-strong: #000000;
+  --accent: #ff8562;
+  --accent-ink: #000000;
+  --accent-text: #7d1300;
+  --band: #000000;
+  --tint-a: #ffffff;
+  --tint-b: #ffffff;
+  --photo-filter: grayscale(1) contrast(1.15);
+  --hero-a: #ff8562;
+  --hero-b: #ffffff;
+  --hero-hatch: 0;
+  --cell-white-ink: #000000;
+  --cell-black: #ffffff;
+  --cell-black-ink: #000000;
+  --hatch-ink: #000000;
+  --hatch-width: 2.5px;
   --sq-l: #ffffff;
-  --sq-d: #557341;
-  --series-a: #165fa6;
-  --series-b: #8f3d00;
+  --sq-d: #4a6b88;
+  --series-won: #a02400;
+  --series-lost: #0b4382;
   --graph-black: #000000;
-  --warn: #5c4800;
-  --bad: #8a3a00;
-  --worst: #a00000;
-  --brilliant: #00564f;
-  --great: #0b3f8f;
-  --best: #1d5a26;
-  --scrim: rgba(255, 255, 255, 0.94);
+  --warn: #523c00;
+  --bad: #6e2e00;
+  --worst: #8a0020;
+  --brilliant: #004b46;
+  --great: #0b3a80;
+  --best: #17491a;
 }
 
-/* Blue board for red-green color deficiency; separation relies on lightness, not hue. */
-:root[data-board='blue'] { --sq-l: #dee3e6; --sq-d: #62808f; }
-:root[data-board='blue'][data-contrast='high'] { --sq-l: #ffffff; --sq-d: #4f6b7c; }
+:root[data-mode='dark'] {
+  --bg: #101a33;
+  --surface: #16233f;
+  --surface-2: #22325a;
+  --ink: #eef3f7;
+  --ink-2: #bccbda;
+  --ink-3: #9db0c6;
+  --line: #3a4d78;
+  --line-strong: #8299bb;
+  --accent: #f0522f;
+  --accent-ink: #0d152b;
+  --accent-text: #ff8a6b;
+  --band: #263a69;
+  --band-ink: #ffffff;
+  --tint-a: #f0522f;
+  --tint-b: #9dbbcf;
+  --photo-filter: grayscale(1) contrast(1.12) brightness(1.1);
+  --hero-a: #1c2b50;
+  --hero-b: #f0522f;
+  --hero-hatch: 0.18;
+  --cell-white: #dfe8ee;
+  --cell-white-ink: #101a33;
+  --cell-black: #101a33;
+  --cell-black-ink: #eef3f7;
+  --hatch-ink: #7f9db5;
+  --hatch-width: 1.5px;
+  --hl: rgba(246, 214, 80, 0.5);
+  --series-won: #ff8a6b;
+  --series-lost: #8fbcea;
+  --graph-white: #dfe8ee;
+  --graph-black: #070d1d;
+  --warn: #f0cc62;
+  --bad: #ffa763;
+  --worst: #ff8f9b;
+  --brilliant: #4fd8cb;
+  --great: #9cc2ff;
+  --best: #a3d995;
+  color-scheme: dark;
+}
 
-:root[data-spacing='wide'] { --leading: 1.85; --tracking: 0.02em; }
+:root[data-mode='dark'][data-contrast='high'] {
+  --bg: #000000;
+  --surface: #000000;
+  --surface-2: #17223d;
+  --ink: #ffffff;
+  --ink-2: #e9f0f6;
+  --ink-3: #d0dce8;
+  --line: #8299bb;
+  --line-strong: #ffffff;
+  --accent: #ff9a7c;
+  --accent-ink: #000000;
+  --accent-text: #ffb29b;
+  --band: #17223d;
+  --tint-a: #ffffff;
+  --tint-b: #ffffff;
+  --photo-filter: grayscale(1) contrast(1.15);
+  --hero-a: #17223d;
+  --hero-b: #ff9a7c;
+  --hero-hatch: 0;
+  --cell-white: #ffffff;
+  --cell-white-ink: #000000;
+  --cell-black: #000000;
+  --cell-black-ink: #ffffff;
+  --hatch-ink: #ffffff;
+  --hatch-width: 2px;
+  --series-won: #ffb29b;
+  --series-lost: #a9d2ff;
+  --graph-white: #ffffff;
+  --graph-black: #000000;
+  --warn: #ffe08a;
+  --bad: #ffc08a;
+  --worst: #ffb3bb;
+  --brilliant: #7df3e7;
+  --great: #bcd7ff;
+  --best: #c3f2b8;
+}
+
+/* The green board is the classic club one; the default blue also reads well with red-green color deficiency,
+   because its squares differ in lightness, not hue. */
+:root[data-board='green'] { --sq-l: #eeeed2; --sq-d: #6b8a4e; }
+:root[data-board='green'][data-contrast='high'] { --sq-l: #ffffff; --sq-d: #557341; }
+
+:root[data-spacing='wide'] { --leading: 1.85; --tracking: 0.03em; }

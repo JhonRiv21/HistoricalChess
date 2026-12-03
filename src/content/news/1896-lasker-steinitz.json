@@ -1,0 +1,46 @@
+{
+  "match": "1896-lasker-steinitz",
+  "champions": [
+    "lasker",
+    "steinitz"
+  ],
+  "photo": "lasker-1908",
+  "title": {
+    "es": "El campeón se va a estudiar matemáticas",
+    "en": "The champion leaves to study mathematics"
+  },
+  "lead": {
+    "es": "Después de ganar la revancha, Lasker no volvió a poner el título en juego hasta 1907.",
+    "en": "After winning the rematch, Lasker did not put the title at stake again until 1907."
+  },
+  "body": {
+    "es": [
+      "Steinitz llegó a Moscú con motivos para creer. Había sido segundo en San Petersburgo, detrás de Lasker y por delante de Pillsbury y de Chigorin, y a comienzos de 1896 le había ganado un match a Emanuel Schiffers.",
+      "No alcanzó. Sus dos únicas victorias llegaron seguidas, en las partidas 12 y 13, cuando Lasker ya se había escapado.",
+      "Luego vino un silencio de más de diez años sin campeonatos del mundo. Una parte de la explicación es académica: Lasker se dedicó a su doctorado en matemáticas."
+    ],
+    "en": [
+      "Steinitz had reasons to believe when he reached Moscow. He had finished second in St Petersburg, behind Lasker and ahead of Pillsbury and Chigorin, and in early 1896 he had won a match against Emanuel Schiffers.",
+      "It was not enough. His only two wins came back to back, in games 12 and 13, when Lasker was already out of reach.",
+      "More than ten years without a world championship followed. Part of the explanation is academic: Lasker was working on his doctorate in mathematics."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1896–1897"
+    },
+    {
+      "label": "Mark Weeks",
+      "url": "https://www.mark-weeks.com/chess/z6ls$wix.htm"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1907"
+    },
+    {
+      "label": "Wikipedia (Wilhelm Steinitz)",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_Steinitz"
+    }
+  ]
+}

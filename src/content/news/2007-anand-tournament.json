@@ -1,0 +1,34 @@
+{
+  "match": "2007-anand-tournament",
+  "champions": [
+    "anand",
+    "kramnik"
+  ],
+  "photo": "anand-2007",
+  "title": {
+    "es": "Anand es campeón invicto y Kramnik pide un match",
+    "en": "Anand is champion unbeaten, and Kramnik wants a match"
+  },
+  "lead": {
+    "es": "Cuatro victorias, diez tablas y ninguna derrota en Ciudad de México.",
+    "en": "Four wins, ten draws and no losses in Mexico City."
+  },
+  "body": {
+    "es": [
+      "El torneo ya estaba organizado cuando se acordó el match de 2006, así que hubo que prever qué pasaba si ganaba Kramnik: ocuparía el lugar de Topalov en México. Así llegó el campeón a defender la corona contra siete rivales a la vez.",
+      "No le gustaba la idea. Antes de viajar reconoció que el torneo valía como campeonato del mundo, pero dijo que el título debería decidirse en un match, uno contra uno.",
+      "El tiempo le dio la razón. Desde 2008, la corona volvió a jugarse entre el campeón y un solo retador. El primero en aprovecharlo fue el propio Kramnik, contra Anand."
+    ],
+    "en": [
+      "The tournament was already arranged when the 2006 match was agreed, so it had to be settled what would happen if Kramnik won: he would take Topalov’s place in Mexico. That is how the champion came to defend the crown against seven rivals at once.",
+      "He did not like the idea. Before travelling he accepted that the tournament counted as the world championship, but said he would rather see the title decided in a match, one on one.",
+      "The game came round to his view. From 2008, the crown went back to being played between the champion and a single challenger. The first was Kramnik himself, against Anand."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2007"
+    }
+  ]
+}

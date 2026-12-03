@@ -1,0 +1,33 @@
+{
+  "match": "2010-anand-topalov",
+  "champions": [
+    "anand"
+  ],
+  "photo": "anand-2010",
+  "title": {
+    "es": "Un volcán deja a Anand a 40 horas del tablero",
+    "en": "A volcano leaves Anand 40 hours from the board"
+  },
+  "lead": {
+    "es": "La ceniza islandesa cerró los aeropuertos y el campeón cruzó Europa por carretera para defender el título.",
+    "en": "Icelandic ash closed the airports and the champion crossed Europe by road to defend his title."
+  },
+  "body": {
+    "es": [
+      "La erupción del Eyjafjallajökull lo dejó varado en Fráncfort. Llegó a Sofía después de 40 horas de viaje, y la primera partida se aplazó un día.",
+      "Lo esperaba un rival muy preparado. Veselin Topalov, que jugaba en casa, había estudiado con una supercomputadora de 8.192 procesadores. Su equipo quería prohibir las ofertas de tablas; Anand no aceptó, y le anunciaron que Topalov no le ofrecería ninguna ni le dirigiría la palabra.",
+      "Ni la luz ayudó: en la quinta partida, un apagón dejó el centro de Sofía a oscuras durante trece minutos. Anand ganó la última partida con negras y volvió a casa campeón."
+    ],
+    "en": [
+      "The eruption of Eyjafjallajökull left him stranded in Frankfurt. He reached Sofia after a 40-hour journey, and the first game was put back a day.",
+      "A well-prepared rival was waiting. Veselin Topalov, playing at home, had studied with an 8,192-processor supercomputer. His team wanted to ban draw offers; Anand refused, and was told that Topalov would not offer him any or speak to him.",
+      "Even the power failed: during game five, an electrical fault in central Sofia caused a thirteen-minute blackout. Anand won the last game with Black and went home champion."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2010"
+    }
+  ]
+}

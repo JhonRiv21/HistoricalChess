@@ -1,0 +1,33 @@
+{
+  "match": "2004-kramnik-leko",
+  "champions": [
+    "kramnik"
+  ],
+  "photo": "leko-2008",
+  "title": {
+    "es": "Kramnik ofrece tablas y se va al hospital",
+    "en": "Kramnik offers a draw and goes to the hospital"
+  },
+  "lead": {
+    "es": "En la partida 9 tomó un medicamento para la presión y el sueño, y terminó la jornada con los médicos.",
+    "en": "In game 9 he took medicine for blood pressure and sleep, and ended the day with the doctors."
+  },
+  "body": {
+    "es": [
+      "Se lo había dado un médico. Kramnik propuso tablas muy pronto, no fue a la conferencia de prensa y buscó atención en un hospital. En ese momento iba perdiendo el match.",
+      "Peter Leko había esperado dos años esa oportunidad. Se la ganó en Dortmund en 2002, pero sin patrocinador no hubo match hasta 2004. Estuvo a una partida de la corona: Kramnik ganó la última y el 7 a 7 le bastó.",
+      "El ganador debía seguir camino hacia un título único, según un acuerdo firmado en Praga. Los otros matches de ese plan nunca se jugaron, y la división duró dos años más."
+    ],
+    "en": [
+      "A doctor had given it to him. Kramnik proposed an early draw, skipped the press conference and sought care at a hospital. At that point he was losing the match.",
+      "Peter Leko had waited two years for this chance. He earned it in Dortmund in 2002, but without a sponsor there was no match until 2004. He was one game from the crown: Kramnik won the last one, and 7–7 was enough for him.",
+      "The winner was supposed to move on towards a single title, under an agreement signed in Prague. The other matches in that plan were never played, and the split lasted two more years."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2004"
+    }
+  ]
+}

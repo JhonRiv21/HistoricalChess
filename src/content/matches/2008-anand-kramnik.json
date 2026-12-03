@@ -210,48 +210,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El match se jugó en la Sala de Arte y Exposiciones de la República Federal de Alemania, en Bonn.",
-        "en": "The match was held at the Art and Exhibition Hall of the Federal Republic of Germany in Bonn."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2008"
-      }
-    },
-    {
-      "text": {
-        "es": "Después del match, Anand contó que Magnus Carlsen también lo había ayudado en su preparación.",
-        "en": "After the match Anand revealed that Magnus Carlsen had also helped him prepare."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2008"
-      }
-    },
-    {
-      "text": {
-        "es": "La partida 11 fue la única del match que empezó con 1.e4.",
-        "en": "Game 11 was the only game of the match that opened with 1.e4."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2008"
-      }
-    },
-    {
-      "text": {
-        "es": "Kramnik tenía derecho a este match tras perder el título en el torneo de 2007, como había anunciado la FIDE ese mismo año.",
-        "en": "Kramnik was entitled to this match after losing the title in the 2007 tournament, as FIDE had announced that year."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2008"
-      }
-    }
-  ],
   "photos": [
     "anand-kramnik-2008",
     "anand-2008",

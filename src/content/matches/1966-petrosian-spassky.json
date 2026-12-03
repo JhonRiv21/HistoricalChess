@@ -342,48 +342,6 @@
       "round": 23
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Tras la polémica de Curazao, el ciclo de 1966 fue el primero en elegir al retador con matches eliminatorios en lugar de un torneo.",
-        "en": "After the Curaçao controversy, the 1966 cycle was the first to choose the challenger through knockout matches instead of a tournament."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1966",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1966"
-      }
-    },
-    {
-      "text": {
-        "es": "Fue el primer match desde 1934 en que el campeón venció a su retador; Botvinnik había retenido el título en 1951 y 1954 con empates.",
-        "en": "It was the first match since 1934 in which the champion beat his challenger; Botvinnik had kept the title in 1951 and 1954 with tied matches."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1966",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1966"
-      }
-    },
-    {
-      "text": {
-        "es": "Petrosian ganó cuatro partidas, Spassky tres y hubo diecisiete tablas.",
-        "en": "Petrosian won four games, Spassky three, and seventeen were drawn."
-      },
-      "source": {
-        "label": "Wikipedia: Boris Spassky",
-        "url": "https://en.wikipedia.org/wiki/Boris_Spassky"
-      }
-    },
-    {
-      "text": {
-        "es": "Las seis tablas del comienzo fueron récord hasta que Karpov y Korchnoi empezaron su match de 1978 con siete.",
-        "en": "The six opening draws were a record until Karpov and Korchnoi began their 1978 match with seven."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1978",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1978"
-      }
-    }
-  ],
   "photos": [
     "petrosian-1962",
     "spassky-larsen-1970"
@@ -391,6 +349,14 @@
   "cover": [
     {
       "photo": "petrosian-1964-tel-aviv"
+    },
+    {
+      "photo": "spassky-1967-hoogovens"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "petrosian-1962"
     },
     {
       "photo": "spassky-1967-hoogovens"

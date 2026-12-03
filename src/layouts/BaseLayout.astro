@@ -2,12 +2,17 @@
 // Page shell: head, reading-preferences bootstrap, header with accessibility panel, footer.
 import '../styles/tokens.css';
 import '../styles/base.css';
+import '../styles/poster.css';
 import '../styles/components.css';
+import '../styles/news.css';
 import '../styles/a11y-panel.css';
-import '../styles/site.css';
+import '../styles/viewer.css';
 import A11yPanel from '../components/A11yPanel.svelte';
+import LangSwitch from '../components/LangSwitch.astro';
 import { t, type Lang } from '../i18n/ui';
 import { CONTACT_EMAIL } from '../data/site';
+import { championsUrl } from '../lib/champions';
+import { newsIndexUrl } from '../lib/news';
 import { ClientRouter } from 'astro:transitions';
 import { pageTransition } from '../lib/transitions';
 
@@ -26,11 +31,11 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 const alternate = new URL(altPath, Astro.site);
 const pageTitle = title === t(lang, 'site.name') ? title : `${title} | ${t(lang, 'site.name')}`;
 const umamiId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID;
-const paths = { es: lang === 'es' ? Astro.url.pathname : altPath, en: lang === 'en' ? Astro.url.pathname : altPath };
+const inSection = (url: string) => (Astro.url.pathname.startsWith(url) ? 'true' : undefined);
 ---
 
 <!doctype html>
-<html lang={lang} data-mode="dark" transition:animate={pageTransition}>
+<html lang={lang} data-mode="light" transition:animate={pageTransition}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -47,7 +52,7 @@ const paths = { es: lang === 'es' ? Astro.url.pathname : altPath, en: lang === '
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700..900&family=Sofia+Sans:wght@400..700&display=swap" />
     {import.meta.env.PROD && umamiId && (
       <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id={umamiId} data-do-not-track="true"></script>
     )}
@@ -57,10 +62,10 @@ const paths = { es: lang === 'es' ? Astro.url.pathname : altPath, en: lang === '
       try {
         const s = JSON.parse(localStorage.getItem('historical-chess.reading') || '{}');
         const root = document.documentElement;
-        const mode = s.mode === 'system' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : s.mode || 'dark';
+        const mode = s.mode === 'system' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : s.mode || 'light';
         root.dataset.mode = mode;
         root.dataset.contrast = s.contrast || 'normal';
-        root.dataset.board = s.board || 'green';
+        root.dataset.board = s.board || 'blue';
         root.dataset.spacing = s.spacing || 'normal';
         root.dataset.motion = s.motion || 'normal';
         if (s.scale) root.style.setProperty('--text-scale', String(s.scale));
@@ -75,7 +80,7 @@ const paths = { es: lang === 'es' ? Astro.url.pathname : altPath, en: lang === '
       });
       // Remember the chosen language so the site root opens in it next time.
       document.addEventListener('click', (event) => {
-        const link = event.target instanceof Element && event.target.closest('.lang-pill a');
+        const link = event.target instanceof Element && event.target.closest('.lang-switch');
         if (!link) return;
         try { localStorage.setItem('historical-chess.lang', link.dataset.lang); } catch (error) { console.warn('Language preference not saved', error); }
       });
@@ -86,19 +91,13 @@ const paths = { es: lang === 'es' ? Astro.url.pathname : altPath, en: lang === '
     <a class="skip-link" href="#main">{t(lang, 'skip')}</a>
     <header class="site-head" transition:name="site-head" transition:animate="none">
       <a class="wordmark" href={`/${lang}/`}>{t(lang, 'site.name')}</a>
+      <nav class="site-nav" aria-label={t(lang, 'nav.label')}>
+        <a href={`/${lang}/#timeline`}>{t(lang, 'nav.championships')}</a>
+        <a href={championsUrl(lang)} aria-current={inSection(championsUrl(lang))}>{t(lang, 'nav.champions')}</a>
+        <a href={newsIndexUrl(lang)} aria-current={inSection(newsIndexUrl(lang))}>{t(lang, 'nav.news')}</a>
+      </nav>
       <div class="site-tools">
-        <nav class="site-nav" aria-label={t(lang, 'nav.championships')}>
-          <a href={`/${lang}/#timeline`}>{t(lang, 'nav.championships')}</a>
-          <a href={lang === 'es' ? '/es/campeones/' : '/en/champions/'}>{t(lang, 'nav.champions')}</a>
-        </nav>
-        <nav class="lang-pill" aria-label="Idioma / Language">
-          <a href={paths.es} hreflang="es" lang="es" data-lang="es" data-umami-event="language" data-umami-event-to="es" aria-current={lang === 'es' ? 'page' : undefined}>
-            <span aria-hidden="true">ES</span><span class="visually-hidden">Español</span>
-          </a>
-          <a href={paths.en} hreflang="en" lang="en" data-lang="en" data-umami-event="language" data-umami-event-to="en" aria-current={lang === 'en' ? 'page' : undefined}>
-            <span aria-hidden="true">EN</span><span class="visually-hidden">English</span>
-          </a>
-        </nav>
+        <LangSwitch {lang} {other} href={altPath} />
         <A11yPanel client:idle {lang} />
       </div>
     </header>

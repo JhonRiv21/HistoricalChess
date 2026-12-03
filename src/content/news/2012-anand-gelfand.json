@@ -1,0 +1,37 @@
+{
+  "match": "2012-anand-gelfand",
+  "champions": [
+    "anand"
+  ],
+  "photo": "gelfand-anand-2012",
+  "title": {
+    "es": "Anand responde en 17 jugadas",
+    "en": "Anand hits back in 17 moves"
+  },
+  "lead": {
+    "es": "Perdió la séptima partida y al día siguiente ganó la más corta en la historia del campeonato.",
+    "en": "He lost game seven and the next day won the shortest decisive game in championship history."
+  },
+  "body": {
+    "es": [
+      "Boris Gelfand se había puesto adelante después de seis tablas. A la partida siguiente le atraparon la dama y abandonó. Ninguna otra victoria en un campeonato del mundo ha necesitado tan pocas jugadas.",
+      "Londres pudo haber sido la sede, pero retiró su candidatura en febrero de 2011. Se la quedó Moscú, que instaló el tablero en un museo, la Galería Tretiakov, y puso 2,55 millones de dólares.",
+      "Anand ganó en el desempate rápido. Era su tercera defensa seguida del título, después de 2008 y 2010."
+    ],
+    "en": [
+      "Boris Gelfand had gone ahead after six draws. In the next game his queen was trapped and he resigned. No other win in a world championship has needed so few moves.",
+      "London could have been the venue, but it withdrew its bid in February 2011. Moscow took it, set up the board in a museum, the Tretyakov Gallery, and put up $2.55 million.",
+      "Anand won in the rapid tiebreak. It was his third title defence in a row, after 2008 and 2010."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2012"
+    },
+    {
+      "label": "Mark Weeks – World Chess Championship",
+      "url": "https://www.mark-weeks.com/chess/a8b0$wix.htm"
+    }
+  ]
+}

@@ -66,7 +66,6 @@ const matches = defineCollection({
     games: z.array(game),
     featuredRounds: z.array(z.number().int()).default([]),
     moments: z.array(moment).default([]),
-    facts: z.array(z.object({ text: localized, source })).default([]),
     photos: z.array(reference('photos')).default([]),
     // Card image: one photo of the match itself, or one portrait per player from those years (split in two).
     // `zoom` closes in on one face when the photo shows more than that player (scale and CSS transform-origin).
@@ -75,6 +74,12 @@ const matches = defineCollection({
       focus: z.string().optional(),
       zoom: z.object({ scale: z.number().min(1).max(3), origin: z.string() }).optional(),
     })).min(1).max(2).optional(),
+    // Both players for the large duel, in the order of `players`, when neither the cover nor the photo list works at that size.
+    portraits: z.array(z.object({
+      photo: reference('photos'),
+      focus: z.string().optional(),
+      zoom: z.number().min(1).max(3).optional(), // crops around `focus`, to pick one player out of a group photo
+    })).length(2).optional(),
     videos: z.array(video).default([]),
     sources: z.array(source).min(1),
   }),
@@ -133,4 +138,18 @@ const champions = defineCollection({
   }),
 });
 
-export const collections = { matches, photos, champions };
+// News: one story per championship, written for this site and shown under each champion it is about.
+const news = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/news' }),
+  schema: z.object({
+    match: reference('matches'),
+    champions: z.array(reference('champions')).min(1), // the first one is the lead: the news page groups by it
+    photo: reference('photos'),
+    title: localized,
+    lead: localized,
+    body: z.object({ es: z.array(z.string().min(1)).min(1), en: z.array(z.string().min(1)).min(1) }), // paragraphs
+    sources: z.array(source).min(1),
+  }),
+});
+
+export const collections = { matches, photos, champions, news };

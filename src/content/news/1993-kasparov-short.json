@@ -1,0 +1,33 @@
+{
+  "match": "1993-kasparov-short",
+  "champions": [
+    "kasparov"
+  ],
+  "photo": "short-1986",
+  "title": {
+    "es": "Ajedrez en la tele y Short en un comercial de cerveza",
+    "en": "Chess on TV and Short in a beer commercial"
+  },
+  "lead": {
+    "es": "Channel 4 emitió unos 81 programas sobre el match que partió en dos el campeonato del mundo.",
+    "en": "Channel 4 aired some 81 programmes on the match that split the world championship in two."
+  },
+  "body": {
+    "es": [
+      "La FIDE había decidido jugar en Mánchester. Kasparov y su retador, Nigel Short, la acusaron de corrupción y de falta de profesionalismo, fundaron su propia organización, la PCA, y se llevaron el match a Londres de la mano de Raymond Keene.",
+      "Gran Bretaña tenía por fin a un compatriota peleando por el título, y la televisión se volcó. Short terminó apareciendo en anuncios de cerveza.",
+      "La respuesta de la FIDE fue dura: le quitó el título a Kasparov y borró a los dos de sus listas de puntos. Desde ese año hubo dos campeones del mundo, y hasta 2006 no volvió a haber uno solo."
+    ],
+    "en": [
+      "FIDE had decided on Manchester. Kasparov and his challenger, Nigel Short, accused it of corruption and lack of professionalism, founded their own body, the PCA, and took the match to London with Raymond Keene as organizer.",
+      "Britain had one of its own fighting for the title, and television went all in. Short ended up appearing in beer commercials.",
+      "FIDE’s answer was harsh: it stripped Kasparov of the title and removed both men from its rating lists. From that year there were two world champions, and there would not be a single one again until 2006."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1993"
+    }
+  ]
+}

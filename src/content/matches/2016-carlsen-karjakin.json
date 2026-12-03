@@ -268,48 +268,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El match se jugó en el renovado Fulton Market Building, en el South Street Seaport de Manhattan.",
-        "en": "The match was played in the renovated Fulton Market Building in Manhattan's South Street Seaport."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2016"
-      }
-    },
-    {
-      "text": {
-        "es": "Por dejar la conferencia de prensa tras perder la partida 8, Carlsen fue multado; en apelación, la multa quedó en el 5 % de su premio.",
-        "en": "For skipping the press conference after losing game 8, Carlsen was fined; on appeal the fine was set at 5% of his prize money."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2016"
-      }
-    },
-    {
-      "text": {
-        "es": "La partida 12 terminó en tablas en 30 jugadas y solo 35 minutos de juego, la partida más rápida en terminar en la historia de los mundiales.",
-        "en": "Game 12 was drawn in 30 moves and only 35 minutes of play, the fastest game to finish in World Championship history."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2016"
-      }
-    },
-    {
-      "text": {
-        "es": "En la primera partida, Carlsen jugó el Ataque Trompowsky, y su nombre dio pie a muchas preguntas por su parecido con el de Donald Trump, elegido presidente tres días antes.",
-        "en": "In game one Carlsen played the Trompowsky Attack, and its name drew many questions because of its resemblance to Donald Trump, elected president three days earlier."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2016"
-      }
-    }
-  ],
   "photos": [
     "ceremony-2016-carlsen",
     "wcc-2016-tiebreak",

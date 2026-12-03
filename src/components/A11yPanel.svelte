@@ -27,28 +27,28 @@
   const groups: { key: ChoiceKey; legend: Record<Lang, string>; hint?: Record<Lang, string>; options: [string, Record<Lang, string>][] }[] = [
     { key: 'mode', legend: { es: 'Tema', en: 'Theme' },
       hint: { es: '«Sistema» sigue la configuración de tu dispositivo.', en: '“System” follows your device setting.' },
-      options: [['dark', { es: 'Oscuro', en: 'Dark' }], ['light', { es: 'Claro', en: 'Light' }], ['system', { es: 'Sistema', en: 'System' }]] },
+      options: [['light', { es: 'Claro', en: 'Light' }], ['dark', { es: 'Oscuro', en: 'Dark' }], ['system', { es: 'Sistema', en: 'System' }]] },
     { key: 'contrast', legend: { es: 'Contraste', en: 'Contrast' },
       options: [['normal', { es: 'Normal', en: 'Normal' }], ['high', { es: 'Alto', en: 'High' }]] },
     { key: 'spacing', legend: { es: 'Espaciado del texto', en: 'Text spacing' },
       options: [['normal', { es: 'Normal', en: 'Normal' }], ['wide', { es: 'Amplio', en: 'Wide' }]] },
     { key: 'board', legend: { es: 'Colores del tablero', en: 'Board colors' },
       hint: { es: 'El azul se distingue mejor con daltonismo rojo-verde.', en: 'Blue is easier to tell apart with red-green color blindness.' },
-      options: [['green', { es: 'Verde', en: 'Green' }], ['blue', { es: 'Azul', en: 'Blue' }]] },
+      options: [['blue', { es: 'Azul', en: 'Blue' }], ['green', { es: 'Verde', en: 'Green' }]] },
     { key: 'notation', legend: { es: 'Notación de las jugadas', en: 'Move notation' },
       hint: { es: 'Figuras o letras (R, D, T, A, C).', en: 'Figurines or letters (K, Q, R, B, N).' },
       options: [['figurine', { es: '♘f3', en: '♘f3' }], ['letters', { es: 'Cf3', en: 'Nf3' }]] },
     { key: 'motion', legend: { es: 'Movimiento', en: 'Motion' },
-      hint: { es: 'Reducido detiene el cambio automático de la portada y las transiciones.', en: 'Reduced stops the home autoplay and transitions.' },
+      hint: { es: 'Reducido quita las animaciones y las transiciones entre páginas.', en: 'Reduced turns off animations and page transitions.' },
       options: [['normal', { es: 'Normal', en: 'Normal' }], ['reduced', { es: 'Reducido', en: 'Reduced' }]] },
   ];
 
-  const boardSamples: Record<string, [string, string]> = { green: ['#eeeed2', '#6b8a4e'], blue: ['#dee3e6', '#62808f'] };
+  const boardSamples: Record<string, [string, string]> = { blue: ['#e6edf2', '#5d7f9d'], green: ['#eeeed2', '#6b8a4e'] };
   const scaleIndex = $derived(TEXT_SCALES.indexOf(settings.scale));
   const step = (dir: number) => updateSettings({ scale: TEXT_SCALES[Math.max(0, Math.min(TEXT_SCALES.length - 1, scaleIndex + dir))]! });
 </script>
 
-<button type="button" class="btn" aria-haspopup="dialog" onclick={() => sheet.showModal()}>
+<button type="button" class="btn a11y-open" aria-haspopup="dialog" onclick={() => sheet.showModal()}>
   <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="1.8" /><path d="M5 8.5l7 1.5 7-1.5M12 10v5M12 15l-3.5 6M12 15l3.5 6" /></svg>
   <span>{copy.open}</span>
 </button>

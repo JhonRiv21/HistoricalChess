@@ -305,48 +305,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Kasparov y Short acusaron a la FIDE de corrupción y falta de profesionalismo, y fundaron la PCA para organizar el match por su cuenta.",
-        "en": "Kasparov and Short accused FIDE of corruption and a lack of professionalism, and founded the PCA to run the match themselves."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1993"
-      }
-    },
-    {
-      "text": {
-        "es": "El organizador, Raymond Keene, llevó el match a Londres; la FIDE lo había planeado en Mánchester.",
-        "en": "Organizer Raymond Keene brought the match to London; FIDE had planned to hold it in Manchester."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1993"
-      }
-    },
-    {
-      "text": {
-        "es": "El canal británico Channel 4 emitió unos 81 programas sobre el match, y Short llegó a aparecer en comerciales de cerveza en televisión.",
-        "en": "Britain's Channel 4 broadcast some 81 programmes on the match, and Short even appeared in TV beer commercials."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1993"
-      }
-    },
-    {
-      "text": {
-        "es": "En respuesta, la FIDE despojó a Kasparov del título y sacó a ambos jugadores de sus listas de rating.",
-        "en": "In response, FIDE stripped Kasparov of his title and removed both players from its rating lists."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1993"
-      }
-    }
-  ],
   "photos": [
     "kasparov-1993",
     "short-timman-1989",

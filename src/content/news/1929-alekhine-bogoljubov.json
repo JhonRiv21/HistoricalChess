@@ -1,0 +1,33 @@
+{
+  "match": "1929-alekhine-bogoljubov",
+  "champions": [
+    "alekhine"
+  ],
+  "photo": "euwe-bogoljubov-1928",
+  "title": {
+    "es": "Alekhine descarta a Capablanca y elige a Bogoljubov",
+    "en": "Alekhine passes over Capablanca and picks Bogoljubov"
+  },
+  "lead": {
+    "es": "Tenía una oferta para la revancha que todos esperaban. Firmó con otro rival.",
+    "en": "He had an offer for the rematch everyone was waiting for. He signed with someone else."
+  },
+  "body": {
+    "es": [
+      "Una sede en Bradley Beach, Nueva Jersey, ofrecía recibir a Alekhine y Capablanca. En esos años el campeón decidía contra quién jugar, y Alekhine prefirió a Efim Bogoljubov.",
+      "El retador no llegaba por casualidad. En Bad Kissingen 1928 había terminado por delante de Capablanca y de casi todos los grandes de la época. Alekhine no jugó ese torneo.",
+      "Para ganar hacían falta seis victorias y más de 15 puntos. La octava partida dejó una rareza: terminó en jaque mate. A este nivel, casi siempre el que pierde abandona antes."
+    ],
+    "en": [
+      "A venue in Bradley Beach, New Jersey, was offering to host Alekhine and Capablanca. In those years the champion decided whom to play, and Alekhine preferred Efim Bogoljubov.",
+      "The challenger had earned attention. At Bad Kissingen 1928 he had finished ahead of Capablanca and most of the great players of the time. Alekhine did not play there.",
+      "Winning took six victories and more than 15 points. Game eight left a curiosity: it ended in checkmate. At this level, the losing side almost always resigns first."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1929"
+    }
+  ]
+}

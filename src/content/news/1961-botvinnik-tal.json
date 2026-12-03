@@ -1,0 +1,42 @@
+{
+  "match": "1961-botvinnik-tal",
+  "champions": [
+    "botvinnik",
+    "tal"
+  ],
+  "photo": "tal-1964",
+  "title": {
+    "es": "Los médicos le aconsejaron esperar a Tal y él jugó igual",
+    "en": "Doctors told Tal to wait, and he played anyway"
+  },
+  "lead": {
+    "es": "El campeón decidió presentarse enfermo. La historia se supo cuarenta años después.",
+    "en": "The champion chose to play while ill. The story came out forty years later."
+  },
+  "body": {
+    "es": [
+      "Antes de la revancha, los médicos de Riga le aconsejaron a Tal postergar el match. Botvinnik aceptaba el aplazamiento con una condición: que lo certificaran médicos de Moscú. Tal prefirió jugar, convencido de que ganaría igual. Lo reveló Yuri Averbakh en 2002.",
+      "Perdió con claridad: diez victorias de Botvinnik contra cinco. La partida 20 duró 121 jugadas, un récord de los campeonatos del mundo que se mantuvo hasta 1978.",
+      "Botvinnik tenía 49 años. Desde que Steinitz ganó con 55, en 1892, nadie de más edad ha ganado un match por el título."
+    ],
+    "en": [
+      "Before the rematch, doctors in Riga advised Tal to postpone. Botvinnik would accept a delay on one condition: that Moscow doctors certified it. Tal preferred to play, convinced that he would win anyway. Yuri Averbakh revealed it in 2002.",
+      "He lost clearly: ten wins for Botvinnik against five. Game 20 lasted 121 moves, a world championship record that stood until 1978.",
+      "Botvinnik was 49. Since Steinitz won at 55, in 1892, nobody older has won a title match."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1961",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1961"
+    },
+    {
+      "label": "Wikipedia: World Chess Championship 1978",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1978"
+    },
+    {
+      "label": "Mark Weeks: 1961 Botvinnik - Tal",
+      "url": "https://www.mark-weeks.com/chess/58602wix.htm"
+    }
+  ]
+}

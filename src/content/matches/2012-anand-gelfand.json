@@ -268,48 +268,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "La partida 8, de solo 17 jugadas, es la partida decisiva más corta en la historia del Campeonato del Mundo.",
-        "en": "Game 8, only 17 moves long, is the shortest decisive game in World Championship history."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2012"
-      }
-    },
-    {
-      "text": {
-        "es": "Fue la tercera defensa consecutiva del título para Anand, tras 2008 y 2010.",
-        "en": "It was Anand's third consecutive title defence, after 2008 and 2010."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2012"
-      }
-    },
-    {
-      "text": {
-        "es": "La bolsa fue de 2,55 millones de dólares.",
-        "en": "The prize fund was 2.55 million US dollars."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2012"
-      }
-    },
-    {
-      "text": {
-        "es": "Londres tenía la opción de organizar el match, pero retiró su candidatura en febrero de 2011; Moscú la obtuvo después.",
-        "en": "London held an option to host the match but withdrew in February 2011; Moscow was awarded it afterwards."
-      },
-      "source": {
-        "label": "Mark Weeks – World Chess Championship",
-        "url": "https://www.mark-weeks.com/chess/a8b0$wix.htm"
-      }
-    }
-  ],
   "photos": [
     "gelfand-anand-2012",
     "wcc-moscow-2012",

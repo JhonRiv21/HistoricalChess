@@ -1,0 +1,34 @@
+{
+  "match": "2023-ding-nepomniachtchi",
+  "champions": [
+    "ding",
+    "carlsen"
+  ],
+  "photo": "wcc-2023-ding",
+  "title": {
+    "es": "Ding entra de reemplazo y sale campeón",
+    "en": "Ding comes in as a replacement and leaves as champion"
+  },
+  "lead": {
+    "es": "Llegó al torneo de candidatos en lugar de Karjakin, y al match en lugar de Carlsen.",
+    "en": "He reached the candidates in place of Karjakin, and the match in place of Carlsen."
+  },
+  "body": {
+    "es": [
+      "La FIDE había excluido a Sergey Karjakin y la plaza fue para Ding, por su puntaje. Terminó segundo. Eso no alcanzaba para jugar por el título, hasta que el 20 de julio de 2022 Magnus Carlsen anunció que no lo defendería.",
+      "Un campeón ausente era algo muy raro. Con el título sin dividir solo había pasado en 1948, tras la muerte de Alekhine, y en 1975, cuando Fischer no quiso jugar.",
+      "Ding le ganó a Nepomniachtchi en las partidas rápidas y fue el primer campeón mundial de China. Como Ju Wenjun ya tenía la corona femenina, el país reunió los dos títulos."
+    ],
+    "en": [
+      "FIDE had excluded Sergey Karjakin, and the place went to Ding on rating. He finished second. That was not enough to play for the title, until on 20 July 2022 Magnus Carlsen announced that he would not defend it.",
+      "A missing champion was very rare. With an undivided title it had happened only in 1948, after Alekhine’s death, and in 1975, when Fischer would not play.",
+      "Ding beat Nepomniachtchi in the rapid games and became China’s first world champion. Since Ju Wenjun already held the women’s crown, the country had both titles."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2023"
+    }
+  ]
+}

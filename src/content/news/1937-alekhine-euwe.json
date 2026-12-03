@@ -1,0 +1,42 @@
+{
+  "match": "1937-alekhine-euwe",
+  "champions": [
+    "alekhine",
+    "euwe"
+  ],
+  "photo": "alekhine-1928-rol",
+  "title": {
+    "es": "Alekhine deja el alcohol y recupera la corona",
+    "en": "Alekhine gives up alcohol and wins back the crown"
+  },
+  "lead": {
+    "es": "Se cuidó para la revancha y dominó el final: Euwe perdió cuatro de las últimas cinco partidas.",
+    "en": "He got in shape for the rematch and ruled the finish: Euwe lost four of the last five games."
+  },
+  "body": {
+    "es": [
+      "El contrato de 1935 traía una cláusula a favor de Alekhine: si perdía el título, podía pedir la revancha. La pidió, y dejó la bebida para prepararse, aunque más tarde volvió a ella.",
+      "Las partidas de Ámsterdam se jugaron en el hotel Krasnapolsky. Euwe empezó mejor, pero se derrumbó en la recta final.",
+      "Fue también el fin de una costumbre. Hasta entonces el campeón era dueño del título: elegía rival y ponía las condiciones. Alekhine murió en 1946 con la corona puesta, y la FIDE tomó el control."
+    ],
+    "en": [
+      "The 1935 contract had a clause in Alekhine’s favour: if he lost the title, he could demand a rematch. He did, and gave up drinking to prepare for it, although he later went back to it.",
+      "The Amsterdam games were played at the Krasnapolsky hotel. Euwe started better but collapsed in the closing stretch.",
+      "It was also the end of a custom. Until then the champion owned the title, chose the opponent and set the terms. Alekhine died in 1946 still holding the crown, and FIDE took over."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (neerlandés)",
+      "url": "https://nl.wikipedia.org/wiki/Wereldkampioenschap_schaken_1937"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1937"
+    },
+    {
+      "label": "Wikipedia (Max Euwe)",
+      "url": "https://en.wikipedia.org/wiki/Max_Euwe"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "match": "1948-botvinnik-tournament",
+  "champions": [
+    "botvinnik",
+    "smyslov",
+    "euwe"
+  ],
+  "photo": "wcc-1948-hague-group",
+  "title": {
+    "es": "Veintiún soviéticos y un estadounidense solo",
+    "en": "Twenty-one Soviets and one American on his own"
+  },
+  "lead": {
+    "es": "La URSS llevó médico y familiares al torneo por el título. Reshevsky llegó sin acompañantes.",
+    "en": "The USSR brought a doctor and relatives to the title tournament. Reshevsky came alone."
+  },
+  "body": {
+    "es": [
+      "Muerto Alekhine, cinco jugadores se disputaron la corona vacante. Debían ser seis, pero Reuben Fine no quiso participar.",
+      "La delegación soviética rondaba las 21 personas, entre ellas la esposa y la hija de Botvinnik. Samuel Reshevsky viajó por su cuenta y consiguió ayudante a última hora: el neerlandés Lodewijk Prins.",
+      "Botvinnik, de 36 años, ganó con resultado a favor contra cada rival. La sorpresa fue Smyslov. En Occidente casi nadie lo conocía, porque solo había jugado dos competencias internacionales, y terminó segundo. Euwe, el único excampeón, quedó último con 4 puntos de 20."
+    ],
+    "en": [
+      "With Alekhine dead, five players fought for the vacant crown. There should have been six, but Reuben Fine declined to take part.",
+      "The Soviet delegation numbered about 21 people, including Botvinnik’s wife and daughter. Samuel Reshevsky travelled by himself and found an assistant at the last minute: the Dutchman Lodewijk Prins.",
+      "Botvinnik, aged 36, won with a plus score against every rival. The surprise was Smyslov. Hardly anyone in the West knew him, because he had played only two international events, and he finished second. Euwe, the only former champion, came last with 4 points out of 20."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1948",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1948"
+    },
+    {
+      "label": "Mark Weeks: 1948 FIDE Title Tournament",
+      "url": "https://www.mark-weeks.com/chess/48$c$wix.htm"
+    }
+  ]
+}

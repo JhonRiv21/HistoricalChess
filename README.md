@@ -10,7 +10,7 @@ Every World Chess Championship, from Steinitz–Zukertort (1886) to Gukesh–Sin
 
 - **Checked by hand, not copied.** Every match was checked against Wikipedia, Mark Weeks and Edward Winter. Wrong results in the source PGNs were corrected and annotated (for example, game 7 of Karpov–Korchnoi 1981 was a draw, not a Korchnoi win).
 - **Engine analysis precomputed.** About 1,100 games analyzed offline with Stockfish 17.1 at depth 18. Pages load a small JSON per game, with no engine running in the reader's browser.
-- **Readable for everyone.** Dark "analysis room" design with a light mode, high contrast, text size from 87.5 % to 150 %, wider spacing, a color-blind friendly board and figurine or letter notation. All color pairs meet WCAG 2.2.
+- **Readable for everyone.** Tournament-poster design with light and dark modes, high contrast in both, text size from 87.5 % to 150 %, wider spacing, a color-blind friendly board and figurine or letter notation. All color pairs meet WCAG 2.2 (`npm run check:contrast`).
 - **No ads, no sign-up, no cookies.** Anonymous, cookieless analytics with Umami (optional, see `.env.example`). YouTube players load only when the reader presses play.
 
 ### Stack
@@ -21,8 +21,9 @@ Astro 7 (static output) · Svelte 5 islands · TypeScript strict · cm-chessboar
 
 ```
 src/content/matches/   one JSON per championship (schema in src/content.config.ts)
+src/content/news/      one story per championship, grouped by champion
 src/content/photos/    photo registry: caption, author, license, Commons source
-src/components/        Astro components and Svelte islands (viewer/, HeroLineup, ScoreRace…)
+src/components/        Astro components and Svelte islands (viewer/, match/, home/, ScoreRace…)
 src/lib/               evaluation math, formatting, reading settings, view models
 public/data/games/     precomputed engine analysis, one file per game
 scripts/               data pipeline (PGN → match skeletons → analysis → validation)
@@ -41,6 +42,7 @@ npm run data:skeleton    # create match JSON from the seed catalog and PGNs
 npm run data:analyze     # Stockfish analysis, incremental (-- --workers 8 --depth 18)
 npm run data:openings    # opening names per move, without running the engine again
 npm run data:validate    # placeholders, score consistency, cross references
+npm run check:contrast   # color pairs of the four reading modes against WCAG 2.2
 ```
 
 ### Credits
@@ -59,7 +61,7 @@ Todos los campeonatos del mundo de ajedrez, de Steinitz–Zukertort (1886) a Guk
 
 - **Revisado a mano, no copiado.** Cada match se revisó contra Wikipedia, Mark Weeks y Edward Winter. Los resultados equivocados de los PGN de origen se corrigieron y quedaron anotados (por ejemplo, la partida 7 de Karpov–Korchnoi 1981 fue tablas, no victoria de Korchnoi).
 - **Análisis de motor precalculado.** Unas 1.100 partidas analizadas con Stockfish 17.1 a profundidad 18. Cada página carga un JSON pequeño por partida; el navegador del lector no corre ningún motor.
-- **Legible para todos.** Diseño oscuro de «sala de análisis» con modo claro, alto contraste, tamaño de texto de 87,5 % a 150 %, espaciado amplio, tablero apto para daltonismo y notación con figuras o letras. Todos los pares de color cumplen WCAG 2.2.
+- **Legible para todos.** Diseño de cartel de torneo con modo claro y oscuro, alto contraste en los dos, tamaño de texto de 87,5 % a 150 %, espaciado amplio, tablero apto para daltonismo y notación con figuras o letras. Todos los pares de color cumplen WCAG 2.2 (`npm run check:contrast`).
 - **Sin anuncios, registro ni cookies.** Medición anónima y sin cookies con Umami (opcional, ver `.env.example`). El reproductor de YouTube carga solo cuando el lector le da reproducir.
 
 ### Tecnología
@@ -70,8 +72,9 @@ Astro 7 (salida estática) · islas de Svelte 5 · TypeScript estricto · cm-che
 
 ```
 src/content/matches/   un JSON por campeonato (esquema en src/content.config.ts)
+src/content/news/      una noticia por campeonato, agrupadas por campeón
 src/content/photos/    registro de fotos: pie, autor, licencia, fuente en Commons
-src/components/        componentes de Astro e islas de Svelte (viewer/, HeroLineup, ScoreRace…)
+src/components/        componentes de Astro e islas de Svelte (viewer/, match/, home/, ScoreRace…)
 src/lib/               cálculo de evaluación, formato, preferencias de lectura, modelos de vista
 public/data/games/     análisis de motor precalculado, un archivo por partida
 scripts/               procesamiento de datos (PGN → esqueletos → análisis → validación)
@@ -90,6 +93,7 @@ npm run data:skeleton    # crea los JSON de los matches desde el catálogo semil
 npm run data:analyze     # análisis con Stockfish, incremental (-- --workers 8 --depth 18)
 npm run data:openings    # nombres de apertura por jugada, sin volver a correr el motor
 npm run data:validate    # marcadores pendientes, coherencia del marcador, referencias cruzadas
+npm run check:contrast   # pares de color de los cuatro modos de lectura contra WCAG 2.2
 ```
 
 ### Créditos

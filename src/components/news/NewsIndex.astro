@@ -1,0 +1,55 @@
+---
+// News front page: the latest story in large, then every champion with their headlines.
+import { Picture } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NewsFeature from './NewsFeature.astro';
+import { championUrl } from '../../lib/champions';
+import { photoAsset } from '../../lib/content';
+import { getNews, newsByChampion, newsIndexUrl, newsItem } from '../../lib/news';
+import { pick, t, type Lang } from '../../i18n/ui';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const other: Lang = lang === 'es' ? 'en' : 'es';
+const [latest] = await getNews();
+const groups = await newsByChampion(lang);
+---
+
+<BaseLayout {lang} title={t(lang, 'news.title')} description={t(lang, 'news.lede')} altPath={newsIndexUrl(other)}>
+  <div class="view">
+    <section class="section">
+      <div class="section-split">
+        <h1 class="section-title">{t(lang, 'news.title')}</h1>
+        <p class="section-side">{t(lang, 'news.lede')}</p>
+      </div>
+    </section>
+    {latest && <NewsFeature {lang} item={await newsItem(latest, lang)} />}
+    <section class="section">
+      <nav class="news-jump" aria-label={t(lang, 'news.jump')}>
+        {groups.map(({ champion }) => <a href={`#${champion.id}`}>{champion.data.short}</a>)}
+      </nav>
+      {groups.map(({ champion, photo, items }) => (
+        <section class="news-group" id={champion.id} aria-labelledby={`news-${champion.id}`}>
+          <a class="news-champion" href={championUrl(lang, champion.id)}>
+            <span class="news-photo"><Picture src={photoAsset(photo.data.file)} formats={['avif', 'webp']} widths={[240, 420]} sizes="(max-width: 640px) 30vw, 16rem" alt="" style={`object-position:${photo.data.focus}`} /></span>
+            <span>
+              <h2 class="news-champion-name" id={`news-${champion.id}`}>{champion.data.short}</h2>
+              <span class="news-champion-reign">{t(lang, 'champion.title')} {pick(champion.data.reign, lang)}</span>
+            </span>
+          </a>
+          <ul class="news-list">
+            {items.map((item) => (
+              <li>
+                <a class="news-row" href={item.href}>
+                  <span class="news-year">{item.year}</span>
+                  <strong class="news-title">{item.title}</strong>
+                  <span class="news-lead">{item.lead}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </section>
+  </div>
+</BaseLayout>

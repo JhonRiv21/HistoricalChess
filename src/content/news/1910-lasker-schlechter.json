@@ -1,0 +1,45 @@
+{
+  "match": "1910-lasker-schlechter",
+  "champions": [
+    "lasker"
+  ],
+  "photo": "lasker-1909-eugene",
+  "title": {
+    "es": "Lasker se prepara para perder la corona",
+    "en": "Lasker prepares to lose the crown"
+  },
+  "lead": {
+    "es": "Dos días antes de la última partida, el campeón escribió en un diario que probablemente sería derrotado.",
+    "en": "Two days before the last game, the champion wrote in a newspaper that he would probably be beaten."
+  },
+  "body": {
+    "es": [
+      "Carl Schlechter tenía fama de pacífico: cerca de ocho de cada diez partidas suyas terminaban en tablas. Por eso sorprendió verlo un punto arriba del campeón con una sola partida por jugar.",
+      "En el New York Evening Post, Lasker admitió que quizá perdería por primera vez en su vida, y dijo que en ese caso el título quedaría en manos de un buen hombre. Schlechter arriesgó en la décima partida, perdió y el match terminó 5 a 5.",
+      "Queda una duda que nadie ha resuelto: si Schlechter necesitaba ganar por dos puntos. Esa regla aparece en un acuerdo de 1908, pensado para 30 partidas, pero las condiciones finales del match nunca se encontraron publicadas. El historiador Edward Winter pide más cautela con este match que con ningún otro."
+    ],
+    "en": [
+      "Carl Schlechter had a peaceful reputation: around eight in ten of his games were drawn. So it was a surprise to see him a point ahead of the champion with one game left.",
+      "In the New York Evening Post, Lasker admitted that he might lose for the first time in his life, and said that the title would then be in the hands of a good man. Schlechter took risks in the tenth game, lost, and the match ended 5–5.",
+      "One question has never been settled: whether Schlechter needed to win by two points. That rule appears in a 1908 agreement meant for 30 games, but the final terms have never been found in print. The historian Edward Winter asks for more caution with this match than with any other."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Edward Winter",
+      "url": "https://www.chesshistory.com/winter/extra/laskerschlechter.html"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1910_(Lasker–Schlechter)"
+    },
+    {
+      "label": "OlimpBase",
+      "url": "https://www.olimpbase.org/ind-wcc/wc1910s-wch.html"
+    },
+    {
+      "label": "Wikipedia (Emanuel Lasker)",
+      "url": "https://en.wikipedia.org/wiki/Emanuel_Lasker"
+    }
+  ]
+}

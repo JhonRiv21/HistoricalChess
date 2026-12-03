@@ -460,58 +460,6 @@
       "round": 34
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Antes del match, Capablanca le llevaba ventaja a Alekhine con 4 victorias, 1 derrota y 5 tablas en sus partidas anteriores.",
-        "en": "Before the match, Capablanca led Alekhine with 4 wins, 1 loss and 5 draws in their previous games."
-      },
-      "source": {
-        "label": "Mark Weeks",
-        "url": "https://www.mark-weeks.com/chess/27ac$wix.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "Se jugó con las «reglas de Londres» de 1922: el Club Argentino de Ajedrez ofreció una bolsa de 10.000 dólares; el campeón cobraba primero el 20 %, y del resto el ganador se llevaba el 60 % y el perdedor el 40 %.",
-        "en": "It was played under the 1922 \"London Rules\": the Club Argentino de Ajedrez offered a $10,000 purse; the champion first received 20%, and of the rest the winner took 60% and the loser 40%."
-      },
-      "source": {
-        "label": "Edward Winter",
-        "url": "https://www.chesshistory.com/winter/extra/capablancaalekhine1927.html"
-      }
-    },
-    {
-      "text": {
-        "es": "Alekhine, nacido en Rusia, se nacionalizó francés en pleno match, el 5 de noviembre de 1927.",
-        "en": "Russian-born Alekhine became a naturalised French citizen during the match, on 5 November 1927."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1927"
-      }
-    },
-    {
-      "text": {
-        "es": "Se ha dicho muchas veces que un 5 a 5 en victorias habría dejado el match empatado, pero Edward Winter no encontró pruebas documentales: las reglas de Londres no mencionan esa condición.",
-        "en": "It has often been said that a 5–5 score in wins would have ended the match drawn, but Edward Winter found no documentary evidence: the London Rules make no mention of such a condition."
-      },
-      "source": {
-        "label": "Edward Winter",
-        "url": "https://www.chesshistory.com/winter/extra/capablancaalekhine1927.html"
-      }
-    },
-    {
-      "text": {
-        "es": "El presidente de Argentina, Marcelo Torcuato de Alvear, visitó el match.",
-        "en": "The President of Argentina, Marcelo Torcuato de Alvear, visited the match."
-      },
-      "source": {
-        "label": "Edward Winter",
-        "url": "https://www.chesshistory.com/winter/extra/capablancaalekhine1927.html"
-      }
-    }
-  ],
   "photos": [
     "alekhine-capablanca-1927",
     "capablanca-derujinsky-1922",
@@ -522,6 +470,14 @@
   "cover": [
     {
       "photo": "alekhine-capablanca-1927"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "capablanca-1921-rol"
+    },
+    {
+      "photo": "alekhine-1924-bain"
     }
   ],
   "videos": [

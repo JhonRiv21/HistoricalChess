@@ -1,0 +1,42 @@
+{
+  "match": "1894-lasker-steinitz",
+  "champions": [
+    "lasker",
+    "steinitz"
+  ],
+  "photo": "lasker-steinitz-1894-philadelphia",
+  "title": {
+    "es": "Lasker no junta el dinero y Steinitz le hace rebaja",
+    "en": "Lasker cannot raise the money, so Steinitz lowers the price"
+  },
+  "lead": {
+    "es": "El retador quería jugar por 5.000 dólares. Al final cada bando puso 2.000.",
+    "en": "The challenger wanted to play for $5,000. In the end each side put up $2,000."
+  },
+  "body": {
+    "es": [
+      "A Lasker, de 25 años, le costaba encontrar quien lo respaldara. El acuerdo bajó de 5.000 dólares a 3.000 y luego a 2.000, siempre con el visto bueno del campeón.",
+      "El match viajó por tres ciudades: ocho partidas en Nueva York, tres en Filadelfia y las últimas en Montreal. Según el maestro Jack Peters, Lasker cambiaba las damas pronto a propósito, porque había notado que Steinitz dudaba en las posiciones simples.",
+      "Mientras jugaban, una revista británica todavía presentaba a Steinitz como dueño del título desde hacía 28 años. Contaba desde su victoria sobre Anderssen, en 1866. Años después, Lasker diría que su rival era, antes que un jugador, un pensador digno de una universidad."
+    ],
+    "en": [
+      "Lasker, aged 25, struggled to find backers. The stake dropped from $5,000 to $3,000 and then to $2,000, each time with the champion’s consent.",
+      "The match moved through three cities: eight games in New York, three in Philadelphia and the rest in Montreal. According to the master Jack Peters, Lasker traded queens early on purpose, having noticed that Steinitz hesitated in simple positions.",
+      "While they played, a British magazine still described Steinitz as holder of the title for 28 years, counting from his win over Anderssen in 1866. Years later, Lasker would say that his rival was less a player than a thinker worthy of a university."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1894"
+    },
+    {
+      "label": "Mark Weeks",
+      "url": "https://www.mark-weeks.com/chess/z4ls$wix.htm"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_Steinitz"
+    }
+  ]
+}

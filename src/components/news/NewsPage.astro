@@ -1,0 +1,57 @@
+---
+// One story: photo and headline, the text, where the data comes from and more about the same champion.
+import { Picture } from 'astro:assets';
+import { getEntries, getEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NewsCard from './NewsCard.astro';
+import { championUrl } from '../../lib/champions';
+import { matchUrl, photoAsset } from '../../lib/content';
+import { credit } from '../../lib/images';
+import { newsAbout, newsIndexUrl, newsItem, newsUrl, sourceNames, type News } from '../../lib/news';
+import { pick, t, type Lang } from '../../i18n/ui';
+
+interface Props { lang: Lang; news: News }
+const { lang, news } = Astro.props;
+const other: Lang = lang === 'es' ? 'en' : 'es';
+const [item, match, champions] = await Promise.all([newsItem(news, lang), getEntry(news.data.match), getEntries(news.data.champions)]);
+const lead = champions[0]!;
+// Three more stories of this champion, the ones around this one.
+const all = await newsAbout(lead.id);
+const start = Math.max(0, Math.min(all.findIndex((n) => n.id === news.id) - 1, all.length - 4));
+const more = await Promise.all(all.slice(start, start + 4).filter((n) => n.id !== news.id).map((n) => newsItem(n, lang)));
+---
+
+<BaseLayout {lang} title={item.title} description={item.lead} altPath={newsUrl(other, news.id)}>
+  <div class="view">
+    <nav class="crumbs" aria-label="breadcrumb"><a href={newsIndexUrl(lang)}>{t(lang, 'news.all')}</a> / <a href={`${newsIndexUrl(lang)}#${lead.id}`}>{lead.data.short}</a> / {item.year}</nav>
+    <article>
+      <header class="news-feature is-page">
+        <div class="news-photo"><Picture src={photoAsset(item.photo.data.file)} formats={['avif', 'webp']} widths={[420, 720, 1080]} sizes="(max-width: 820px) 100vw, 50vw" alt={pick(item.photo.data.alt, lang)} style={`object-position:${item.photo.data.focus}`} loading="eager" /></div>
+        <div class="news-feature-copy">
+          <p class="news-year">{item.year}</p>
+          <h1 class="news-headline">{item.title}</h1>
+          <p class="lede">{item.lead}</p>
+        </div>
+      </header>
+      <div class="section">
+        <div class="news-article">
+          <div class="news-body">
+            {news.data.body[lang].map((paragraph) => <p>{paragraph}</p>)}
+            <p class="news-note">{t(lang, 'news.sources').replace('{names}', sourceNames(news, lang))}</p>
+          </div>
+          <aside class="news-aside">
+            <a class="btn btn-primary" href={matchUrl(lang, match.id)}>{t(lang, 'news.match').replace('{year}', String(item.year))}</a>
+            {champions.map((c) => <a class="btn" href={championUrl(lang, c.id)}>{c.data.name}</a>)}
+            <p class="news-note">{pick(item.photo.data.caption, lang)} {credit(item.photo)}</p>
+          </aside>
+        </div>
+      </div>
+    </article>
+    {more.length > 0 && (
+      <section class="section">
+        <h2 class="section-title">{t(lang, 'news.more').replace('{name}', lead.data.short)}</h2>
+        <ul class="news-grid">{more.map((m) => <li><NewsCard item={m} /></li>)}</ul>
+      </section>
+    )}
+  </div>
+</BaseLayout>

@@ -1,13 +1,14 @@
 ---
-import { getEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import HeroLineup from '../../components/HeroLineup.svelte';
+import ChampionsWall from '../../components/ChampionsWall.astro';
+import PosterHero from '../../components/home/PosterHero.astro';
+import Duel from '../../components/match/Duel.astro';
+import ResultsBoard from '../../components/match/ResultsBoard.astro';
 import Timeline from '../../components/Timeline.astro';
-import { FEATURED } from '../../data/featured';
-import { getMatches, matchUrl, playerOf } from '../../lib/content';
-import { championUrl, championsUrl } from '../../lib/champions';
-import { responsive } from '../../lib/images';
-import { LANGS, pick, t, type Lang } from '../../i18n/ui';
+import { FEATURED_MATCH } from '../../data/site';
+import { getMatches, matchUrl } from '../../lib/content';
+import { scoreRace } from '../../lib/match-view';
+import { LANGS, t, type Lang } from '../../i18n/ui';
 
 export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang } }));
@@ -15,34 +16,35 @@ export function getStaticPaths() {
 
 const lang = Astro.params.lang as Lang;
 const matches = await getMatches();
-
-const champions = await Promise.all(FEATURED.map(async (f) => {
-  const match = matches.find((m) => m.id === f.matchSlug);
-  const player = match && playerOf(match.data, f.id);
-  const photo = await getEntry('photos', f.photo);
-  if (!match || !player || !photo) throw new Error(`Featured champion ${f.id}: missing match, player or photo`);
-  return {
-    id: f.id,
-    name: player.name,
-    short: player.short,
-    country: pick(player.country, lang),
-    reign: f.reign,
-    line: pick(f.line, lang),
-    image: { ...(await responsive(photo.data.file, [360, 640, 960])), focus: photo.data.focus },
-    href: matchUrl(lang, match.id),
-    cta: `${t(lang, 'hero.openMatch')} ${match.data.year}`,
-    memorialHref: championUrl(lang, f.id),
-  };
-}));
+const featured = matches.find((m) => m.id === FEATURED_MATCH);
+const race = featured && scoreRace(featured.data, featured.id, lang);
+if (!featured || !race) throw new Error(`Featured match not found: ${FEATURED_MATCH}`);
 ---
 
 <BaseLayout lang={lang} title={t(lang, 'site.name')} description={t(lang, 'site.tagline')} altPath={`/${lang === 'es' ? 'en' : 'es'}/`}>
   <div class="view view-home">
-    <HeroLineup client:load {lang} {champions} memorialHref={championsUrl(lang)} />
-    <section class="section intro" id="timeline">
-      <h1 class="section-title">{t(lang, 'home.title')}</h1>
-      <p class="lede">{t(lang, 'home.lede')}</p>
+    <PosterHero {lang} />
+    <Duel {lang} match={featured} />
+    <section class="section">
+      <div class="section-split">
+        <h2 class="section-title">{t(lang, 'home.featuredTitle')}</h2>
+        <div class="section-side">
+          <p>{t(lang, 'home.featuredText')}</p>
+          <a class="btn" href={matchUrl(lang, featured.id)}>{t(lang, 'home.featuredCta')}</a>
+        </div>
+      </div>
+      <ResultsBoard {lang} a={race.a.short} b={race.b.short} games={race.games} label={t(lang, 'match.progress')} />
+    </section>
+    <section class="section is-raised" id="timeline">
+      <div class="section-split">
+        <h2 class="section-title">{t(lang, 'home.title')}</h2>
+        <p class="section-side">{t(lang, 'home.lede')}</p>
+      </div>
       <Timeline {lang} {matches} />
+    </section>
+    <section class="section is-flush" id="champions">
+      <h2 class="section-title">{t(lang, 'home.champions')}</h2>
+      <ChampionsWall {lang} />
     </section>
   </div>
 </BaseLayout>

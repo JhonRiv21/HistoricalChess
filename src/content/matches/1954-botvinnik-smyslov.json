@@ -339,48 +339,6 @@
       "round": 24
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El match se inauguró el 16 de marzo en la Sala de Conciertos Chaikovski, ante unos 2000 espectadores.",
-        "en": "The match opened on 16 March at the Tchaikovsky Concert Hall, in front of some 2,000 spectators."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1954",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1954"
-      }
-    },
-    {
-      "text": {
-        "es": "El público era tan ruidoso que a mitad del match se instaló en la sala un cartel de «Silencio, por favor».",
-        "en": "The crowds were so noisy that a \"Silence, please\" sign was put up in the hall halfway through the match."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1954",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1954"
-      }
-    },
-    {
-      "text": {
-        "es": "El interés era tal que Harry Golombek, de British Chess Magazine, contó que la fila para conseguir entradas medía media milla, unos 800 metros.",
-        "en": "Interest was so high that Harry Golombek of British Chess Magazine reported the queue for tickets was half a mile long."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1954",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1954"
-      }
-    },
-    {
-      "text": {
-        "es": "Cada jugador ganó siete partidas y hubo diez tablas.",
-        "en": "Each player won seven games and there were ten draws."
-      },
-      "source": {
-        "label": "Mark Weeks: 1954 Botvinnik - Smyslov",
-        "url": "https://www.mark-weeks.com/chess/5254$wix.htm"
-      }
-    }
-  ],
   "photos": [
     "smyslov-1954",
     "euwe-botvinnik-1948",
@@ -390,6 +348,16 @@
     {
       "photo": "botvinnik-smyslov-1957",
       "focus": "3% 50%"
+    },
+    {
+      "photo": "smyslov-1954"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "euwe-botvinnik-1948",
+      "focus": "70% 34%",
+      "zoom": 2.5
     },
     {
       "photo": "smyslov-1954"

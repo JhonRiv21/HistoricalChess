@@ -1,0 +1,33 @@
+{
+  "match": "2016-carlsen-karjakin",
+  "champions": [
+    "carlsen"
+  ],
+  "photo": "ceremony-2016-carlsen",
+  "title": {
+    "es": "Carlsen abre con la Trompowsky tres días después de la elección de Trump",
+    "en": "Carlsen opens with the Trompowsky three days after Trump’s election"
+  },
+  "lead": {
+    "es": "El nombre de la apertura llenó de preguntas la primera conferencia de prensa en Nueva York.",
+    "en": "The name of the opening filled the first press conference in New York with questions."
+  },
+  "body": {
+    "es": [
+      "El match se jugó en Manhattan, en el Fulton Market Building. Tras siete tablas, Carlsen perdió la octava partida, se fue de la conferencia de prensa y recibió una multa. Tras apelar, quedó en el 5 % de su premio.",
+      "Empató el match en la décima y sorprendió en la doceava, con tablas en 30 jugadas. Les tomó 35 minutos. Ninguna partida del campeonato del mundo había terminado tan rápido.",
+      "Así el match se fue al desempate rápido, y ahí ganó 3 a 1."
+    ],
+    "en": [
+      "The match was played in Manhattan, at the Fulton Market Building. After seven draws, Carlsen lost game eight, left the press conference and was fined. After an appeal, it came to 5% of his prize.",
+      "He levelled the match in game ten and surprised everyone in game twelve with a 30-move draw. It took 35 minutes. No world championship game had ever finished so quickly.",
+      "That sent the match to the rapid tiebreak, and there he won 3–1."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2016"
+    }
+  ]
+}

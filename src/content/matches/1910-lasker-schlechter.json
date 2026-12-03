@@ -197,58 +197,6 @@
       "round": 10
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El historiador Edward Winter advierte: «Ningún evento de ajedrez exige más cautela a los historiadores que el match Lasker contra Schlechter». Nunca se encontraron publicadas las condiciones exactas.",
-        "en": "Historian Edward Winter warns: \"No chess event requires greater caution by historians than the Lasker v Schlechter match.\" The exact conditions have never been found in print."
-      },
-      "source": {
-        "label": "Edward Winter",
-        "url": "https://www.chesshistory.com/winter/extra/laskerschlechter.html"
-      }
-    },
-    {
-      "text": {
-        "es": "Dos días antes de la última partida, Lasker escribió en el New York Evening Post: «Parece probable que por primera vez en mi vida yo sea el perdedor. Si eso ocurre, un buen hombre habrá ganado el Campeonato del Mundo».",
-        "en": "Two days before the last game, Lasker wrote in the New York Evening Post: \"it appears probable that for the first time in my life I shall be the loser. If that should happen a good man will have won the World Championship.\""
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1910_(Lasker–Schlechter)"
-      }
-    },
-    {
-      "text": {
-        "es": "La regla de ganar por dos puntos sí figura en un acuerdo de 1908 para un match a 30 partidas, que luego se redujo a diez.",
-        "en": "A two-point-margin rule does appear in a 1908 agreement for a 30-game match, which was later cut to ten games."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1910_(Lasker–Schlechter)"
-      }
-    },
-    {
-      "text": {
-        "es": "Las cinco primeras partidas se jugaron en Viena y las cinco últimas en Berlín.",
-        "en": "The first five games were played in Vienna and the last five in Berlin."
-      },
-      "source": {
-        "label": "OlimpBase",
-        "url": "https://www.olimpbase.org/ind-wcc/wc1910s-wch.html"
-      }
-    },
-    {
-      "text": {
-        "es": "Schlechter era famoso por su estilo pacífico: cerca del 80 % de sus partidas terminaban en tablas.",
-        "en": "Schlechter was famous for his peaceful style: about 80% of his games ended in draws."
-      },
-      "source": {
-        "label": "Wikipedia (Emanuel Lasker)",
-        "url": "https://en.wikipedia.org/wiki/Emanuel_Lasker"
-      }
-    }
-  ],
   "photos": [
     "lasker-1909-eugene",
     "schlechter-1896",

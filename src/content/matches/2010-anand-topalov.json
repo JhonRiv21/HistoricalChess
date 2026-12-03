@@ -221,48 +221,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "La erupción del volcán islandés Eyjafjallajökull dejó a Anand varado en Fráncfort. Llegó a Sofía tras 40 horas por carretera y la primera partida se aplazó un día.",
-        "en": "The eruption of the Icelandic volcano Eyjafjallajökull left Anand stranded in Frankfurt. He reached Sofia after a 40-hour road trip, and the first game was postponed by one day."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2010"
-      }
-    },
-    {
-      "text": {
-        "es": "Para prepararse, Topalov usó una supercomputadora IBM Blue Gene/P de 8.192 procesadores con el programa Rybka.",
-        "en": "To prepare, Topalov used an IBM Blue Gene/P supercomputer with 8,192 processors running the Rybka engine."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2010"
-      }
-    },
-    {
-      "text": {
-        "es": "El equipo de Topalov quiso imponer las «reglas de Sofía», que prohíben ofrecer tablas. Anand se negó, y Danailov dijo que Topalov no le ofrecería tablas ni le hablaría.",
-        "en": "Topalov's team wanted to impose the \"Sofia rules\", which ban draw offers. Anand refused, and Danailov said Topalov would neither offer him a draw nor speak to him."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2010"
-      }
-    },
-    {
-      "text": {
-        "es": "Durante la quinta partida hubo un apagón de trece minutos por una falla eléctrica en el centro de Sofía.",
-        "en": "During game five there was a thirteen-minute power cut caused by an electrical failure in central Sofia."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2010"
-      }
-    }
-  ],
   "photos": [
     "anand-2010",
     "topalov-2008",

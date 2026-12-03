@@ -328,48 +328,6 @@
       "ply": 127
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Sevilla presentó su candidatura como preparación para la Exposición Universal de 1992, y el match se jugó en el Teatro Lope de Vega, restaurado justo antes.",
-        "en": "Seville bid for the match as preparation for the 1992 World Expo, and it was played in the Teatro Lope de Vega, refurbished just beforehand."
-      },
-      "source": {
-        "label": "Mark Weeks: 1987 Kasparov - Karpov Highlights",
-        "url": "https://www.mark-weeks.com/chess/87kk$$.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "A último momento, los organizadores pidieron cambiar las cuatro torres del tablero por miniaturas de monumentos sevillanos del siglo XIII, y los dos jugadores aceptaron de inmediato.",
-        "en": "At the last moment the organisers asked to replace the four rooks with miniature replicas of 13th-century Seville monuments, and both players agreed immediately."
-      },
-      "source": {
-        "label": "Mark Weeks: 1987 Kasparov - Karpov Highlights",
-        "url": "https://www.mark-weeks.com/chess/87kk$$.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "El excampeón Boris Spassky fue el comentarista principal del match.",
-        "en": "Former champion Boris Spassky was the chief commentator of the match."
-      },
-      "source": {
-        "label": "Mark Weeks: 1987 Kasparov - Karpov Highlights",
-        "url": "https://www.mark-weeks.com/chess/87kk$$.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "La bolsa era de 2,8 millones de francos suizos.",
-        "en": "The prize fund was 2.8 million Swiss francs."
-      },
-      "source": {
-        "label": "Mark Weeks: 1987 Kasparov - Karpov Highlights",
-        "url": "https://www.mark-weeks.com/chess/87kk$$.htm"
-      }
-    }
-  ],
   "photos": [
     "kasparov-karpov-1988",
     "kasparov-1988-optiebeurs",

@@ -294,48 +294,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El 20 de julio de 2022, Magnus Carlsen anunció que no defendería su título.",
-        "en": "On 20 July 2022 Magnus Carlsen announced that he would not defend his title."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2023"
-      }
-    },
-    {
-      "text": {
-        "es": "Ding entró al Torneo de Candidatos por rating, como reemplazo de Sergey Karjakin, a quien la FIDE había excluido.",
-        "en": "Ding got into the Candidates on rating, as a replacement for Sergey Karjakin, whom FIDE had barred."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2023"
-      }
-    },
-    {
-      "text": {
-        "es": "Ding fue el primer chino en ser campeón mundial; junto con Ju Wenjun, campeona femenina, China pasó a tener los dos títulos mundiales.",
-        "en": "Ding became the first Chinese world champion; together with women's champion Ju Wenjun, China held both world titles."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2023"
-      }
-    },
-    {
-      "text": {
-        "es": "Antes de 2023, solo dos campeonatos indiscutidos se habían jugado sin el campeón defensor: 1948, tras la muerte de Alekhine, y 1975, cuando Fischer no defendió su título.",
-        "en": "Before 2023, only two undisputed championships had been played without the defending champion: 1948, after Alekhine's death, and 1975, when Fischer did not defend his title."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2023"
-      }
-    }
-  ],
   "photos": [
     "wcc-2023-game1",
     "wcc-2023-tiebreak",

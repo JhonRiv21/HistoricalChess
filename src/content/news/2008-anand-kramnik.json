@@ -1,0 +1,34 @@
+{
+  "match": "2008-anand-kramnik",
+  "champions": [
+    "anand",
+    "kramnik"
+  ],
+  "photo": "anand-kramnik-2008",
+  "title": {
+    "es": "Carlsen ayudó al campeón que años después iba a destronar",
+    "en": "Carlsen helped the champion he would later dethrone"
+  },
+  "lead": {
+    "es": "Anand contó después del match que el joven noruego había colaborado en su preparación.",
+    "en": "Anand revealed after the match that the young Norwegian had helped him prepare."
+  },
+  "body": {
+    "es": [
+      "Magnus Carlsen tenía 17 años. Cinco más tarde se sentaría frente a Anand en Chennai para quitarle la corona.",
+      "En Bonn, el rival era Kramnik, que tenía derecho al match después de perder el título en México. Anand lo sorprendió en la apertura y ganó tres de las primeras seis partidas.",
+      "Los dos evitaron un comienzo muy conocido durante casi todo el match. El peón de rey solo salió primero en la partida 11, la que cerró el campeonato."
+    ],
+    "en": [
+      "Magnus Carlsen was 17. Five years later he would sit across from Anand in Chennai to take his crown.",
+      "In Bonn the opponent was Kramnik, who was entitled to the match after losing the title in Mexico. Anand surprised him in the opening and won three of the first six games.",
+      "For almost the whole match both avoided a very familiar start. The king’s pawn went first only in game 11, the one that closed the championship."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2008"
+    }
+  ]
+}

@@ -252,48 +252,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Kasparov no ganó ninguna partida: Kramnik terminó con dos victorias, trece tablas y ninguna derrota.",
-        "en": "Kasparov did not win a single game: Kramnik finished with two wins, thirteen draws and no losses."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2000"
-      }
-    },
-    {
-      "text": {
-        "es": "En 1998, Alexei Shirov le había ganado a Kramnik un match clasificatorio para enfrentar a Kasparov, pero ese match por el título nunca se concretó.",
-        "en": "In 1998 Alexei Shirov had beaten Kramnik in a qualifying match to face Kasparov, but that title match never happened."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2000"
-      }
-    },
-    {
-      "text": {
-        "es": "Después de este match, la Defensa Berlinesa se volvió muy popular como arma sólida para las negras.",
-        "en": "After this match the Berlin Defence became hugely popular as a solid weapon for Black."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2000"
-      }
-    },
-    {
-      "text": {
-        "es": "Se jugó en los estudios de televisión Riverside, en Hammersmith, con una bolsa de 2 millones de dólares.",
-        "en": "It was played at the Riverside television studios in Hammersmith, with a prize fund of 2 million dollars."
-      },
-      "source": {
-        "label": "Mark Weeks – World Chess Championship",
-        "url": "https://www.mark-weeks.com/chess/a0a1kkix.htm"
-      }
-    }
-  ],
   "photos": [
     "kasparov-kramnik-2001",
     "anand-kasparov-2000",
@@ -307,6 +265,17 @@
     {
       "photo": "kasparov-kramnik-2001",
       "focus": "100% 40%"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "anand-kasparov-2000",
+      "focus": "100% 50%"
+    },
+    {
+      "photo": "kramnik-2000-dortmund",
+      "focus": "0% 0%",
+      "zoom": 1.4
     }
   ],
   "videos": [

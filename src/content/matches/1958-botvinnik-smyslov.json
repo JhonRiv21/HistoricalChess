@@ -316,48 +316,6 @@
       "round": 23
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El premio fijado para el ganador era de 5000 rublos.",
-        "en": "The prize fund was set at 5,000 roubles for the winner."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1958",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1958"
-      }
-    },
-    {
-      "text": {
-        "es": "Smyslov contó después que su salud sufrió durante la revancha, porque enfermó de neumonía, pero reconoció que Botvinnik se había preparado a fondo.",
-        "en": "Smyslov later said his health suffered during the rematch, as he came down with pneumonia, but he acknowledged that Botvinnik had prepared very thoroughly."
-      },
-      "source": {
-        "label": "Wikipedia: Vasily Smyslov",
-        "url": "https://en.wikipedia.org/wiki/Vasily_Smyslov"
-      }
-    },
-    {
-      "text": {
-        "es": "Sumando sus tres matches por el título, Smyslov ganó 18 partidas, Botvinnik 17 y hubo 34 tablas; aun así, Smyslov fue campeón solo un año.",
-        "en": "Across their three title matches, Smyslov won 18 games, Botvinnik 17, and 34 were drawn; even so, Smyslov was champion for only one year."
-      },
-      "source": {
-        "label": "Wikipedia: Vasily Smyslov",
-        "url": "https://en.wikipedia.org/wiki/Vasily_Smyslov"
-      }
-    },
-    {
-      "text": {
-        "es": "El regreso de Botvinnik se vio como un símbolo de los ideales de la llamada edad de oro del ajedrez soviético.",
-        "en": "Botvinnik's comeback was seen as emblematic of the ideals of the so-called golden age of Soviet chess."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1958",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1958"
-      }
-    }
-  ],
   "photos": [
     "botvinnik-smyslov-1957",
     "smyslov-1956",
@@ -371,6 +329,18 @@
     {
       "photo": "botvinnik-smyslov-1957",
       "focus": "3% 50%"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "smyslov-1956",
+      "focus": "95% 10%",
+      "zoom": 1.8
+    },
+    {
+      "photo": "botvinnik-smyslov-1957",
+      "focus": "6% 62%",
+      "zoom": 2
     }
   ],
   "videos": [

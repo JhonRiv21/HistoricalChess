@@ -1,0 +1,16 @@
+---
+// A story in a grid: photo, year, headline and lead. The whole card is one link.
+import { Picture } from 'astro:assets';
+import { photoAsset } from '../../lib/content';
+import type { NewsItem } from '../../lib/news';
+
+interface Props { item: NewsItem }
+const { item } = Astro.props;
+---
+
+<a class="news-card" href={item.href}>
+  <span class="news-photo"><Picture src={photoAsset(item.photo.data.file)} formats={['avif', 'webp']} widths={[360, 640]} sizes="(max-width: 600px) 90vw, 30vw" alt="" style={`object-position:${item.photo.data.focus}`} /></span>
+  <span class="news-year">{item.year}</span>
+  <strong class="news-title">{item.title}</strong>
+  <span class="news-lead">{item.lead}</span>
+</a>

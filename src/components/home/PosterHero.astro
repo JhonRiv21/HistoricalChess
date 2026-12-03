@@ -1,0 +1,23 @@
+---
+// Home poster: the headline over hatched squares and a knight on a giant corner of the board.
+// Black's knight in the light theme, White's in the dark one; CSS shows the right piece.
+import { t, type Lang } from '../../i18n/ui';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const SPRITE = '/cm-chessboard/pieces/standard.svg';
+---
+
+<section class="poster">
+  <div class="poster-copy">
+    <h1 class="poster-title">{t(lang, 'hero.title')}</h1>
+    <div class="poster-actions">
+      <a class="btn btn-primary btn-large" href="#timeline">{t(lang, 'hero.cta')}</a>
+      <p>{t(lang, 'hero.span')}</p>
+    </div>
+  </div>
+  <div class="poster-board" aria-hidden="true">
+    <svg class="poster-piece is-black" viewBox="0 0 40 40"><use href={`${SPRITE}#bn`} /></svg>
+    <svg class="poster-piece is-white" viewBox="0 0 40 40"><use href={`${SPRITE}#wn`} /></svg>
+  </div>
+</section>

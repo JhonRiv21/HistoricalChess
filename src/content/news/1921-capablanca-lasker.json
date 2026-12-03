@@ -1,0 +1,38 @@
+{
+  "match": "1921-capablanca-lasker",
+  "champions": [
+    "capablanca",
+    "lasker"
+  ],
+  "photo": "capablanca-1921-rol",
+  "title": {
+    "es": "Lasker regala la corona y nadie se la acepta",
+    "en": "Lasker gives the crown away and nobody accepts it"
+  },
+  "lead": {
+    "es": "En 1920 nombró heredero a Capablanca. La prensa le exigió que el título se ganara jugando.",
+    "en": "In 1920 he named Capablanca his heir. The press insisted that the title be won over the board."
+  },
+  "body": {
+    "es": [
+      "Los dos llevaban una década discutiendo. Capablanca lo desafió en 1911, se pelearon por las condiciones y no se volvieron a hablar hasta 1914. Seis años más tarde, en otra disputa, Lasker renunció y declaró campeón al cubano.",
+      "La prensa de ajedrez no aceptó que un campeón pudiera elegir sucesor. Entonces los aficionados de La Habana reunieron 20.000 dólares con una condición: que el match se jugara allí. Lasker aceptó ir como retador.",
+      "Según Ossip Bernstein, viajó sin prepararse. No descansó, no miró las partidas de Capablanca ni estudió sus aperturas. Abandonó después de la partida 14, sin haber ganado ninguna."
+    ],
+    "en": [
+      "They had been arguing for a decade. Capablanca challenged him in 1911, they fell out over the terms and did not speak again until 1914. Six years later, in another dispute, Lasker resigned and declared the Cuban champion.",
+      "The chess press did not accept that a champion could choose a successor. Fans in Havana then raised $20,000 on one condition: the match had to be played there. Lasker agreed to come as the challenger.",
+      "According to Ossip Bernstein, he travelled unprepared. He did not rest, did not look at Capablanca’s games and did not study his openings. He gave up after game 14 without having won one."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1921"
+    },
+    {
+      "label": "Wikipedia (Emanuel Lasker)",
+      "url": "https://en.wikipedia.org/wiki/Emanuel_Lasker"
+    }
+  ]
+}

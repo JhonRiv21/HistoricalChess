@@ -296,58 +296,6 @@
       "round": 18
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "En 1887 Steinitz escribió en su propia revista: «Sé que no estoy en condiciones de ser el campeón, y no es probable que lleve ese título para siempre».",
-        "en": "In 1887 Steinitz wrote in his own magazine: \"I know I am not fit to be the champion, and I am not likely to bear that title for ever.\""
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1890–1891"
-      }
-    },
-    {
-      "text": {
-        "es": "Max Weiss, que empató el primer puesto en Nueva York 1889, prefirió volver a su trabajo en el banco Rothschild antes que disputar el título.",
-        "en": "Max Weiss, who tied for first at New York 1889, preferred to go back to his job at the Rothschild bank rather than play for the title."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1890–1891"
-      }
-    },
-    {
-      "text": {
-        "es": "Para prepararse, Gunsberg jugó antes un match contra Chigorin a diez victorias, que terminó empatado 11½ a 11½.",
-        "en": "To prepare, Gunsberg first played a first-to-ten-wins match against Chigorin, which ended level at 11½ each."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1890–1891"
-      }
-    },
-    {
-      "text": {
-        "es": "Ganaba el primero en llegar a diez victorias, sin contar las tablas, o el que tuviera más victorias tras 20 partidas. Steinitz fue declarado ganador porque, a falta de una partida, ya llevaba dos puntos de ventaja.",
-        "en": "The winner was the first to ten wins, draws not counting, or whoever had more wins after 20 games. Steinitz was declared the winner because he led by two points with only one game left."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1890–1891"
-      }
-    },
-    {
-      "text": {
-        "es": "El match se jugó en el Manhattan Chess Club de Nueva York.",
-        "en": "The match was played at the Manhattan Chess Club in New York."
-      },
-      "source": {
-        "label": "OlimpBase",
-        "url": "https://www.olimpbase.org/ind-wcc/wc1891-wch.html"
-      }
-    }
-  ],
   "photos": [
     "gunsberg-dore",
     "steinitz-1896",

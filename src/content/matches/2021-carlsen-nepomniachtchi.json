@@ -214,48 +214,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El match estaba previsto para la segunda mitad de 2020, pero se aplazó a 2021 por la pandemia de COVID-19.",
-        "en": "The match was planned for the second half of 2020 but was postponed to 2021 because of the COVID-19 pandemic."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2021"
-      }
-    },
-    {
-      "text": {
-        "es": "El Torneo de Candidatos de Ekaterimburgo se detuvo a mitad de camino en marzo de 2020 por la pandemia y se completó en abril de 2021.",
-        "en": "The Yekaterinburg Candidates Tournament was halted at its halfway point in March 2020 because of the pandemic and completed in April 2021."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2021"
-      }
-    },
-    {
-      "text": {
-        "es": "La sexta partida, de 136 jugadas, es la más larga en la historia del Campeonato del Mundo.",
-        "en": "Game six, at 136 moves, is the longest game in World Championship history."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2021"
-      }
-    },
-    {
-      "text": {
-        "es": "Carlsen terminó el match con cuatro victorias, siete tablas y ninguna derrota.",
-        "en": "Carlsen finished the match with four wins, seven draws and no losses."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2021"
-      }
-    }
-  ],
   "photos": [
     "wcc-2021-game11",
     "dubai-2021-sobyanin",

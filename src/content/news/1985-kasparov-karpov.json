@@ -1,0 +1,34 @@
+{
+  "match": "1985-kasparov-karpov",
+  "champions": [
+    "kasparov",
+    "karpov"
+  ],
+  "photo": "kasparov-1985",
+  "title": {
+    "es": "La partida 16, la mejor entre 64 números de una revista",
+    "en": "Game 16, the best in 64 issues of a magazine"
+  },
+  "lead": {
+    "es": "Los lectores de Chess Informant eligieron la obra de Kasparov por encima de todas las demás.",
+    "en": "Readers of Chess Informant chose Kasparov’s masterpiece above all others."
+  },
+  "body": {
+    "es": [
+      "Kasparov quería jugar en Leningrado, y Londres y Marsella también ofrecieron sede. La FIDE eligió Moscú y la Sala de Conciertos Chaikovski, la misma que Botvinnik y Smyslov habían llenado en 1954.",
+      "En el ranking casi no había diferencia: 2720 puntos para Karpov y 2700 para Kasparov. En la edad sí, porque el campeón tenía 34 años, doce más que su retador.",
+      "Kasparov ganó, pero no pudo celebrar tranquilo. Como Karpov iba adelante cuando se suspendió el match anterior, le habían concedido una revancha automática si perdía. Se jugó al año siguiente."
+    ],
+    "en": [
+      "Kasparov wanted to play in Leningrad, and London and Marseille also made offers. FIDE chose Moscow and the Tchaikovsky Concert Hall, the same one Botvinnik and Smyslov had filled in 1954.",
+      "There was almost no gap in the rankings: 2720 points for Karpov and 2700 for Kasparov. There was one in age, because the champion was 34, twelve years older than his challenger.",
+      "Kasparov won, but could not celebrate in peace. Since Karpov had been ahead when the previous match was stopped, he had been granted an automatic rematch if he lost. It was played the following year."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1985",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1985"
+    }
+  ]
+}

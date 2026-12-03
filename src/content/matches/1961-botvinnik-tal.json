@@ -296,48 +296,6 @@
       "round": 21
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "En 2002, Yuri Averbakh reveló que los médicos de Riga le aconsejaron a Tal postergar el match por su salud. Botvinnik solo aceptaba aplazarlo si médicos de Moscú lo declaraban no apto, y Tal decidió jugar convencido de que igual ganaría.",
-        "en": "In 2002 Yuri Averbakh revealed that Tal's doctors in Riga advised him to postpone the match for health reasons. Botvinnik would only agree if Moscow doctors certified him unfit, and Tal decided to play, thinking he would win anyway."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1961",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1961"
-      }
-    },
-    {
-      "text": {
-        "es": "Con 49 años, Botvinnik es el jugador de más edad en ganar un match por el campeonato del mundo desde que Steinitz, con 55, venció a Chigorin en 1892.",
-        "en": "At 49, Botvinnik is the oldest player to win a world championship match since 55-year-old Steinitz beat Chigorin in 1892."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1961",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1961"
-      }
-    },
-    {
-      "text": {
-        "es": "Las 121 jugadas de la partida 20 fueron récord en los campeonatos del mundo hasta la quinta partida de Karpov–Korchnoi en 1978.",
-        "en": "The 121 moves of game 20 were a world championship record until game five of Karpov–Korchnoi in 1978."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1978",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1978"
-      }
-    },
-    {
-      "text": {
-        "es": "Botvinnik ganó diez partidas, Tal cinco y hubo seis tablas.",
-        "en": "Botvinnik won ten games, Tal five, and six were drawn."
-      },
-      "source": {
-        "label": "Mark Weeks: 1961 Botvinnik - Tal",
-        "url": "https://www.mark-weeks.com/chess/58602wix.htm"
-      }
-    }
-  ],
   "photos": [
     "botvinnik-tal-1960",
     "tal-1964",
@@ -351,6 +309,16 @@
     {
       "photo": "botvinnik-tal-1960",
       "focus": "5% 40%"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "tal-1964"
+    },
+    {
+      "photo": "botvinnik-euwe-1962-schiphol",
+      "focus": "16% 46%",
+      "zoom": 1.7
     }
   ],
   "videos": [

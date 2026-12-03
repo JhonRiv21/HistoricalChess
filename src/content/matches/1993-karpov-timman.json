@@ -321,48 +321,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Short había eliminado a Karpov en la semifinal de candidatos y a Timman en la final; por eso la FIDE los eligió para su match.",
-        "en": "Short had knocked out Karpov in the Candidates semifinal and Timman in the final, which is why FIDE picked them for its match."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1993"
-      }
-    },
-    {
-      "text": {
-        "es": "Con este match y el de Kasparov y Short hubo, por primera vez en la historia, dos campeones mundiales rivales. La división duró hasta 2006.",
-        "en": "With this match and the Kasparov–Short match there were, for the first time ever, two rival world champions. The split lasted until 2006."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1993"
-      }
-    },
-    {
-      "text": {
-        "es": "Karpov recuperó el título de la FIDE que había tenido de 1975 a 1985, antes de perderlo ante Kasparov.",
-        "en": "Karpov regained the FIDE title he had held from 1975 to 1985, before losing it to Kasparov."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1993"
-      }
-    },
-    {
-      "text": {
-        "es": "Las partidas 1 a 12 se jugaron en Zwolle, Arnhem y Ámsterdam; las partidas 13 a 21, en Yakarta.",
-        "en": "Games 1 to 12 were played in Zwolle, Arnhem and Amsterdam; games 13 to 21 in Jakarta."
-      },
-      "source": {
-        "label": "Lichess – Karpov vs. Timman 1993 (PGN)",
-        "url": "https://lichess.org/study/oHnbE1SD"
-      }
-    }
-  ],
   "photos": [
     "karpov-1993",
     "timman-1989",

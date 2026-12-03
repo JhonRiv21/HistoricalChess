@@ -6,7 +6,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { championUrl, championsUrl, hasMemorialAnalysis, memorialGameUrl, resultText, type Champion } from '../../lib/champions';
 import { getMatches, photoAsset } from '../../lib/content';
 import { matchCard } from '../../lib/match-cards';
+import { newsAbout, newsItem } from '../../lib/news';
 import MatchCard from '../MatchCard.astro';
+import NewsCard from '../news/NewsCard.astro';
 import { pick, t, type Lang } from '../../i18n/ui';
 
 interface Props { lang: Lang; champion: Champion }
@@ -15,6 +17,7 @@ const d = champion.data;
 const other: Lang = lang === 'es' ? 'en' : 'es';
 const photo = await getEntry(d.photo);
 const titleMatches = await Promise.all((await getMatches()).filter((m) => d.matches.includes(m.id)).map((m) => matchCard(m, lang)));
+const news = await Promise.all((await newsAbout(champion.id)).map((n) => newsItem(n, lang)));
 const lifespan = d.died ? `${d.born.slice(0, 4)}–${d.died.slice(0, 4)}` : `${t(lang, 'memorial.born')} ${d.born.slice(0, 4)}`;
 ---
 
@@ -23,12 +26,12 @@ const lifespan = d.died ? `${d.born.slice(0, 4)}–${d.died.slice(0, 4)}` : `${t
     <nav class="crumbs" aria-label="breadcrumb"><a href={championsUrl(lang)}>{t(lang, 'memorial.allChampions')}</a> / {d.short}</nav>
     <header class="champion-head">
       <div class="champion-portrait" transition:name={`champion-${champion.id}`}>
-        {photo && <Picture src={photoAsset(photo.data.file)} formats={['avif', 'webp']} widths={[360, 640]} sizes="(max-width: 820px) 90vw, 30vw" alt={pick(photo.data.alt, lang)} style={`object-position:${photo.data.focus}`} loading="eager" />}
+        {photo && <Picture src={photoAsset(photo.data.file)} formats={['avif', 'webp']} widths={[420, 720, 1080]} sizes="(max-width: 820px) 100vw, 50vw" alt={pick(photo.data.alt, lang)} style={`object-position:${photo.data.focus}`} loading="eager" />}
       </div>
       <div class="champion-intro">
-        <span class="lineup-reign">{t(lang, 'hero.champion')} {pick(d.reign, lang)}</span>
-        <h1 class="lineup-title">{d.name}</h1>
-        <span class="lineup-country">{pick(d.country, lang)}, {lifespan}</span>
+        <h1 class="champion-name">{d.name}</h1>
+        <p class="champion-reign">{t(lang, 'champion.title')} {pick(d.reign, lang)}</p>
+        <p class="champion-country">{pick(d.country, lang)}, {lifespan}</p>
         <p class="lede">{pick(d.bio, lang)}</p>
         <p><strong>{t(lang, 'memorial.style')}:</strong> {pick(d.style, lang)}</p>
         {photo && <p class="video-meta">{photo.data.author}, {photo.data.license}</p>}
@@ -56,6 +59,13 @@ const lifespan = d.died ? `${d.born.slice(0, 4)}–${d.died.slice(0, 4)}` : `${t
         <ul class="match-links">
           {titleMatches.map((card) => <li><MatchCard {card} /></li>)}
         </ul>
+      </section>
+    )}
+
+    {news.length > 0 && (
+      <section class="section">
+        <h2 class="section-title">{t(lang, 'news.title')}</h2>
+        <ul class="news-grid">{news.map((item) => <li><NewsCard {item} /></li>)}</ul>
       </section>
     )}
 

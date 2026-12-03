@@ -1,0 +1,33 @@
+{
+  "match": "2018-carlsen-caruana",
+  "champions": [
+    "carlsen"
+  ],
+  "photo": "london-2018-match",
+  "title": {
+    "es": "Doce partidas, doce tablas",
+    "en": "Twelve games, twelve draws"
+  },
+  "lead": {
+    "es": "Es el único campeonato del mundo en que nadie ganó una partida a ritmo lento.",
+    "en": "It is the only world championship in which nobody won a game at the slow pace."
+  },
+  "body": {
+    "es": [
+      "En el papel eran casi iguales: solo tres puntos separaban a Carlsen de Fabiano Caruana, el primero y el segundo del mundo. En el tablero, del barrio londinense de Holborn, no los separó nada durante tres semanas.",
+      "Con poco tiempo en el reloj, la historia era otra. En partidas rápidas, Carlsen le llevaba 91 puntos de ventaja.",
+      "Se notó en el desempate. Ganó las tres partidas y fue campeón por cuarta vez."
+    ],
+    "en": [
+      "On paper they were nearly equal: only three points separated Carlsen from Fabiano Caruana, first and second in the world. On the board, in London’s Holborn district, nothing separated them for three weeks.",
+      "With little time on the clock, it was a different story. In rapid chess, Carlsen had a 91-point lead.",
+      "It showed in the tiebreak. He won all three games and was champion for the fourth time."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2018"
+    }
+  ]
+}

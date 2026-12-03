@@ -1,0 +1,33 @@
+{
+  "match": "1910-lasker-janowski",
+  "champions": [
+    "lasker"
+  ],
+  "photo": "janowski-1896",
+  "title": {
+    "es": "El campeonato de 1909 que nunca existió",
+    "en": "The 1909 championship that never was"
+  },
+  "lead": {
+    "es": "Lasker y Janowski jugaron tres matches en dos años, pero solo uno fue por el título.",
+    "en": "Lasker and Janowski played three matches in two years, but only one was for the title."
+  },
+  "body": {
+    "es": [
+      "El primero, en 1909, terminó empatado con dos victorias por lado. Ese mismo año jugaron otro más largo, que Lasker ganó con siete victorias, dos tablas y una derrota.",
+      "Ese segundo match todavía aparece en algunas listas como campeonato del mundo. Edward Winter revisó los documentos y concluyó que era una exhibición: la corona no estaba en juego.",
+      "La de verdad llegó en Berlín, a fines de 1910. Había que ganar ocho partidas y a Lasker le bastaron once para lograrlo."
+    ],
+    "en": [
+      "The first, in 1909, ended level with two wins each. That same year they played a longer one, which Lasker won with seven wins, two draws and one loss.",
+      "That second match still shows up in some lists as a world championship. Edward Winter went through the documents and concluded that it was an exhibition: the crown was not at stake.",
+      "The real one came in Berlin in late 1910. Eight wins were needed, and Lasker got there in just eleven games."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1910_(Lasker–Janowski)"
+    }
+  ]
+}

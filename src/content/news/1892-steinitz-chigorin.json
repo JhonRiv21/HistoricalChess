@@ -1,0 +1,37 @@
+{
+  "match": "1892-steinitz-chigorin",
+  "champions": [
+    "steinitz"
+  ],
+  "photo": "chigorin-ascharin-1892",
+  "title": {
+    "es": "Dos partidas por telégrafo encienden la revancha",
+    "en": "Two telegraph games spark the rematch"
+  },
+  "lead": {
+    "es": "Chigorin le ganó a Steinitz a distancia, con tres días para pensar cada jugada.",
+    "en": "Chigorin beat Steinitz from afar, with three days to think over each move."
+  },
+  "body": {
+    "es": [
+      "Todo empezó con una discusión sobre el gambito Evans. Para resolverla, Steinitz y Chigorin jugaron dos partidas por telégrafo entre 1890 y 1891. Chigorin ganó las dos y el público pidió verlos otra vez frente a frente.",
+      "La Sociedad de Ajedrez de San Petersburgo y el Club de La Habana ofrecieron organizar el match. Steinitz eligió volver a Cuba, y las partidas se jugaron en el Centro Asturiano de La Habana.",
+      "Un 9 a 9 en victorias habría bastado para que el campeón siguiera siéndolo. Estuvo cerca: después de 20 partidas, cada uno había ganado ocho."
+    ],
+    "en": [
+      "It began as an argument about the Evans Gambit. To settle it, Steinitz and Chigorin played two games by telegraph between 1890 and 1891. Chigorin won both, and the public wanted to see them face to face again.",
+      "The St Petersburg Chess Society and the Havana club both offered to host the match. Steinitz chose to return to Cuba, and the games were played at the Centro Asturiano in Havana.",
+      "Nine wins each would have been enough for the champion to stay champion. It came close: after 20 games, each had won eight."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1892"
+    },
+    {
+      "label": "OlimpBase",
+      "url": "https://www.olimpbase.org/ind-wcc/wc1892-wch.html"
+    }
+  ]
+}

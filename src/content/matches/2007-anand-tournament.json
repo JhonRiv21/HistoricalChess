@@ -760,48 +760,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El torneo estaba organizado cuando se acordó el match de 2006; por eso se estableció que Kramnik ocuparía el lugar de Topalov si ganaba en Elistá.",
-        "en": "The tournament was already organized when the 2006 match was agreed, so it was set that Kramnik would take Topalov's place if he won in Elista."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2007"
-      }
-    },
-    {
-      "text": {
-        "es": "Anand ganó sin perder una sola partida: cuatro victorias y diez tablas.",
-        "en": "Anand won without losing a single game: four wins and ten draws."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2007"
-      }
-    },
-    {
-      "text": {
-        "es": "En junio de 2007, Kramnik confirmó que reconocía el torneo como Campeonato del Mundo, aunque dijo que prefería que el título se decidiera en un match.",
-        "en": "In June 2007 Kramnik confirmed he recognized the tournament as the World Championship, while saying he preferred the title to be decided in a match."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2007"
-      }
-    },
-    {
-      "text": {
-        "es": "Después de este torneo, la FIDE volvió a decidir el título con matches entre el campeón y un retador, empezando en 2008.",
-        "en": "After this tournament FIDE went back to deciding the title in matches between the champion and a challenger, starting in 2008."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2007"
-      }
-    }
-  ],
   "photos": [
     "anand-2007",
     "kramnik-2006",

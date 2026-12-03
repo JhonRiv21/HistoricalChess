@@ -1,0 +1,34 @@
+{
+  "match": "1984-karpov-kasparov",
+  "champions": [
+    "karpov",
+    "kasparov"
+  ],
+  "photo": "karpov-1986-interpolis",
+  "title": {
+    "es": "El match que duró más que el alquiler de la sala",
+    "en": "The match that outlasted its venue"
+  },
+  "lead": {
+    "es": "Cinco meses, 48 partidas y ningún ganador: es el único campeonato suspendido sin resultado.",
+    "en": "Five months, 48 games and no winner: it is the only championship ever stopped without a result."
+  },
+  "body": {
+    "es": [
+      "Se jugaba a seis victorias, sin límite de partidas. Karpov tenía cinco y no lograba la última. El récord anterior, las 34 partidas de Capablanca y Alekhine en 1927, quedó atrás en pleno invierno de Moscú.",
+      "El Salón de las Columnas tenía fecha de entrega. Cuando venció el contrato, el campeonato se mudó al Hotel Sport, con el árbitro Svetozar Gligorić y todo lo demás.",
+      "En febrero de 1985, el presidente de la FIDE, Florencio Campomanes, paró el match y ordenó empezar de cero. Kasparov no lo olvidó: esa decisión pesó cuando, años después, rompió con la FIDE y fundó su propia asociación."
+    ],
+    "en": [
+      "The first to six wins would take it, with no limit on games. Karpov had five and could not find the last one. The previous record, the 34 games of Capablanca and Alekhine in 1927, was left behind in the Moscow winter.",
+      "The Hall of Columns had to be handed back. When the contract ran out, the championship moved to the Hotel Sport, along with the arbiter Svetozar Gligorić and everything else.",
+      "In February 1985, FIDE president Florencio Campomanes stopped the match and ordered a fresh start. Kasparov did not forget: that decision weighed on him when, years later, he broke with FIDE and founded his own association."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1984–1985",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1984"
+    }
+  ]
+}

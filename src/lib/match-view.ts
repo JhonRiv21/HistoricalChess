@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { gameUrl, isTiebreak, playerOf, pointsFor, type Game, type MatchData } from './content';
 import { half } from './format';
-import { pick, t, type Lang } from '../i18n/ui';
+import { t, type Lang } from '../i18n/ui';
 
 export const analysisPath = (slug: string, round: number) => `/data/games/${slug}/${round}.json`;
 export const hasAnalysis = (slug: string, round: number) => existsSync(join(process.cwd(), 'public', analysisPath(slug, round)));
@@ -36,7 +36,19 @@ export function resultLabel(match: MatchData, game: Game, lang: Lang) {
   return `${t(lang, 'match.winsGame')} ${playerOf(match, winner)?.short ?? winner}`;
 }
 
-/** Cumulative classical score and the per-game strip for the score race. */
+/** One column of the results board. */
+export interface ResultsGame {
+  round: number;
+  tag: string;
+  a: string; // points of each player: "1", "½" or "0"
+  b: string;
+  white: 'a' | 'b';
+  label: string;
+  forfeit: boolean;
+  href: string | null;
+}
+
+/** Cumulative classical score and the per-game results, plus the rapid tiebreak when there was one. */
 export function scoreRace(match: MatchData, slug: string, lang: Lang) {
   const pair = finalists(match);
   if (!pair) return null;
@@ -47,32 +59,26 @@ export function scoreRace(match: MatchData, slug: string, lang: Lang) {
     points.a.push(points.a.at(-1)! + pointsFor(g, pair.a.id));
     points.b.push(points.b.at(-1)! + pointsFor(g, pair.b.id));
   }
-  // Initials only when they tell the players apart (Karpov and Kasparov both start with K).
-  const tag = pair.a.short.charAt(0) === pair.b.short.charAt(0)
-    ? (short: string) => short.slice(0, 3)
-    : (short: string) => short.charAt(0);
-  const cell = (g: Game) => {
-    const pa = pointsFor(g, pair.a.id);
-    const side = g.result === '1/2-1/2' ? 'draw' : pa === 1 ? 'a' : 'b';
-    return {
-      round: g.round,
-      tag: gameTag(match, g),
-      side: side as 'a' | 'b' | 'draw',
-      text: side === 'draw' ? '½' : tag(side === 'a' ? pair.a.short : pair.b.short),
-      label: `${gameLabel(match, g, lang)}: ${resultLabel(match, g, lang)}${g.note ? `. ${pick(g.note, lang)}` : ''}`,
-      note: Boolean(g.note) || g.kind === 'forfeit',
-      href: g.plies > 0 ? gameUrl(lang, slug, g.round) : null,
-    };
-  };
-  const cells = counted.map(cell);
+  const game = (g: Game): ResultsGame => ({
+    round: g.round,
+    tag: gameTag(match, g),
+    a: half(pointsFor(g, pair.a.id)),
+    b: half(pointsFor(g, pair.b.id)),
+    white: g.white === pair.a.id ? 'a' : 'b',
+    label: `${gameLabel(match, g, lang)}: ${resultLabel(match, g, lang)}`,
+    forfeit: g.kind === 'forfeit',
+    href: g.plies > 0 ? gameUrl(lang, slug, g.round) : null,
+  });
   const rapid = match.games.filter(isTiebreak);
   const tiebreak = rapid.length && match.tiebreak
-    ? { score: `${half(match.tiebreak[pair.a.id] ?? 0)}–${half(match.tiebreak[pair.b.id] ?? 0)}`, cells: rapid.map(cell) }
+    ? { score: `${half(match.tiebreak[pair.a.id] ?? 0)}–${half(match.tiebreak[pair.b.id] ?? 0)}`, games: rapid.map(game) }
     : null;
   return {
     a: { name: pair.a.name, short: pair.a.short, points: points.a },
     b: { name: pair.b.name, short: pair.b.short, points: points.b },
-    cells,
+    // Without a winner (1984) the red line goes to the title holder, who was ahead when it stopped.
+    won: match.winner === pair.b.id ? ('b' as const) : ('a' as const),
+    games: counted.map(game),
     tiebreak,
   };
 }

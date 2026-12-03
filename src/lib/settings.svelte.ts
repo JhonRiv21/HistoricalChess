@@ -18,7 +18,7 @@ export interface Settings {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-  mode: 'dark', contrast: 'normal', scale: 1, spacing: 'normal', board: 'green', notation: 'figurine', motion: 'normal',
+  mode: 'light', contrast: 'normal', scale: 1, spacing: 'normal', board: 'blue', notation: 'figurine', motion: 'normal',
 };
 
 function load(): Settings {

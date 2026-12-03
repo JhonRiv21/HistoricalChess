@@ -420,48 +420,6 @@
       "round": 32
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Cuando el equipo de Karpov le mandó un yogur de arándanos durante una partida sin que él lo pidiera, el equipo de Korchnoi protestó: decían que podía ser un mensaje en clave.",
-        "en": "When Karpov's team sent him a blueberry yogurt during a game without his asking for one, Korchnoi's team protested that it might be a coded message."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1978",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1978"
-      }
-    },
-    {
-      "text": {
-        "es": "En el equipo de Karpov estaba el psicólogo Vladimir Zukhar, que se sentaba en primera fila; Korchnoi se quejó de que intentaba hipnotizarlo.",
-        "en": "Karpov's team included the psychologist Vladimir Zukhar, who sat in the front row; Korchnoi complained that he was trying to hypnotise him."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1978",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1978"
-      }
-    },
-    {
-      "text": {
-        "es": "El match empezó con siete tablas seguidas, un récord para el inicio de un campeonato del mundo.",
-        "en": "The match began with seven straight draws, a record start for a world championship."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1978",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1978"
-      }
-    },
-    {
-      "text": {
-        "es": "Un tifón dejó sin luz la sala de juego antes de la partida 16, pero la electricidad volvió a tiempo y la partida se jugó en la fecha prevista.",
-        "en": "A typhoon knocked out power in the playing hall before game 16, but it was restored in time and the game went ahead as scheduled."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1978",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1978"
-      }
-    }
-  ],
   "photos": [
     "karpov-1979",
     "korchnoi-1976",

@@ -1,0 +1,34 @@
+{
+  "match": "1995-kasparov-anand",
+  "champions": [
+    "kasparov",
+    "anand"
+  ],
+  "photo": "anand-1992",
+  "title": {
+    "es": "Un campeonato del mundo en el piso 107",
+    "en": "A world championship on the 107th floor"
+  },
+  "lead": {
+    "es": "Kasparov y Anand jugaron en lo alto de la Torre Sur del World Trade Center.",
+    "en": "Kasparov and Anand played at the top of the South Tower of the World Trade Center."
+  },
+  "body": {
+    "es": [
+      "Arriba todo empezó en calma: ocho tablas seguidas, un récord para el comienzo de un campeonato que duró hasta 2018. Entonces Anand ganó la novena y despertó al campeón.",
+      "Kasparov sacó una sorpresa, la defensa del Dragón. Anand no encontró la respuesta, y en la partida 13 volvió a chocar con ella. Quedó dos puntos abajo y ya no se recuperó.",
+      "La asociación que organizaba el match, la PCA, no llegó mucho más lejos. Ese fue el único ciclo que pudo completar."
+    ],
+    "en": [
+      "Up there it all began calmly: eight straight draws, a record for the start of a championship that stood until 2018. Then Anand won the ninth and woke the champion up.",
+      "Kasparov brought out a surprise, the Dragon defence. Anand did not find the answer, and in game 13 he ran into it again. He fell two points behind and never recovered.",
+      "The body that organized the match, the PCA, did not get much further. It was the only cycle it managed to complete."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_1995"
+    }
+  ]
+}

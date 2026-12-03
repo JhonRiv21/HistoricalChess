@@ -1,0 +1,34 @@
+{
+  "match": "2024-gukesh-ding",
+  "champions": [
+    "gukesh",
+    "ding"
+  ],
+  "photo": "ding-gukesh-2023",
+  "title": {
+    "es": "Campeón del mundo a los 18 años",
+    "en": "World champion at 18"
+  },
+  "lead": {
+    "es": "Gukesh es el campeón indiscutido más joven. Solo Ponomariov ganó un título mundial antes, y era uno dividido.",
+    "en": "Gukesh is the youngest undisputed champion. Only Ponomariov won a world title younger, and that one was split."
+  },
+  "body": {
+    "es": [
+      "Al empezar el match, la diferencia en el ranking era enorme: Gukesh era quinto del mundo con 2783 puntos, y Ding, el campeón, estaba en el puesto 23 con 2727.",
+      "Había una razón. Después de ganar el título en 2023, Ding pasó meses sin jugar torneos. Más tarde explicó que sufría de cansancio y depresión.",
+      "Aun así llevó el match hasta la última partida, donde un error suyo en el final le dio la corona al indio. Gukesh recibió 1.350.000 dólares y Ding, 1.150.000."
+    ],
+    "en": [
+      "When the match began, the gap in the rankings was huge: Gukesh was fifth in the world with 2783 points, and Ding, the champion, was 23rd with 2727.",
+      "There was a reason. After winning the title in 2023, Ding went months without playing tournaments. He later explained that he had been suffering from fatigue and depression.",
+      "Even so, he took the match to the last game, where his own mistake in the endgame gave the crown to the Indian. Gukesh received $1,350,000 and Ding $1,150,000."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2024"
+    }
+  ]
+}

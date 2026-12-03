@@ -1,0 +1,9 @@
+---
+import NewsPage from '../../../components/news/NewsPage.astro';
+import { newsPaths, type News } from '../../../lib/news';
+
+export const getStaticPaths = newsPaths;
+const { news } = Astro.props as { news: News };
+---
+
+<NewsPage lang="es" {news} />

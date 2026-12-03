@@ -242,38 +242,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Según el «Acuerdo de Praga», el ganador de este match debía enfrentar al ganador de un match entre Kasparov y el campeón de la FIDE para unificar el título; esos otros matches nunca se jugaron.",
-        "en": "Under the \"Prague Agreement\", the winner of this match was to face the winner of a match between Kasparov and the FIDE champion to reunify the title; those other matches never took place."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2004"
-      }
-    },
-    {
-      "text": {
-        "es": "Leko se ganó el derecho a retar a Kramnik en el torneo de Dortmund de 2002, pero la falta de patrocinador retrasó el match hasta 2004.",
-        "en": "Leko earned the right to challenge Kramnik at Dortmund in 2002, but the lack of a sponsor delayed the match until 2004."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2004"
-      }
-    },
-    {
-      "text": {
-        "es": "En la partida 9, Kramnik tomó un medicamento que le había dado un médico por problemas de presión y sueño; luego ofreció tablas rápidas, no fue a la conferencia de prensa y acudió a un hospital.",
-        "en": "During game 9 Kramnik took a pill a doctor had given him for blood-pressure and sleep problems; he then offered a quick draw, skipped the press conference and went to a hospital."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2004"
-      }
-    }
-  ],
   "photos": [
     "kramnik-anand-2004",
     "leko-topalov-2002",
@@ -288,6 +256,14 @@
     {
       "photo": "leko-topalov-2002",
       "focus": "16% 40%"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "kramnik-2008"
+    },
+    {
+      "photo": "leko-2008"
     }
   ],
   "videos": [

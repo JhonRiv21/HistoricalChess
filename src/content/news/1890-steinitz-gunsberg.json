@@ -1,0 +1,37 @@
+{
+  "match": "1890-steinitz-gunsberg",
+  "champions": [
+    "steinitz"
+  ],
+  "photo": "steinitz-1896",
+  "title": {
+    "es": "El retador que prefirió volver al banco",
+    "en": "The challenger who went back to the bank"
+  },
+  "lead": {
+    "es": "Max Weiss pudo jugar por el título mundial. Eligió su empleo en la casa Rothschild.",
+    "en": "Max Weiss could have played for the world title. He chose his job at the Rothschild bank."
+  },
+  "body": {
+    "es": [
+      "El torneo de Nueva York de 1889 debía dar un retador. Weiss y Chigorin empataron en el primer lugar, pero ninguno quiso desafiar a Steinitz. Le tocó al tercero, Isidor Gunsberg.",
+      "Gunsberg se tomó en serio la oportunidad. Antes jugó un match contra Chigorin a diez victorias, que terminó empatado 11½ a 11½, y después llegó a ir adelante del campeón.",
+      "Steinitz, que tres años antes había escrito que no creía conservar la corona para siempre, la retuvo en el Manhattan Chess Club. Faltaba una partida, pero ya llevaba dos puntos de ventaja y no hizo falta jugarla."
+    ],
+    "en": [
+      "The New York tournament of 1889 was meant to produce a challenger. Weiss and Chigorin tied for first, but neither wanted to take on Steinitz. The chance passed to third place, Isidor Gunsberg.",
+      "Gunsberg took it seriously. He first played Chigorin in a match to ten wins, which ended level at 11½–11½, and later even led against the champion.",
+      "Steinitz, who three years earlier had written that he did not expect to keep the crown forever, held on to it at the Manhattan Chess Club. One game was left, but he was already two points ahead and it was never needed."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1890–1891"
+    },
+    {
+      "label": "OlimpBase",
+      "url": "https://www.olimpbase.org/ind-wcc/wc1891-wch.html"
+    }
+  ]
+}

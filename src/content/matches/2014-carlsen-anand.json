@@ -210,38 +210,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "La victoria de Anand en la partida 3 fue su único triunfo sobre Carlsen en los dos matches por el título que jugaron.",
-        "en": "Anand's win in game 3 was his only victory over Carlsen across their two title matches."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2014"
-      }
-    },
-    {
-      "text": {
-        "es": "La séptima partida duró 122 jugadas, una de las más largas en la historia de los mundiales.",
-        "en": "Game seven lasted 122 moves, one of the longest in World Championship history."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2014"
-      }
-    },
-    {
-      "text": {
-        "es": "La FIDE no recibió ninguna candidatura antes del plazo del 30 de abril de 2014; en junio se anunció que el match sería en Sochi.",
-        "en": "FIDE received no bids by the 30 April 2014 deadline; in June it was announced that the match would be held in Sochi."
-      },
-      "source": {
-        "label": "Mark Weeks – World Chess Championship",
-        "url": "https://www.mark-weeks.com/chess/b2b4$wix.htm"
-      }
-    }
-  ],
   "photos": [
     "sochi-2014-closing",
     "sochi-2014-meeting",

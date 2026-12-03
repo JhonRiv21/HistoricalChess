@@ -1,0 +1,38 @@
+{
+  "match": "1960-tal-botvinnik",
+  "champions": [
+    "tal",
+    "botvinnik"
+  ],
+  "photo": "botvinnik-tal-1960",
+  "title": {
+    "es": "Tal barre a los de abajo, incluido un tal Fischer",
+    "en": "Tal sweeps the bottom half, young Fischer included"
+  },
+  "lead": {
+    "es": "En el camino al título le ganó las cuatro partidas a un Bobby Fischer de 16 años.",
+    "en": "On the way to the title he won all four games against a 16-year-old Bobby Fischer."
+  },
+  "body": {
+    "es": [
+      "En el torneo de candidatos de 1959, Tal arrasó con la parte baja de la tabla: 14½ puntos de 16 contra los cuatro últimos. Con los mejores no le fue tan bien: Paul Keres le ganó tres veces.",
+      "Por eso Botvinnik era el favorito en 1960.",
+      "Tal ganó la primera partida y no soltó más la delantera. Terminó con seis victorias, dos derrotas y trece tablas. Con 23 años, era el campeón más joven hasta entonces."
+    ],
+    "en": [
+      "In the 1959 candidates tournament, Tal crushed the lower half of the table: 14½ out of 16 against the bottom four. He did less well against the best: Paul Keres beat him three times.",
+      "That is why Botvinnik was the favourite in 1960.",
+      "Tal won the first game and never gave up the lead. He finished with six wins, two losses and thirteen draws. At 23, he was the youngest champion up to then."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1960",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1960"
+    },
+    {
+      "label": "Mark Weeks: 1960 Tal - Botvinnik",
+      "url": "https://www.mark-weeks.com/chess/58601wix.htm"
+    }
+  ]
+}

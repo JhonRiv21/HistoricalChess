@@ -1,0 +1,38 @@
+{
+  "match": "2014-carlsen-anand",
+  "champions": [
+    "carlsen",
+    "anand"
+  ],
+  "photo": "sochi-2014-closing",
+  "title": {
+    "es": "Nadie quería organizar la revancha",
+    "en": "Nobody wanted to host the rematch"
+  },
+  "lead": {
+    "es": "El plazo venció el 30 de abril de 2014 sin una sola candidatura. Sochi apareció en junio.",
+    "en": "The deadline passed on 30 April 2014 without a single bid. Sochi turned up in June."
+  },
+  "body": {
+    "es": [
+      "Anand había ganado el torneo de candidatos un año después de perder la corona, pero el match no tenía dónde jugarse. La ciudad rusa, que venía de recibir los Juegos Olímpicos de Invierno, resolvió el problema.",
+      "En la tercera partida, Anand ganó. Fue su único triunfo sobre Carlsen en los dos matches por el título.",
+      "La séptima se fue hasta las 122 jugadas, una de las más largas en la historia del campeonato, y terminó en tablas. Carlsen retuvo la corona con una partida de sobra."
+    ],
+    "en": [
+      "Anand had won the candidates tournament a year after losing the crown, but the match had nowhere to go. The Russian city, fresh from hosting the Winter Olympics, solved the problem.",
+      "Anand won the third game. It was his only victory over Carlsen in their two title matches.",
+      "The seventh ran to 122 moves, one of the longest in championship history, and ended in a draw. Carlsen kept the crown with a game to spare."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2014"
+    },
+    {
+      "label": "Mark Weeks – World Chess Championship",
+      "url": "https://www.mark-weeks.com/chess/b2b4$wix.htm"
+    }
+  ]
+}

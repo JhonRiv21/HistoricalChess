@@ -1,0 +1,41 @@
+{
+  "match": "2026-gukesh-sindarov",
+  "champions": [
+    "gukesh"
+  ],
+  "photo": "sindarov-2026",
+  "title": {
+    "es": "Dos jugadores de 20 años y un título mundial",
+    "en": "Two 20-year-olds and one world title"
+  },
+  "lead": {
+    "es": "Gukesh contra Sindarov es el match por la corona más joven de la historia.",
+    "en": "Gukesh against Sindarov is the youngest title match in history."
+  },
+  "body": {
+    "es": [
+      "Javokhir Sindarov es el primer jugador de Uzbekistán que llega a un match por el título indiscutido. Se lo ganó en el torneo de candidatos de 2026, después de llevarse la Copa del Mundo de 2025.",
+      "India, Estados Unidos y Chipre también querían recibirlos, pero la FIDE eligió Ginebra. Suiza no tenía un match por el título desde el de Kramnik y Leko, en Brissago, en 2004.",
+      "La bolsa es de 2,5 millones de dólares, y se juega a un máximo de 14 partidas lentas, con desempate rápido si hace falta."
+    ],
+    "en": [
+      "Javokhir Sindarov is the first player from Uzbekistan to reach a match for the undisputed title. He earned it in the 2026 candidates tournament, after winning the 2025 World Cup.",
+      "India, the United States and Cyprus also wanted to host them, but FIDE chose Geneva. Switzerland had not seen a title match since Kramnik and Leko in Brissago in 2004.",
+      "The purse is $2.5 million, and it is played over 14 slow games at most, with a rapid tiebreak if needed."
+    ]
+  },
+  "sources": [
+    {
+      "label": "FIDE – Schedule, format and prize fund confirmed",
+      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    },
+    {
+      "label": "FIDE – Geneva to host the 2026 match",
+      "url": "https://www.fide.com/geneva-to-host-fide-world-championship-match-2026/"
+    }
+  ]
+}

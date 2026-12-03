@@ -374,48 +374,6 @@
       "round": 25
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Para ganar había que sumar seis victorias y además más de 15 puntos.",
-        "en": "To win, a player needed six wins and also more than 15 points."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1929"
-      }
-    },
-    {
-      "text": {
-        "es": "En Bad Kissingen 1928, Bogoljubov terminó por delante de Capablanca y de casi todos los grandes de la época; Alekhine no jugó ese torneo.",
-        "en": "At Bad Kissingen 1928, Bogoljubov finished ahead of Capablanca and nearly every leading player of the day; Alekhine did not take part."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1929"
-      }
-    },
-    {
-      "text": {
-        "es": "Alekhine también tenía una oferta para una revancha con Capablanca en Bradley Beach, Nueva Jersey, pero eligió a Bogoljubov.",
-        "en": "Alekhine also had an offer for a rematch with Capablanca in Bradley Beach, New Jersey, but chose Bogoljubov."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1929"
-      }
-    },
-    {
-      "text": {
-        "es": "La octava partida terminó con jaque mate en el tablero, 30...Th2#. En los campeonatos del mundo lo habitual es que el perdedor abandone antes.",
-        "en": "Game 8 ended with checkmate on the board, 30...Rh2#. In world championships the loser almost always resigns before that."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1929"
-      }
-    }
-  ],
   "photos": [
     "san-remo-1930",
     "euwe-bogoljubov-1928",
@@ -429,6 +387,18 @@
     {
       "photo": "euwe-bogoljubov-1928",
       "focus": "100% 30%"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "alekhine-1928-rol",
+      "focus": "59% 38%",
+      "zoom": 1.9
+    },
+    {
+      "photo": "euwe-bogoljubov-1928",
+      "focus": "100% 0%",
+      "zoom": 1.3
     }
   ],
   "videos": [

@@ -1,0 +1,38 @@
+{
+  "match": "2013-carlsen-anand",
+  "champions": [
+    "carlsen",
+    "anand"
+  ],
+  "photo": "carlsen-tata-2013",
+  "title": {
+    "es": "Carlsen pierde su última partida y aun así llega al match",
+    "en": "Carlsen loses his last game and still reaches the match"
+  },
+  "lead": {
+    "es": "Él y Kramnik cayeron en la ronda final de Londres. Lo salvó haber ganado más partidas.",
+    "en": "He and Kramnik both fell in the final round in London. Having won more games saved him."
+  },
+  "body": {
+    "es": [
+      "El torneo de candidatos de 2013 terminó con los dos líderes derrotados el mismo día y empatados en puntos. El desempate premiaba las victorias, y Carlsen tenía más.",
+      "El match fue en Chennai, la tierra de Anand, con el patrocinio del gobierno de Tamil Nadu. El retador, de 22 años, ganó tres partidas y no perdió ninguna.",
+      "Kasparov fue de los que hablaron de una nueva era. Carlsen era el primer campeón que se había formado en la época de los programas de ajedrez muy fuertes."
+    ],
+    "en": [
+      "The 2013 candidates tournament ended with both leaders beaten on the same day and level on points. The tiebreak rewarded wins, and Carlsen had more.",
+      "The match was in Chennai, Anand’s home ground, sponsored by the government of Tamil Nadu. The challenger, aged 22, won three games and lost none.",
+      "Kasparov was among those who spoke of a new era. Carlsen was the first champion to have been trained in the age of very strong chess programs."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2013"
+    },
+    {
+      "label": "Mark Weeks – World Chess Championship",
+      "url": "https://www.mark-weeks.com/chess/b1b3$wix.htm"
+    }
+  ]
+}

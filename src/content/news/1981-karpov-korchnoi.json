@@ -1,0 +1,37 @@
+{
+  "match": "1981-karpov-korchnoi",
+  "champions": [
+    "karpov"
+  ],
+  "photo": "korchnoi-1982",
+  "title": {
+    "es": "Korchnoi juega por el título con su hijo preso",
+    "en": "Korchnoi plays for the title with his son in prison"
+  },
+  "lead": {
+    "es": "Su familia seguía en la URSS. No pudo salir hasta 1982, cuando el match ya había terminado.",
+    "en": "His family was still in the USSR. They could not leave until 1982, after the match was over."
+  },
+  "body": {
+    "es": [
+      "El hijo de Korchnoi entregó su pasaporte con la promesa de reunirse con su padre, que había desertado. En vez de eso lo llamaron al ejército, y terminó condenado a dos años y medio en un campo de trabajo. Cumplió la pena completa.",
+      "En Merano, la tensión con Karpov llegaba hasta las tablas: Korchnoi exigía que se ofrecieran por medio del árbitro. En la cuarta partida le salió caro. Karpov creía que su ventaja no alcanzaba, pero por esa exigencia siguió jugando y ganó.",
+      "En la partida 14, Korchnoi pensó una sola jugada durante 78 minutos. Fue su récord en los tres matches que jugó contra Karpov."
+    ],
+    "en": [
+      "Korchnoi’s son handed in his passport on the promise that he could join his father, who had defected. He was drafted into the army instead, and ended up sentenced to two and a half years in a labour camp. He served it in full.",
+      "In Merano the tension with Karpov reached even the draw offers: Korchnoi demanded that they go through the arbiter. In game four it cost him. Karpov thought his advantage was not enough, but because of that demand he played on, and won.",
+      "In game 14, Korchnoi spent 78 minutes on a single move. It was his record in the three matches he played against Karpov."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1981",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1981"
+    },
+    {
+      "label": "Mark Weeks: 1981 Karpov - Korchnoi Highlights",
+      "url": "https://www.mark-weeks.com/chess/81kk$$.htm"
+    }
+  ]
+}

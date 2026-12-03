@@ -1,0 +1,38 @@
+{
+  "match": "1975-karpov-forfeit",
+  "champions": [
+    "karpov",
+    "fischer"
+  ],
+  "photo": "karpov-1976-euwe",
+  "title": {
+    "es": "Karpov es campeón sin mover una pieza",
+    "en": "Karpov becomes champion without moving a piece"
+  },
+  "lead": {
+    "es": "El match contra Fischer debía empezar el 1 de junio de 1975 en Manila. Nunca empezó.",
+    "en": "The match against Fischer was due to start on 1 June 1975 in Manila. It never did."
+  },
+  "body": {
+    "es": [
+      "Karpov se había ganado el lugar con paciencia: en la final de candidatos le ganó tres partidas a Korchnoi, perdió dos y empató diecinueve. Al otro lado, Fischer no aceptó las condiciones de la FIDE.",
+      "Al nuevo campeón no le hizo gracia. Escribió que se sintió como un niño al que le prometen un juguete maravilloso y se lo quitan en el último momento. Nunca jugó contra Fischer.",
+      "Para callar las dudas, hizo lo contrario que su antecesor. En los diez años siguientes jugó casi todos los grandes torneos y llegó a ganar nueve seguidos."
+    ],
+    "en": [
+      "Karpov had earned his place with patience: in the candidates final he beat Korchnoi three times, lost twice and drew nineteen. On the other side, Fischer did not accept FIDE’s terms.",
+      "The new champion was not pleased. He wrote that he felt like a child who is promised a wonderful toy and has it taken away at the last moment. He never played Fischer.",
+      "To silence the doubts, he did the opposite of his predecessor. Over the next ten years he played almost every major tournament and at one point won nine in a row."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1975",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1975"
+    },
+    {
+      "label": "Mark Weeks: 1975 Fischer forfeits to Karpov",
+      "url": "https://www.mark-weeks.com/chess/7375$wix.htm"
+    }
+  ]
+}

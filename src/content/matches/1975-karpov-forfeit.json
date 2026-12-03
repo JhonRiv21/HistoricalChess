@@ -83,48 +83,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El match debía empezar el 1 de junio de 1975 en Manila.",
-        "en": "The match was due to start on 1 June 1975 in Manila."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1975",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1975"
-      }
-    },
-    {
-      "text": {
-        "es": "Karpov llegó como retador tras ganarle a Viktor Korchnoi la final de candidatos por 3–2, con 19 tablas.",
-        "en": "Karpov became the challenger by beating Viktor Korchnoi in the Candidates final 3–2, with 19 draws."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1975",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1975"
-      }
-    },
-    {
-      "text": {
-        "es": "Karpov escribió que lamentaba no haber jugado nunca contra Fischer: se sintió como un niño al que le prometen un juguete maravilloso y se lo quitan en el último momento.",
-        "en": "Karpov wrote that he regretted never playing Fischer: he felt like a child promised a wonderful toy that is taken away at the last moment."
-      },
-      "source": {
-        "label": "Mark Weeks: 1975 Fischer forfeits to Karpov",
-        "url": "https://www.mark-weeks.com/chess/7375$wix.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "Para responder a quienes dudaban de su título, Karpov jugó casi todos los grandes torneos de los diez años siguientes y encadenó nueve victorias seguidas en torneos.",
-        "en": "To answer those who doubted his title, Karpov played in almost every major tournament for the next ten years and won nine tournaments in a row."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1975",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1975"
-      }
-    }
-  ],
   "photos": [
     "fischer-1972",
     "karpov-1979",

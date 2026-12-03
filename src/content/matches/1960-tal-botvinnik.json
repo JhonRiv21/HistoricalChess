@@ -309,38 +309,6 @@
       "round": 21
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "En el torneo de candidatos de 1959, Tal hizo 14½ puntos de 16 contra los cuatro últimos, incluidas cuatro victorias en cuatro partidas contra un Bobby Fischer de 16 años.",
-        "en": "In the 1959 Candidates tournament, Tal scored 14½ out of 16 against the bottom four, including four wins in four games against a 16-year-old Bobby Fischer."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1960",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1960"
-      }
-    },
-    {
-      "text": {
-        "es": "Botvinnik era favorito porque Tal había tenido resultados menos brillantes contra los mejores, incluidas tres derrotas ante Paul Keres en el torneo de candidatos.",
-        "en": "Botvinnik was the favourite because Tal's results against the very best were less impressive, including three losses to Paul Keres in the Candidates tournament."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1960",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1960"
-      }
-    },
-    {
-      "text": {
-        "es": "Tal ganó seis partidas, Botvinnik dos y hubo trece tablas.",
-        "en": "Tal won six games, Botvinnik two, and thirteen were drawn."
-      },
-      "source": {
-        "label": "Mark Weeks: 1960 Tal - Botvinnik",
-        "url": "https://www.mark-weeks.com/chess/58601wix.htm"
-      }
-    }
-  ],
   "photos": [
     "botvinnik-tal-1960",
     "tal-1964",
@@ -349,6 +317,18 @@
   "cover": [
     {
       "photo": "botvinnik-tal-1960"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "botvinnik-tal-1960",
+      "focus": "10% 34%",
+      "zoom": 2
+    },
+    {
+      "photo": "botvinnik-tal-1960",
+      "focus": "97% 26%",
+      "zoom": 2
     }
   ],
   "videos": [

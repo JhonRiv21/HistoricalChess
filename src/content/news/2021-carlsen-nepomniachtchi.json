@@ -1,0 +1,33 @@
+{
+  "match": "2021-carlsen-nepomniachtchi",
+  "champions": [
+    "carlsen"
+  ],
+  "photo": "wcc-2021-carlsen",
+  "title": {
+    "es": "La pandemia parte en dos el torneo de candidatos",
+    "en": "The pandemic cuts the candidates tournament in half"
+  },
+  "lead": {
+    "es": "Empezó en marzo de 2020 y terminó en abril de 2021. El match tuvo que esperar.",
+    "en": "It began in March 2020 and ended in April 2021. The match had to wait."
+  },
+  "body": {
+    "es": [
+      "El torneo de Ekaterimburgo se detuvo a mitad de camino y los jugadores volvieron a casa. Ian Nepomniachtchi lo ganó más de un año después de la primera ronda, y el match contra Carlsen pasó de 2020 a 2021.",
+      "En Dubái, las primeras cinco partidas fueron tablas. La sexta duró 136 jugadas, la más larga en la historia del campeonato del mundo, y la ganó Carlsen.",
+      "A partir de ahí, el match se inclinó de un solo lado. Terminó con cuatro victorias, siete tablas y ninguna derrota para el campeón."
+    ],
+    "en": [
+      "The Yekaterinburg tournament stopped halfway and the players went home. Ian Nepomniachtchi won it more than a year after the first round, and the match against Carlsen moved from 2020 to 2021.",
+      "In Dubai the first five games were drawn. The sixth lasted 136 moves, the longest in world championship history, and Carlsen won it.",
+      "From then on the match leaned one way. It ended with four wins, seven draws and no losses for the champion."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2021"
+    }
+  ]
+}

@@ -277,48 +277,6 @@
       "ply": 49
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "La bolsa total fue de 1.150 dólares, el premio más pequeño de todos los campeonatos del mundo.",
-        "en": "The total purse was $1,150, the smallest prize fund of any world championship."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1889"
-      }
-    },
-    {
-      "text": {
-        "es": "El match era a un máximo de 20 partidas: ganaba el primero en llegar a 10½ puntos, y con un empate 10 a 10 el campeón conservaba el título.",
-        "en": "The match had a maximum of 20 games: the first to 10½ points won, and at 10–10 the champion would keep the title."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1889"
-      }
-    },
-    {
-      "text": {
-        "es": "Chigorin jugó el gambito Evans en ocho de sus nueve partidas con blancas.",
-        "en": "Chigorin played the Evans Gambit in eight of his nine games with White."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1889"
-      }
-    },
-    {
-      "text": {
-        "es": "El ritmo de juego fue de 30 jugadas en 2 horas y luego 15 jugadas por hora.",
-        "en": "The time control was 30 moves in 2 hours, then 15 moves per hour."
-      },
-      "source": {
-        "label": "OlimpBase",
-        "url": "https://www.olimpbase.org/ind-wcc/wc1889-wch.html"
-      }
-    }
-  ],
   "photos": [
     "chigorin-ascharin-1892",
     "steinitz-1883",
@@ -335,6 +293,16 @@
         "origin": "23% 25%"
       },
       "focus": "0% 0%"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "steinitz-1892"
+    },
+    {
+      "photo": "chigorin-ascharin-1892",
+      "focus": "0% 20%",
+      "zoom": 2
     }
   ],
   "videos": [

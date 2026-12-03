@@ -1,0 +1,37 @@
+{
+  "match": "1951-botvinnik-bronstein",
+  "champions": [
+    "botvinnik"
+  ],
+  "photo": "bronstein-1956-candidates",
+  "title": {
+    "es": "Bronstein, el retador que llegó por el camino largo",
+    "en": "Bronstein, the challenger who took the long road"
+  },
+  "lead": {
+    "es": "Estrenó el sistema de torneos clasificatorios y necesitó 14 partidas extra para ganarse el match.",
+    "en": "He was the first to come through the new qualifiers, and needed 14 extra games to earn the match."
+  },
+  "body": {
+    "es": [
+      "Antes, el campeón elegía rival. Desde 1951 había que ganárselo: primero un torneo interzonal y después uno de candidatos. La base de ese esquema duró hasta 1993.",
+      "En Budapest, Bronstein empató el primer lugar con Isaac Boleslavsky y tuvo que jugar un desempate a 14 partidas. Lo ganó por un solo punto, 7½ a 6½.",
+      "El match contra Botvinnik fue igual de apretado: cinco victorias por lado, catorce tablas y 12 a 12. Las reglas le daban el título al campeón en caso de empate. Dos décadas después, Al Horowitz lo recordaba como quizá el más interesante de todos."
+    ],
+    "en": [
+      "Before, the champion chose the opponent. From 1951 the place had to be earned: first an interzonal tournament, then a candidates one. The basis of that system lasted until 1993.",
+      "In Budapest, Bronstein tied for first with Isaac Boleslavsky and had to play a 14-game playoff. He won it by a single point, 7½–6½.",
+      "The match against Botvinnik was just as tight: five wins each, fourteen draws and 12–12. The rules gave the champion the title in a tie. Two decades later, Al Horowitz remembered it as perhaps the most interesting of them all."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1951",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1951"
+    },
+    {
+      "label": "Mark Weeks: 1951 Botvinnik - Bronstein",
+      "url": "https://www.mark-weeks.com/chess/4951$wix.htm"
+    }
+  ]
+}

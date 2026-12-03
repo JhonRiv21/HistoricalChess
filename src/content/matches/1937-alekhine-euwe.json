@@ -362,58 +362,6 @@
       "round": 25
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "El contrato de 1935 le daba a Alekhine el derecho a una revancha si perdía el título, y él lo usó.",
-        "en": "The 1935 contract gave Alekhine the right to a rematch if he lost the title, and he used it."
-      },
-      "source": {
-        "label": "Wikipedia (neerlandés)",
-        "url": "https://nl.wikipedia.org/wiki/Wereldkampioenschap_schaken_1937"
-      }
-    },
-    {
-      "text": {
-        "es": "Fue el último campeonato del mundo en que el campeón controlaba el título y fijaba las condiciones. Tras la muerte de Alekhine en 1946, la FIDE tomó el control.",
-        "en": "It was the last world championship in which the champion controlled the title and set the conditions. After Alekhine's death in 1946, FIDE took over."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1937"
-      }
-    },
-    {
-      "text": {
-        "es": "Para preparar la revancha, Alekhine dejó el alcohol, aunque más tarde volvió a beber.",
-        "en": "To prepare for the rematch, Alekhine gave up alcohol, although he later started drinking again."
-      },
-      "source": {
-        "label": "Wikipedia (Max Euwe)",
-        "url": "https://en.wikipedia.org/wiki/Max_Euwe"
-      }
-    },
-    {
-      "text": {
-        "es": "Euwe perdió cuatro de las últimas cinco partidas.",
-        "en": "Euwe lost four of the last five games."
-      },
-      "source": {
-        "label": "Wikipedia (Max Euwe)",
-        "url": "https://en.wikipedia.org/wiki/Max_Euwe"
-      }
-    },
-    {
-      "text": {
-        "es": "Las partidas de Ámsterdam se jugaron en el hotel Krasnapolsky.",
-        "en": "The Amsterdam games were played at the Krasnapolsky hotel."
-      },
-      "source": {
-        "label": "Wikipedia (neerlandés)",
-        "url": "https://nl.wikipedia.org/wiki/Wereldkampioenschap_schaken_1937"
-      }
-    }
-  ],
   "photos": [
     "alekhine-euwe-1937",
     "euwe-1935",

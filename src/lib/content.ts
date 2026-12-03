@@ -11,7 +11,9 @@ export type Photo = CollectionEntry<'photos'>;
 
 export async function getMatches() {
   const all = await getCollection('matches');
-  return all.sort((a, b) => a.data.year - b.data.year || a.id.localeCompare(b.id));
+  // Two championships share a year in 1910 and 1993: the start date decides.
+  const when = (m: Match) => m.data.dates.start ?? `${m.data.year}`;
+  return all.sort((a, b) => a.data.year - b.data.year || when(a).localeCompare(when(b)));
 }
 
 export const playerOf = (match: MatchData, id: string | null | undefined) => match.players.find((p) => p.id === id);

@@ -429,58 +429,6 @@
       "round": 30
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Antes del match, Capablanca dijo en una filmación: «El juego del Dr. Alekhine es 20 % bluf. El juego del Dr. Euwe es claro y directo».",
-        "en": "Before the match, Capablanca said on film: \"Dr. Alekhine's game is 20% bluff. Dr. Euwe's game is clear and straightforward.\""
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1935"
-      }
-    },
-    {
-      "text": {
-        "es": "Euwe era profesor de matemáticas: primero enseñó en Rotterdam y luego en un liceo de señoritas de Ámsterdam.",
-        "en": "Euwe was a mathematics teacher: he taught first in Rotterdam and later at a girls' lyceum in Amsterdam."
-      },
-      "source": {
-        "label": "Wikipedia (Max Euwe)",
-        "url": "https://en.wikipedia.org/wiki/Max_Euwe"
-      }
-    },
-    {
-      "text": {
-        "es": "Fue el primer campeonato del mundo en que los jugadores tuvieron ayudantes para analizar las partidas aplazadas.",
-        "en": "It was the first world championship in which the players had seconds to help them analyse adjourned games."
-      },
-      "source": {
-        "label": "Wikipedia (Max Euwe)",
-        "url": "https://en.wikipedia.org/wiki/Max_Euwe"
-      }
-    },
-    {
-      "text": {
-        "es": "Sobre los rumores de que Alekhine bebía mucho, Euwe dijo en 1978: «No creo que bebiera más de lo que solía»; agregó que muchos lo creían borracho por su forma de caminar, porque veía mal y no le gustaba usar lentes.",
-        "en": "Asked in 1978 about rumours of heavy drinking, Euwe said: \"I don't think he was drinking more then than he usually did\"; he added that many thought Alekhine drunk because of how he walked, as he saw poorly but disliked wearing glasses."
-      },
-      "source": {
-        "label": "Edward Winter",
-        "url": "https://www.chesshistory.com/winter/extra/alekhinealcohol.html"
-      }
-    },
-    {
-      "text": {
-        "es": "En la última partida, en el Teatro Bellevue, Alekhine ofreció tablas en la jugada 40; Euwe tenía dos peones de ventaja, pero aceptó y se coronó campeón.",
-        "en": "In the final game, at the Theater Bellevue, Alekhine offered a draw on move 40; Euwe was two pawns up but accepted and was crowned champion."
-      },
-      "source": {
-        "label": "Wikipedia (neerlandés)",
-        "url": "https://nl.wikipedia.org/wiki/Wereldkampioenschap_schaken_1935"
-      }
-    }
-  ],
   "photos": [
     "alekhine-euwe-phoenix-1935",
     "euwe-1935",

@@ -68,58 +68,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Gukesh y Sindarov tendrán 20 años al empezar el match: será el duelo por el título mundial más joven de la historia.",
-        "en": "Gukesh and Sindarov will both be 20 when the match begins: it will be the youngest World Championship contest in history."
-      },
-      "source": {
-        "label": "FIDE – Schedule, format and prize fund confirmed",
-        "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
-      }
-    },
-    {
-      "text": {
-        "es": "Sindarov es el primer jugador de Uzbekistán en clasificarse a un match por el título mundial indiscutido.",
-        "en": "Sindarov is the first player from Uzbekistan to qualify for an undisputed World Championship match."
-      },
-      "source": {
-        "label": "FIDE – Schedule, format and prize fund confirmed",
-        "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
-      }
-    },
-    {
-      "text": {
-        "es": "La bolsa es de 2,5 millones de dólares.",
-        "en": "The prize fund is 2.5 million US dollars."
-      },
-      "source": {
-        "label": "FIDE – Schedule, format and prize fund confirmed",
-        "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
-      }
-    },
-    {
-      "text": {
-        "es": "Será el primer match por el título mundial en Suiza desde el Kramnik–Leko de 2004, en Brissago.",
-        "en": "It will be the first world title match in Switzerland since Kramnik–Leko in Brissago in 2004."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-      }
-    },
-    {
-      "text": {
-        "es": "La FIDE eligió Ginebra por encima de las candidaturas de India, Estados Unidos y Chipre.",
-        "en": "FIDE chose Geneva over bids from India, the United States and Cyprus."
-      },
-      "source": {
-        "label": "FIDE – Geneva to host the 2026 match",
-        "url": "https://www.fide.com/geneva-to-host-fide-world-championship-match-2026/"
-      }
-    }
-  ],
   "photos": [
     "gukesh-2025",
     "sindarov-2026",

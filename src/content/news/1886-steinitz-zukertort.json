@@ -1,0 +1,37 @@
+{
+  "match": "1886-steinitz-zukertort",
+  "champions": [
+    "steinitz"
+  ],
+  "photo": "steinitz-zukertort-sternitzky",
+  "title": {
+    "es": "El primer campeón juega bajo una bandera prestada",
+    "en": "The first champion plays under a borrowed flag"
+  },
+  "lead": {
+    "es": "Steinitz pidió la bandera de Estados Unidos a su lado cuando todavía no era ciudadano de ese país.",
+    "en": "Steinitz asked for the American flag beside him before he was a citizen of the United States."
+  },
+  "body": {
+    "es": [
+      "Steinitz y Zukertort ya se conocían bien: en 1872 se habían enfrentado en un match que Steinitz ganó con 7 victorias, 1 derrota y 4 tablas. Algunos historiadores creen que ese fue el verdadero primer campeonato del mundo.",
+      "Para la revancha, los organizadores le dieron a Zukertort 750 dólares para cruzar el Atlántico y prometieron al ganador una cuarta parte de lo que se recaudara en las apuestas. Se jugaba a diez victorias, sin contar las tablas. Si llegaban 9 a 9, nadie se quedaba con el título.",
+      "El público también estrenó algo: sobre los jugadores colgaba un tablero de cerca de un metro por lado, para seguir las partidas desde la silla. Nunca se había hecho en un match de ajedrez."
+    ],
+    "en": [
+      "Steinitz and Zukertort already knew each other well: in 1872 they had played a match that Steinitz won with 7 wins, 1 loss and 4 draws. Some historians consider that one the real first world championship.",
+      "For the rematch, the organizers gave Zukertort $750 to cross the Atlantic and promised the winner a quarter of the betting receipts. The first to ten wins would take it, draws not counting. At 9–9, nobody would get the title.",
+      "The audience got something new too: a board about a metre wide hung above the players, so people could follow the games from their seats. No chess match had done that before."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1886"
+    },
+    {
+      "label": "Mark Weeks",
+      "url": "https://www.mark-weeks.com/chess/y6sz$wix.htm"
+    }
+  ]
+}

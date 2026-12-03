@@ -1,0 +1,38 @@
+{
+  "match": "2005-topalov-tournament",
+  "champions": [
+    "anand",
+    "kramnik"
+  ],
+  "photo": "polgar-2008",
+  "title": {
+    "es": "Judit Polgar se sienta a la mesa del campeonato",
+    "en": "Judit Polgar takes a seat at the championship table"
+  },
+  "lead": {
+    "es": "Fue la primera mujer en jugar un campeonato del mundo entre solo ocho participantes.",
+    "en": "She was the first woman to play in a world championship with just eight participants."
+  },
+  "body": {
+    "es": [
+      "Dos sillas quedaron libres en San Luis, Argentina. Kasparov se había retirado y Kramnik no quiso ir: sostenía que el acuerdo de Praga le daba derecho a un match directo con el campeón de la FIDE. Las plazas pasaron a los siguientes del ranking, Peter Svidler y Judit Polgar.",
+      "Anand y Svidler empataron en el segundo lugar con 8½ puntos, y Anand quedó por delante por tener más victorias. El título de la FIDE fue para Veselin Topalov.",
+      "Kramnik consiguió su match un año después, contra el propio Topalov. De ahí salió por fin un solo campeón."
+    ],
+    "en": [
+      "Two seats were free in San Luis, Argentina. Kasparov had retired and Kramnik refused to go: he argued that the Prague agreement entitled him to a direct match with the FIDE champion. The places went to the next in the rankings, Peter Svidler and Judit Polgar.",
+      "Anand and Svidler tied for second with 8½ points, and Anand was placed ahead for having more wins. The FIDE title went to Veselin Topalov.",
+      "Kramnik got his match a year later, against Topalov himself. A single champion finally came out of it."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_2005"
+    },
+    {
+      "label": "Mark Weeks – World Chess Championship",
+      "url": "https://www.mark-weeks.com/chess/a4a5$wix.htm"
+    }
+  ]
+}

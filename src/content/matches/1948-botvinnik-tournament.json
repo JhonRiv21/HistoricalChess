@@ -631,58 +631,6 @@
       "round": 50
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Botvinnik tenía 36 años cuando se convirtió en el sexto campeón del mundo, y terminó con resultado positivo contra cada uno de sus rivales.",
-        "en": "Botvinnik was 36 when he became the sixth world champion, and he finished with a plus score against every one of his rivals."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1948",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1948"
-      }
-    },
-    {
-      "text": {
-        "es": "Reuben Fine también fue invitado, pero no quiso jugar; por eso el torneo se disputó con cinco jugadores y a cinco vueltas.",
-        "en": "Reuben Fine was invited as well but chose not to play, so the event was held with five players over five cycles."
-      },
-      "source": {
-        "label": "Mark Weeks: 1948 FIDE Title Tournament",
-        "url": "https://www.mark-weeks.com/chess/48$c$wix.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "La delegación soviética llevó unas 21 personas, entre ellas un médico y la esposa y la hija de Botvinnik. Samuel Reshevsky viajó solo y consiguió a su segundo, Lodewijk Prins, a último momento.",
-        "en": "The Soviet delegation numbered about 21 people, including a doctor and Botvinnik's wife and daughter. Samuel Reshevsky travelled alone and found his second, Lodewijk Prins, at the last moment."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1948",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1948"
-      }
-    },
-    {
-      "text": {
-        "es": "Smyslov era casi desconocido en Occidente: antes del torneo solo había jugado dos competencias internacionales. Aun así terminó segundo.",
-        "en": "Smyslov was almost unknown in the West: before the tournament he had played only two international events. He still finished second."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1948",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1948"
-      }
-    },
-    {
-      "text": {
-        "es": "El excampeón Max Euwe estaba en mala forma y terminó último, con 4 puntos de 20.",
-        "en": "Former champion Max Euwe was out of form and finished last, with 4 points out of 20."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1948",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1948"
-      }
-    }
-  ],
   "photos": [
     "wcc-1948-hague-group",
     "euwe-botvinnik-1948",

@@ -342,48 +342,6 @@
       "ply": 63
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Entre 1890 y 1891 jugaron por telégrafo dos partidas que empezaban con el gambito Evans, con tres días por jugada. Chigorin ganó las dos, y ese interés del público llevó a la revancha.",
-        "en": "In 1890–91 they played two games by telegraph cable, both starting from the Evans Gambit, with three days per move. Chigorin won both, and the public interest led to the rematch."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1892"
-      }
-    },
-    {
-      "text": {
-        "es": "La Sociedad de Ajedrez de San Petersburgo y el Club de Ajedrez de La Habana ofrecieron organizar el match; Steinitz eligió La Habana.",
-        "en": "Both the St. Petersburg Chess Society and the Havana Chess Club offered to host; Steinitz chose Havana."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1892"
-      }
-    },
-    {
-      "text": {
-        "es": "Si llegaban a nueve victorias cada uno, el match terminaba empatado y Steinitz conservaba el título.",
-        "en": "Had both players reached nine wins, the match would have ended drawn and Steinitz would have kept the title."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1892"
-      }
-    },
-    {
-      "text": {
-        "es": "Las partidas se jugaron en el Centro Asturiano de La Habana.",
-        "en": "The games were played at the Centro Asturiano in Havana."
-      },
-      "source": {
-        "label": "OlimpBase",
-        "url": "https://www.olimpbase.org/ind-wcc/wc1892-wch.html"
-      }
-    }
-  ],
   "photos": [
     "chigorin-ascharin-1892",
     "steinitz-1896",
@@ -400,6 +358,16 @@
         "origin": "23% 25%"
       },
       "focus": "0% 0%"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "steinitz-1892"
+    },
+    {
+      "photo": "chigorin-ascharin-1892",
+      "focus": "0% 20%",
+      "zoom": 2
     }
   ],
   "videos": [],

@@ -1,0 +1,37 @@
+{
+  "match": "1889-steinitz-chigorin",
+  "champions": [
+    "steinitz"
+  ],
+  "photo": "steinitz-1883",
+  "title": {
+    "es": "La Habana paga la bolsa más pequeña de la historia",
+    "en": "Havana puts up the smallest purse in history"
+  },
+  "lead": {
+    "es": "Steinitz y Chigorin jugaron por 1.150 dólares, menos que en cualquier otro campeonato del mundo.",
+    "en": "Steinitz and Chigorin played for $1,150, less than in any other world championship."
+  },
+  "body": {
+    "es": [
+      "El club de La Habana dejó que Steinitz eligiera rival, y él escogió a uno incómodo: el ruso Mikhail Chigorin, un atacante contra el que no le había ido bien en torneos.",
+      "Chigorin tampoco escondió sus planes. Abrió con el gambito Evans en ocho de sus nueve partidas con blancas, entregando un peón para salir al ataque cuanto antes.",
+      "El match era a un máximo de 20 partidas y ganaba el primero en llegar a 10½ puntos. El reloj daba dos horas para las primeras 30 jugadas y una hora más por cada 15. Steinitz no necesitó las veinte."
+    ],
+    "en": [
+      "The Havana club let Steinitz pick his opponent, and he picked an awkward one: the Russian Mikhail Chigorin, an attacker he had struggled against in tournaments.",
+      "Chigorin did not hide his plans. He opened with the Evans Gambit in eight of his nine games with White, giving up a pawn to attack as soon as possible.",
+      "The match was set at 20 games at most, and the first to 10½ points would win. The clock allowed two hours for the first 30 moves and another hour for every 15 after that. Steinitz did not need all twenty."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1889"
+    },
+    {
+      "label": "OlimpBase",
+      "url": "https://www.olimpbase.org/ind-wcc/wc1889-wch.html"
+    }
+  ]
+}

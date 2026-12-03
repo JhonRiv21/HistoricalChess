@@ -760,48 +760,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Judit Polgár fue la primera y, hasta hoy, la única mujer en jugar un Campeonato del Mundo de formato reducido, es decir, no un torneo por eliminación con más de cien jugadores.",
-        "en": "Judit Polgár became the first and, to date, only woman to play in a small-format World Championship, meaning not a knockout with over a hundred players."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_2005"
-      }
-    },
-    {
-      "text": {
-        "es": "Kramnik se negó a jugar y Kasparov ya se había retirado; sus plazas fueron para Peter Svidler y Judit Polgár, los siguientes del ranking.",
-        "en": "Kramnik refused to play and Kasparov had already retired; their places went to Peter Svidler and Judit Polgár, next on the rating list."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_2005"
-      }
-    },
-    {
-      "text": {
-        "es": "Anand y Svidler empataron en el segundo lugar con 8½ puntos; Anand quedó adelante por tener más victorias.",
-        "en": "Anand and Svidler tied for second on 8½ points; Anand placed ahead on number of wins."
-      },
-      "source": {
-        "label": "Mark Weeks – World Chess Championship",
-        "url": "https://www.mark-weeks.com/chess/a4a5$wix.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "Kramnik sostuvo que, por el «Acuerdo de Praga», le correspondía un match directo contra el campeón de la FIDE. Ese match se jugó en 2006 y reunificó el título.",
-        "en": "Kramnik argued that the \"Prague Agreement\" entitled him to a direct match against the FIDE champion. That match was played in 2006 and reunified the title."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_2005"
-      }
-    }
-  ],
   "photos": [
     "topalov-2005",
     "anand-2005",

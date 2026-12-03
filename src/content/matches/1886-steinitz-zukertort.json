@@ -307,58 +307,6 @@
       "ply": 30
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Ganaba el primero en llegar a diez victorias; las tablas no contaban. Si llegaban 9 a 9, ninguno de los dos se quedaba con el título.",
-        "en": "The winner was the first to ten wins, with draws not counting. At 9–9, neither player would have become champion."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1886"
-      }
-    },
-    {
-      "text": {
-        "es": "Por primera vez en la historia del ajedrez se colgó sobre los jugadores un tablero mural de alrededor de un metro por lado, para que el público pudiera seguir las partidas sentado.",
-        "en": "For the first time in chess history, a demonstration board about one metre square was hung above the players so spectators could follow the games from their seats."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1886"
-      }
-    },
-    {
-      "text": {
-        "es": "Los organizadores estadounidenses le dieron a Zukertort 750 dólares para cruzar el Atlántico, y al ganador le prometieron una cuarta parte de lo recaudado en las apuestas.",
-        "en": "The American organizers gave Zukertort $750 to cross the Atlantic, and the winner was promised a quarter of the proceeds from the betting syndicate."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1886"
-      }
-    },
-    {
-      "text": {
-        "es": "Steinitz pidió que la bandera de Estados Unidos estuviera junto a él durante el match, aunque todavía no era ciudadano de ese país.",
-        "en": "Steinitz asked for the United States flag to be placed beside him during the match, even though he was not yet an American citizen."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1886"
-      }
-    },
-    {
-      "text": {
-        "es": "Ya se habían enfrentado en 1872: Steinitz ganó aquel match con 7 victorias, 1 derrota y 4 tablas. Algunos historiadores lo consideran el verdadero primer campeonato del mundo.",
-        "en": "They had already met in 1872, when Steinitz won their match with 7 wins, 1 loss and 4 draws. Some historians consider that the real first world championship."
-      },
-      "source": {
-        "label": "Mark Weeks",
-        "url": "https://www.mark-weeks.com/chess/y6sz$wix.htm"
-      }
-    }
-  ],
   "photos": [
     "steinitz-zukertort-sternitzky",
     "steinitz-1883",

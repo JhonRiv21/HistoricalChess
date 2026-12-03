@@ -1,0 +1,49 @@
+---
+// Results as two ranks of a chessboard, one column per game: a plain square when the player had White,
+// a hatched one with Black, and a red chip on every win. Each column opens its game.
+import type { ResultsGame } from '../../lib/match-view';
+import { t, type Lang } from '../../i18n/ui';
+
+interface Props { lang: Lang; a: string; b: string; games: ResultsGame[]; label: string }
+const { lang, a, b, games, label } = Astro.props;
+// Room for the longest surname, so Nepomniachtchi fits on one line and short names leave space for the games.
+const nameWidth = (Math.max(a.length, b.length) * 0.66 + 0.9).toFixed(1);
+const forfeits = games.filter((g) => g.forfeit);
+---
+
+<div class="results">
+  <div class="results-scroll" tabindex="0" role="region" aria-label={label}>
+    <table class="results-board" style={`--games:${games.length};--name:${nameWidth}rem`}>
+      <caption class="visually-hidden">{label}</caption>
+      <thead>
+        <tr>
+          <td></td>
+          {games.map((g) => (
+            <th scope="col">
+              {g.href ? <a href={g.href} aria-label={g.label}>{g.tag}</a> : <span>{g.tag}</span>}{g.forfeit && <span aria-hidden="true">*</span>}
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {([['a', a], ['b', b]] as const).map(([side, name]) => (
+          <tr>
+            <th scope="row">{name}</th>
+            {games.map((g) => {
+              const value = g[side];
+              const Tag = g.href ? 'a' : 'span';
+              return (
+                <td>
+                  <Tag class:list={['results-cell', g.white === side ? 'is-white' : 'is-black', { 'is-win': value === '1' }]} {...(g.href ? { href: g.href, tabindex: -1 } : {})}>
+                    <span>{value}</span>
+                  </Tag>
+                </td>
+              );
+            })}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="results-legend">{t(lang, 'match.boardLegend')}{forfeits.map((g) => ` *${g.label}.`)}</p>
+</div>

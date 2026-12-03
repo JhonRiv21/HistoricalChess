@@ -1,0 +1,38 @@
+{
+  "match": "1954-botvinnik-smyslov",
+  "champions": [
+    "botvinnik",
+    "smyslov"
+  ],
+  "photo": "smyslov-1956",
+  "title": {
+    "es": "Moscú hace fila y la sala pide silencio",
+    "en": "Moscow queues up and the hall asks for silence"
+  },
+  "lead": {
+    "es": "La fila por una entrada medía unos 800 metros. Adentro hubo que colgar un cartel para callar al público.",
+    "en": "The ticket line was about 800 metres long. Inside, a sign had to go up to quiet the crowd."
+  },
+  "body": {
+    "es": [
+      "El 16 de marzo, unos 2.000 espectadores llenaron la Sala de Conciertos Chaikovski para ver la apertura. El periodista británico Harry Golombek contó que la fila de afuera llegaba a la media milla.",
+      "Era un público de estadio. A mitad del match, los organizadores instalaron en la sala un cartel que pedía silencio, por favor.",
+      "Tenían motivos para hacer ruido. Botvinnik y Smyslov ganaron siete partidas cada uno y llegaron a la última empatados. El 12 a 12 dejó la corona donde estaba."
+    ],
+    "en": [
+      "On 16 March, some 2,000 spectators filled the Tchaikovsky Concert Hall for the opening. The British journalist Harry Golombek reported that the line outside stretched half a mile.",
+      "It was a stadium crowd. Halfway through the match, the organizers put up a sign in the hall asking for silence, please.",
+      "They had reason to make noise. Botvinnik and Smyslov won seven games each and were level going into the last one. The 12–12 left the crown where it was."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1954",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1954"
+    },
+    {
+      "label": "Mark Weeks: 1954 Botvinnik - Smyslov",
+      "url": "https://www.mark-weeks.com/chess/5254$wix.htm"
+    }
+  ]
+}

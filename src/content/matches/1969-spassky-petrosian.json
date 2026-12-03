@@ -328,48 +328,6 @@
       "round": 23
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Fue la segunda vez seguida que Petrosian y Spassky jugaron por el título.",
-        "en": "It was the second consecutive time Petrosian and Spassky played for the title."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1969",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1969"
-      }
-    },
-    {
-      "text": {
-        "es": "Para llegar al match, Spassky venció a Efim Geller y a Bent Larsen, ambos por 5½–2½, y luego a Viktor Korchnoi en la final de candidatos.",
-        "en": "To reach the match, Spassky beat Efim Geller and Bent Larsen, both 5½–2½, and then Viktor Korchnoi in the Candidates final."
-      },
-      "source": {
-        "label": "Wikipedia: Boris Spassky",
-        "url": "https://en.wikipedia.org/wiki/Boris_Spassky"
-      }
-    },
-    {
-      "text": {
-        "es": "En el Interzonal de Sousse 1967, Bobby Fischer iba primero con siete victorias y tres tablas, pero abandonó el torneo tras una disputa con los organizadores.",
-        "en": "At the 1967 Sousse Interzonal, Bobby Fischer was leading with seven wins and three draws, but walked out after a dispute with the organisers."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1969",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1969"
-      }
-    },
-    {
-      "text": {
-        "es": "La flexibilidad de estilo de Spassky se considera la clave de su victoria sobre Petrosian.",
-        "en": "Spassky's flexibility of style is considered the key to his victory over Petrosian."
-      },
-      "source": {
-        "label": "Wikipedia: Boris Spassky",
-        "url": "https://en.wikipedia.org/wiki/Boris_Spassky"
-      }
-    }
-  ],
   "photos": [
     "spassky-larsen-1970",
     "petrosian-1973",
@@ -382,6 +340,14 @@
     },
     {
       "photo": "spassky-larsen-1970"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "petrosian-1971-hoogovens"
+    },
+    {
+      "photo": "spassky-1967-hoogovens"
     }
   ],
   "videos": [

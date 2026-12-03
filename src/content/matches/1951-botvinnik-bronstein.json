@@ -340,48 +340,6 @@
       "ply": 113
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Fue el primer match por el título con un sistema de clasificación de torneo interzonal y torneo de candidatos, un esquema que se mantuvo hasta 1993.",
-        "en": "It was the first title match with a qualifying system of an Interzonal and a Candidates tournament, a scheme that lasted until 1993."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1951",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1951"
-      }
-    },
-    {
-      "text": {
-        "es": "Para llegar al match, Bronstein empató el torneo de candidatos de Budapest 1950 con Isaac Boleslavsky y luego le ganó un desempate de 14 partidas por 7½–6½.",
-        "en": "To reach the match, Bronstein tied the Budapest 1950 Candidates tournament with Isaac Boleslavsky and then beat him 7½–6½ in a 14-game playoff."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1951",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1951"
-      }
-    },
-    {
-      "text": {
-        "es": "Terminó 12–12, con cinco victorias para cada uno y 14 tablas; las reglas daban el título al campeón en caso de empate.",
-        "en": "It ended 12–12, with five wins each and 14 draws; the rules gave the title to the champion in case of a tie."
-      },
-      "source": {
-        "label": "Mark Weeks: 1951 Botvinnik - Bronstein",
-        "url": "https://www.mark-weeks.com/chess/4951$wix.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "En 1973, Al Horowitz lo describió como «quizás el match más interesante jamás jugado por el campeonato del mundo».",
-        "en": "In 1973, Al Horowitz described it as \"perhaps the most interesting match ever played for the world championship\"."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1951",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1951"
-      }
-    }
-  ],
   "photos": [
     "euwe-botvinnik-1948",
     "bronstein-1954",
@@ -391,6 +349,16 @@
     {
       "photo": "euwe-botvinnik-1948",
       "focus": "77% 40%"
+    },
+    {
+      "photo": "bronstein-1954"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "euwe-botvinnik-1948",
+      "focus": "70% 34%",
+      "zoom": 2.5
     },
     {
       "photo": "bronstein-1954"

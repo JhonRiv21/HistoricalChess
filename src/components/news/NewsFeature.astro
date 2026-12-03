@@ -1,0 +1,20 @@
+---
+// One story in large: photo on one side, headline and lead on the other.
+import { Picture } from 'astro:assets';
+import { photoAsset } from '../../lib/content';
+import type { NewsItem } from '../../lib/news';
+import { t, type Lang } from '../../i18n/ui';
+
+interface Props { lang: Lang; item: NewsItem }
+const { lang, item } = Astro.props;
+---
+
+<article class="news-feature">
+  <div class="news-photo"><Picture src={photoAsset(item.photo.data.file)} formats={['avif', 'webp']} widths={[420, 720, 1080]} sizes="(max-width: 820px) 100vw, 50vw" alt="" style={`object-position:${item.photo.data.focus}`} /></div>
+  <div class="news-feature-copy">
+    <p class="news-year">{item.year}</p>
+    <h2 class="news-headline"><a href={item.href}>{item.title}</a></h2>
+    <p class="lede">{item.lead}</p>
+    <a class="btn" href={item.href} aria-label={`${t(lang, 'news.read')}: ${item.title}`}>{t(lang, 'news.read')}</a>
+  </div>
+</article>

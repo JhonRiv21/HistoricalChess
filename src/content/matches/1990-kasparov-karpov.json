@@ -338,48 +338,6 @@
       "round": 22
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Kasparov llegó al match con 2800 de Elo, un récord en ese momento.",
-        "en": "Kasparov came into the match rated 2800, a record at the time."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1990",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1990"
-      }
-    },
-    {
-      "text": {
-        "es": "Karpov propuso que, si el match terminaba 12–12, siguieran jugando hasta la primera partida decisiva; Kasparov no aceptó.",
-        "en": "Karpov proposed that, if the match ended 12–12, they play on until the first decisive game; Kasparov declined."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1990",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1990"
-      }
-    },
-    {
-      "text": {
-        "es": "En Nueva York se jugó en el Hudson Theater, de 750 butacas, y las jugadas se mostraban en un tablero electrónico de unos 4,5 metros.",
-        "en": "In New York it was played in the 750-seat Hudson Theater, with moves shown on a 15-foot electronic demonstration board."
-      },
-      "source": {
-        "label": "Mark Weeks: 1990 Kasparov - Karpov Highlights",
-        "url": "https://www.mark-weeks.com/chess/90kk$$.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "La bolsa fue de 3 millones de dólares, con cinco octavos para el ganador.",
-        "en": "The prize fund was 3 million US dollars, with five-eighths going to the winner."
-      },
-      "source": {
-        "label": "Mark Weeks: 1990 Kasparov - Karpov Highlights",
-        "url": "https://www.mark-weeks.com/chess/90kk$$.htm"
-      }
-    }
-  ],
   "photos": [
     "kasparov-karpov-1988",
     "kasparov-karpov-1988-handshake",

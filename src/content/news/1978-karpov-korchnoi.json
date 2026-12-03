@@ -1,0 +1,33 @@
+{
+  "match": "1978-karpov-korchnoi",
+  "champions": [
+    "karpov"
+  ],
+  "photo": "korchnoi-1976",
+  "title": {
+    "es": "Un yogur de arándanos bajo sospecha",
+    "en": "A blueberry yogurt under suspicion"
+  },
+  "lead": {
+    "es": "El equipo de Korchnoi protestó porque a Karpov le llevaron un postre que no había pedido.",
+    "en": "Korchnoi’s team protested because Karpov was brought a dessert he had not asked for."
+  },
+  "body": {
+    "es": [
+      "En Baguio nadie se fiaba de nadie. Cuando a Karpov le llegó un yogur en plena partida, el otro bando sostuvo que podía ser un mensaje en clave.",
+      "También hubo quejas por el público. En la primera fila se sentaba el psicólogo Vladimir Zukhar, del equipo de Karpov, y Korchnoi decía que intentaba hipnotizarlo.",
+      "Hasta el clima quiso participar: un tifón dejó la sala sin luz antes de la partida 16, aunque volvió a tiempo. Sobre el tablero todo había empezado con calma, con siete tablas seguidas, el arranque más pacífico visto hasta entonces en un campeonato."
+    ],
+    "en": [
+      "In Baguio nobody trusted anybody. When a yogurt reached Karpov in the middle of a game, the other side argued that it could be a coded message.",
+      "There were complaints about the audience too. The psychologist Vladimir Zukhar, from Karpov’s team, sat in the front row, and Korchnoi said he was trying to hypnotize him.",
+      "Even the weather joined in: a typhoon left the hall without power before game 16, though it came back in time. On the board it had all begun calmly, with seven straight draws, the most peaceful start seen in a championship up to then."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1978",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1978"
+    }
+  ]
+}

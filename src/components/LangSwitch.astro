@@ -1,0 +1,15 @@
+---
+// Language switch: one control with both options and a thumb over the current one. It is a link underneath,
+// so it works without JavaScript and search engines find the other language. BaseLayout saves the choice.
+import { t, type Lang } from '../i18n/ui';
+
+interface Props { lang: Lang; other: Lang; href: string }
+const { lang, other, href } = Astro.props;
+---
+
+<a class="lang-switch" {href} hreflang={other} data-lang={other} data-umami-event="language" data-umami-event-to={other}>
+  <span class="visually-hidden">{t(lang, 'lang.switch')}</span>
+  <span class="lang-option" aria-hidden="true">ES</span>
+  <span class="lang-option" aria-hidden="true">EN</span>
+  <span class:list={['lang-thumb', `is-${lang}`]} aria-hidden="true" transition:name="lang-thumb">{lang.toUpperCase()}</span>
+</a>

@@ -295,58 +295,6 @@
       "round": 19
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Lasker quería jugar por 5.000 dólares por bando; se acordaron 3.000, pero Steinitz aceptó rebajas porque a Lasker le costaba reunir el dinero, y al final fueron 2.000 por jugador.",
-        "en": "Lasker wanted $5,000 a side; $3,000 was agreed, but Steinitz accepted reductions because Lasker struggled to raise the money, and it ended at $2,000 each."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1894"
-      }
-    },
-    {
-      "text": {
-        "es": "Se jugó en tres ciudades: las partidas 1 a 8 en Nueva York, la 9 a la 11 en Filadelfia y la 12 a la 19 en Montreal.",
-        "en": "It was played in three cities: games 1–8 in New York, 9–11 in Philadelphia and 12–19 in Montreal."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1894"
-      }
-    },
-    {
-      "text": {
-        "es": "Según el maestro Jack Peters, Lasker buscó a propósito cambiar damas pronto, porque había notado que Steinitz dudaba en las posiciones simplificadas.",
-        "en": "According to master Jack Peters, Lasker deliberately sought early queen trades because he had noticed Steinitz's uncertainty in simplified positions."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1894"
-      }
-    },
-    {
-      "text": {
-        "es": "Años después Lasker escribió sobre su rival: «Era un pensador digno de un lugar en las aulas de una universidad. Un jugador, como el mundo creía que era, no lo era».",
-        "en": "Years later Lasker wrote of his rival: \"He was a thinker worthy of a seat in the halls of a University. A player, as the world believed he was, he was not.\""
-      },
-      "source": {
-        "label": "Mark Weeks",
-        "url": "https://www.mark-weeks.com/chess/z4ls$wix.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "En abril de 1894, en pleno match, el British Chess Magazine describía a Steinitz como dueño del «campeonato de ajedrez del mundo desde hace 28 años», contando desde su victoria sobre Anderssen en 1866.",
-        "en": "In April 1894, during the match, the British Chess Magazine described Steinitz as holding \"the chess championship of the world for 28 years\", counting from his 1866 win over Anderssen."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Wilhelm_Steinitz"
-      }
-    }
-  ],
   "photos": [
     "lasker-steinitz-1894-philadelphia",
     "steinitz-1896",

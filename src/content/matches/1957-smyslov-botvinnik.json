@@ -306,48 +306,6 @@
       "round": 22
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Fue el segundo match por el título entre los dos, tras el 12–12 de 1954.",
-        "en": "It was the second title match between the pair, after their 12–12 tie in 1954."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1957",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1957"
-      }
-    },
-    {
-      "text": {
-        "es": "En el torneo de candidatos de 1956, Paul Keres perdió en la penúltima ronda una posición ganadora contra Miroslav Filip, y eso le dio a Smyslov un punto de ventaja.",
-        "en": "In the 1956 Candidates tournament, Paul Keres lost a winning position against Miroslav Filip in the penultimate round, which gave Smyslov a full-point lead."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1957",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1957"
-      }
-    },
-    {
-      "text": {
-        "es": "Smyslov preparó el match con los entrenadores Vladimir Makogonov y Vladimir Simagin.",
-        "en": "Smyslov prepared for the match with trainers Vladimir Makogonov and Vladimir Simagin."
-      },
-      "source": {
-        "label": "Wikipedia: Vasily Smyslov",
-        "url": "https://en.wikipedia.org/wiki/Vasily_Smyslov"
-      }
-    },
-    {
-      "text": {
-        "es": "Años después Smyslov escribió que no tenía motivos para quejarse de su destino: había cumplido su sueño de ser el séptimo campeón del mundo.",
-        "en": "Years later Smyslov wrote that he had no reason to complain of his fate: he had fulfilled his dream of becoming the seventh world champion."
-      },
-      "source": {
-        "label": "Wikipedia: Vasily Smyslov",
-        "url": "https://en.wikipedia.org/wiki/Vasily_Smyslov"
-      }
-    }
-  ],
   "photos": [
     "botvinnik-smyslov-1957",
     "smyslov-1956",
@@ -356,6 +314,18 @@
   "cover": [
     {
       "photo": "botvinnik-smyslov-1957"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "botvinnik-smyslov-1957",
+      "focus": "6% 62%",
+      "zoom": 2
+    },
+    {
+      "photo": "smyslov-1956",
+      "focus": "95% 10%",
+      "zoom": 1.8
     }
   ],
   "videos": [

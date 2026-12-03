@@ -1,0 +1,37 @@
+{
+  "match": "1908-lasker-tarrasch",
+  "champions": [
+    "lasker"
+  ],
+  "photo": "lasker-1909-eugene",
+  "title": {
+    "es": "Dieciséis años de desplantes antes del match",
+    "en": "Sixteen years of snubs before the match"
+  },
+  "lead": {
+    "es": "Tarrasch rechazó a Lasker en 1892 y, cuando por fin jugaron, perdió.",
+    "en": "Tarrasch turned Lasker down in 1892 and, when they finally played, he lost."
+  },
+  "body": {
+    "es": [
+      "En 1892 Lasker era un desconocido que pedía jugar contra el doctor Tarrasch. Este le contestó que primero ganara un torneo internacional. Dos años más tarde, Lasker ya era campeón del mundo.",
+      "Estuvieron por jugar en 1904, pero Tarrasch pidió aplazar el match por un accidente patinando, discutieron y todo se canceló. Cuando llegó el momento, Lasker cobró 7.500 marcos solo por presentarse.",
+      "Jugaron cuatro partidas en Düsseldorf y doce en Múnich. Tarrasch sostuvo que el resultado daba una idea equivocada de la diferencia entre los dos. También culpó a la falta de práctica y al clima de Düsseldorf."
+    ],
+    "en": [
+      "In 1892 Lasker was an unknown asking to play Dr Tarrasch, who told him to win an international tournament first. Two years later, Lasker was world champion.",
+      "They nearly played in 1904, but Tarrasch asked for a delay after a skating accident, they argued and it was called off. When the time came, Lasker was paid 7,500 marks just to turn up.",
+      "They played four games in Düsseldorf and twelve in Munich. Tarrasch insisted that the result gave the wrong idea of the gap between them. He also blamed a lack of practice and the Düsseldorf climate."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1908"
+    },
+    {
+      "label": "OlimpBase",
+      "url": "https://www.olimpbase.org/ind-wcc/wc1908-wch.html"
+    }
+  ]
+}

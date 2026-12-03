@@ -1,0 +1,34 @@
+{
+  "match": "1987-kasparov-karpov",
+  "champions": [
+    "kasparov",
+    "karpov"
+  ],
+  "photo": "kasparov-karpov-1988",
+  "title": {
+    "es": "Sevilla cambia las torres por monumentos",
+    "en": "Seville swaps the rooks for monuments"
+  },
+  "lead": {
+    "es": "A último momento, las cuatro torres del tablero pasaron a ser miniaturas de edificios del siglo XIII.",
+    "en": "At the last minute, the four rooks on the board became miniatures of 13th-century buildings."
+  },
+  "body": {
+    "es": [
+      "La idea fue de los organizadores, y los dos jugadores aceptaron enseguida. Sevilla quería lucirse: preparaba la Exposición Universal de 1992 y había ofrecido 2,8 millones de francos suizos para recibir el match.",
+      "Las partidas se jugaron en el Teatro Lope de Vega, recién restaurado. Boris Spassky, campeón entre 1969 y 1972, se encargó de los comentarios.",
+      "El espectáculo estuvo a la altura. Karpov llegó a la última partida a unas tablas del título, y Kasparov la ganó para empatar 12 a 12 y seguir siendo campeón."
+    ],
+    "en": [
+      "The idea came from the organizers, and both players agreed at once. Seville wanted to show off: it was preparing for Expo 92 and had offered 2.8 million Swiss francs to host the match.",
+      "The games were played at the newly restored Lope de Vega Theatre. Boris Spassky, champion from 1969 to 1972, was the main commentator.",
+      "The show lived up to the setting. Karpov reached the last game one draw away from the title, and Kasparov won it to tie 12–12 and stay champion."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Mark Weeks: 1987 Kasparov - Karpov Highlights",
+      "url": "https://www.mark-weeks.com/chess/87kk$$.htm"
+    }
+  ]
+}

@@ -1,18 +1,19 @@
 <script lang="ts">
-  // Cumulative score per game for both players (classical games only), plus a strip of results.
+  // Cumulative score per game for both players (classical games only). Red is the player who took the title.
   import { half } from '../lib/format';
   import { settings } from '../lib/settings.svelte';
   import { t, type Lang } from '../i18n/ui';
 
-  interface Cell { round: number; tag: string; label: string; text: string; side: 'a' | 'b' | 'draw'; note: boolean; href: string | null }
+  interface Series { name: string; short: string; points: number[] } // cumulative, starting at 0
   interface Props {
     lang: Lang;
-    a: { name: string; short: string; points: number[] }; // cumulative, starting at 0
-    b: { name: string; short: string; points: number[] };
-    cells: Cell[];
-    tiebreak?: { score: string; cells: Cell[] } | null; // rapid games played after a level classical match
+    a: Series;
+    b: Series;
+    won: 'a' | 'b';
+    games: { round: number; label: string }[];
   }
-  let { lang, a, b, cells, tiebreak = null }: Props = $props();
+  let { lang, a, b, won, games: list }: Props = $props();
+  const series = $derived([[won === 'a' ? 'is-won' : 'is-lost', a], [won === 'b' ? 'is-won' : 'is-lost', b]] as const);
 
   const HEIGHT = 200;
   let width = $state(0);
@@ -22,11 +23,20 @@
   const max = $derived(Math.max(1, Math.ceil(Math.max(a.points.at(-1) ?? 0, b.points.at(-1) ?? 0))));
   // Margins follow the reader's text size so the end labels never clip.
   const rem = $derived(16 * settings.scale);
-  const pad = $derived({ top: 14, right: Math.round(rem * 6), bottom: Math.round(rem * 1.9), left: Math.round(rem * 2) });
+  const endLabel = (player: Series) => `${player.short} ${half(player.points.at(-1) ?? 0)}`;
+  const pad = $derived({ top: 18, right: Math.round(rem * (0.55 * Math.max(endLabel(a).length, endLabel(b).length) + 1)), bottom: Math.round(rem * 1.9), left: Math.round(rem * 2) });
   const innerW = $derived(Math.max(1, width - pad.left - pad.right));
   const innerH = $derived(HEIGHT - pad.top - pad.bottom);
   const x = (g: number) => pad.left + (g / Math.max(1, games)) * innerW;
   const y = (v: number) => pad.top + (1 - v / max) * innerH;
+  // Level or nearly level scores: the two end labels move apart so they never overlap.
+  const nudge = (player: Series) => {
+    const other = player === a ? b : a;
+    const gap = y(player.points.at(-1) ?? 0) - y(other.points.at(-1) ?? 0);
+    if (Math.abs(gap) >= rem) return 0;
+    const up = gap < 0 || (gap === 0 && player === (won === 'a' ? a : b));
+    return ((rem - Math.abs(gap)) / 2) * (up ? -1 : 1);
+  };
   const path = (points: number[]) => points.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
   // Round tick steps: 1, 2, 5, 10… so labels land on numbers people read at a glance.
   const niceStep = (span: number, target: number) => [1, 2, 5, 10, 20, 50].find((s) => span / s <= target) ?? 100;
@@ -44,18 +54,19 @@
     const rect = (event.currentTarget as SVGElement).getBoundingClientRect();
     hover = Math.max(1, Math.min(games, Math.round(((event.clientX - rect.left - pad.left) / innerW) * games)));
   }
-  const hovered = $derived(hover ? cells.find((c) => c.round === hover) : undefined);
+  const hovered = $derived(hover ? list.find((g) => g.round === hover) : undefined);
 </script>
 
 <div class="race">
   <div class="race-legend">
-    <span class="legend-item series-a"><i class="legend-swatch"></i>{a.name}</span>
-    <span class="legend-item series-b"><i class="legend-swatch"></i>{b.name}</span>
+    {#each series as [cls, player] (cls)}
+      <span class={`legend-item ${cls}`}><i class="legend-swatch"></i>{player.name}</span>
+    {/each}
   </div>
   <div class="race-chart" bind:clientWidth={width}>
     {#if width && games > 0}
       <svg class="race-svg" {width} height={HEIGHT} viewBox={`0 0 ${width} ${HEIGHT}`} role="img"
-        aria-label={`${a.short} ${half(a.points.at(-1) ?? 0)}, ${b.short} ${half(b.points.at(-1) ?? 0)}`}
+        aria-label={`${t(lang, 'match.progress')}: ${a.short} ${half(a.points.at(-1) ?? 0)}, ${b.short} ${half(b.points.at(-1) ?? 0)}`}
         onpointermove={onmove} onpointerleave={() => (hover = null)}>
         {#each gridValues as v (v)}
           <line x1={pad.left} x2={pad.left + innerW} y1={y(v)} y2={y(v)} class="grid" />
@@ -64,11 +75,11 @@
         {#each xTicks as g (g)}
           <text x={x(g)} y={HEIGHT - 8} text-anchor="middle" class="tick">{g}</text>
         {/each}
-        {#each [['series-a', a], ['series-b', b]] as const as [cls, series] (cls)}
+        {#each series as [cls, player] (cls)}
           <g class={cls}>
-            <path d={path(series.points)} class="race-line" />
-            <circle cx={x(games)} cy={y(series.points.at(-1) ?? 0)} r="4" class="race-end" />
-            <text x={x(games) + 9} y={y(series.points.at(-1) ?? 0) + 4} class="race-label">{series.short} {half(series.points.at(-1) ?? 0)}</text>
+            <path d={path(player.points)} class="race-line" />
+            <circle cx={x(games)} cy={y(player.points.at(-1) ?? 0)} r="4" class="race-end" />
+            <text x={x(games) + 9} y={y(player.points.at(-1) ?? 0) + 4 + nudge(player)} class="race-label">{endLabel(player)}</text>
           </g>
         {/each}
         {#if hover}<line class="race-cursor" style="opacity:1" x1={x(hover)} x2={x(hover)} y1={pad.top} y2={pad.top + innerH} />{/if}
@@ -81,29 +92,4 @@
       </div>
     {/if}
   </div>
-  {#snippet strip(list: Cell[], label: string)}
-    <ol class="game-strip" aria-label={label}>
-      {#each list as cell (cell.round)}
-        <li>
-          {#if cell.href}
-            <a class={`game-cell is-${cell.side}${cell.note ? ' has-note' : ''}`} href={cell.href} aria-label={cell.label}>
-              <span class="game-no">{cell.tag}</span><span class="game-res">{cell.text}</span>
-            </a>
-          {:else}
-            <span class={`game-cell is-${cell.side}${cell.note ? ' has-note' : ''}`} role="img" aria-label={cell.label}>
-              <span class="game-no">{cell.tag}</span><span class="game-res">{cell.text}</span>
-            </span>
-          {/if}
-        </li>
-      {/each}
-    </ol>
-  {/snippet}
-  {@render strip(cells, t(lang, 'match.progress'))}
-  {#if tiebreak}
-    <div class="tiebreak-block">
-      <h3 class="tiebreak-title">{t(lang, 'match.tiebreakTitle')} <span class="tiebreak-score">{a.short} {tiebreak.score} {b.short}</span></h3>
-      <p class="tiebreak-note">{t(lang, 'match.tiebreakNote')}</p>
-      {@render strip(tiebreak.cells, t(lang, 'match.tiebreakTitle'))}
-    </div>
-  {/if}
 </div>

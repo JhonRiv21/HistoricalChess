@@ -250,58 +250,6 @@
       "round": 15
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Lasker pidió 5.000 dólares, así que Marshall buscó el apoyo de clubes de varias ciudades; por eso el match recorrió media docena de ciudades de Estados Unidos.",
-        "en": "Lasker asked for $5,000, so Marshall sought sponsorship from chess associations in several cities, which is why the match toured half a dozen American cities."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1907"
-      }
-    },
-    {
-      "text": {
-        "es": "El 2 de marzo los dos jugadores conocieron al presidente Theodore Roosevelt, y la partida de Washington se jugó en el Northern Liberty Market.",
-        "en": "On 2 March both players met President Theodore Roosevelt, and the Washington game was played at the Northern Liberty Market."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1907"
-      }
-    },
-    {
-      "text": {
-        "es": "Ganaba el primero en llegar a ocho victorias: en 1906 acordaron bajar el requisito de diez a ocho, y el siguiente campeonato mantuvo esa cifra.",
-        "en": "The winner was the first to eight wins: in 1906 they agreed to lower the requirement from ten to eight, and the next championship kept that number."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1907"
-      }
-    },
-    {
-      "text": {
-        "es": "Fue el último campeonato del mundo jugado en Estados Unidos hasta 1990.",
-        "en": "It was the last world championship played in the United States until 1990."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1907"
-      }
-    },
-    {
-      "text": {
-        "es": "Marshall resumió el match en su autobiografía con una sola frase: «El juego tedioso pensado para desgastar al rival es contrario a mi naturaleza».",
-        "en": "Marshall summed up the match in his autobiography in one sentence: \"Tedious play aimed at wearing down my opponent is averse to my nature.\""
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1907"
-      }
-    }
-  ],
   "photos": [
     "lasker-1908",
     "marshall-portrait",

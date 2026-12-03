@@ -6,6 +6,7 @@ import { join } from 'node:path';
 const ROOT = join(import.meta.dirname, '..');
 const MATCHES = join(ROOT, 'src/content/matches');
 const PHOTOS = join(ROOT, 'src/content/photos');
+const NEWS = join(ROOT, 'src/content/news');
 const only = new Set(process.argv.slice(2));
 
 interface Game { round: number; kind: string; white: string; black: string; result: string }
@@ -64,6 +65,19 @@ for (const file of readdirSync(MATCHES).filter((f) => f.endsWith('.json')).sort(
   const localizedFields: [string, Localized | undefined][] = [['summary', doc.summary], ['site', doc.site]];
   for (const [name, value] of localizedFields) if (!value?.es || !value?.en) report(slug, `${name} needs es and en`);
   if (!doc.sources?.length) report(slug, 'needs at least one source');
+}
+
+const exists = (collection: string, id: string) => existsSync(join(ROOT, 'src/content', collection, `${id}.json`));
+for (const file of readdirSync(NEWS).filter((f) => f.endsWith('.json')).sort()) {
+  const id = file.replace(/\.json$/, '');
+  if (only.size && !only.has(id)) continue;
+  const doc = JSON.parse(readFileSync(join(NEWS, file), 'utf8'));
+  const label = `news/${id}`;
+  findTodos(doc, '', label);
+  if (!exists('matches', doc.match)) report(label, `match "${doc.match}" does not exist`);
+  if (!exists('photos', doc.photo)) report(label, `photo "${doc.photo}" has no entry`);
+  for (const c of doc.champions ?? []) if (!exists('champions', c)) report(label, `champion "${c}" does not exist`);
+  if (doc.body?.es?.length !== doc.body?.en?.length) report(label, 'body needs the same paragraphs in es and en');
 }
 
 if (problems.length) {

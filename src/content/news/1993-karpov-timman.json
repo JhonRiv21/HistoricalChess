@@ -1,0 +1,37 @@
+{
+  "match": "1993-karpov-timman",
+  "champions": [
+    "karpov"
+  ],
+  "photo": "kasparov-timman-karpov-1988",
+  "title": {
+    "es": "Dos eliminados juegan por el título mundial",
+    "en": "Two eliminated players meet for the world title"
+  },
+  "lead": {
+    "es": "Short había dejado en el camino a Karpov y a Timman. Cuando se fue de la FIDE, los llamaron a ellos.",
+    "en": "Short had knocked out both Karpov and Timman. When he left FIDE, they got the call."
+  },
+  "body": {
+    "es": [
+      "Karpov había caído en la semifinal de candidatos y Jan Timman en la final. Con el campeón y el retador fuera de la organización, la FIDE les dio a ellos las dos plazas.",
+      "El match empezó en casa de Timman, entre Zwolle, Arnhem y Ámsterdam, y en la partida 13 se mudó a Yakarta, al otro lado del mundo.",
+      "Karpov ganó y recuperó el título de la FIDE, el mismo que había tenido de 1975 a 1985. Por primera vez, dos personas se presentaban a la vez como campeón mundial."
+    ],
+    "en": [
+      "Karpov had fallen in the candidates semifinal and Jan Timman in the final. With the champion and the challenger gone from the organization, FIDE gave them the two places.",
+      "The match began on Timman’s home ground, in Zwolle, Arnhem and Amsterdam, and for game 13 it moved to Jakarta, on the other side of the world.",
+      "Karpov won and took back the FIDE title he had held from 1975 to 1985. For the first time, two people claimed to be world champion at once."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1993"
+    },
+    {
+      "label": "Lichess – Karpov vs. Timman 1993 (PGN)",
+      "url": "https://lichess.org/study/oHnbE1SD"
+    }
+  ]
+}

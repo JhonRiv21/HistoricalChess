@@ -1,0 +1,33 @@
+{
+  "match": "2006-kramnik-topalov",
+  "champions": [
+    "kramnik"
+  ],
+  "photo": "topalov-2007",
+  "title": {
+    "es": "La pelea por el baño que casi frena la reunificación",
+    "en": "The bathroom dispute that nearly stopped the reunification"
+  },
+  "lead": {
+    "es": "El equipo de Topalov contaba las visitas de Kramnik al baño. Kramnik respondió no presentándose a jugar.",
+    "en": "Topalov’s team counted Kramnik’s trips to the bathroom. Kramnik answered by not turning up to play."
+  },
+  "body": {
+    "es": [
+      "La comisión de apelaciones revisó la queja y concluyó que la cifra estaba exagerada. Aun así, cerró los baños privados y dejó uno común para los dos.",
+      "Kramnik protestó y perdió la quinta partida sin jugarla. No pasaba algo así en un campeonato del mundo desde Fischer contra Spassky, en 1972. Más de 30 maestros lo apoyaron en público, entre ellos Karpov y el propio Spassky.",
+      "Ganó el match en las partidas rápidas y unificó el título, pero la herida no cerró. En 2015 dijo que no respetaba a Topalov y que no le daría la mano."
+    ],
+    "en": [
+      "The appeals committee looked into the complaint and concluded that the number had been exaggerated. Even so, it closed the private bathrooms and left a shared one for both players.",
+      "Kramnik protested and lost the fifth game without playing it. Nothing like it had happened in a world championship since Fischer against Spassky in 1972. More than 30 masters backed him in public, among them Karpov and Spassky himself.",
+      "He won the match in the rapid games and unified the title, but the wound did not heal. In 2015 he said that he did not respect Topalov and would not shake his hand."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2006"
+    }
+  ]
+}

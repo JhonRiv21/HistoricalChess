@@ -1,0 +1,38 @@
+{
+  "match": "1986-kasparov-karpov",
+  "champions": [
+    "kasparov",
+    "karpov"
+  ],
+  "photo": "kasparov-karpov-1988-handshake",
+  "title": {
+    "es": "Los dos rivales donan el premio a Chernóbil",
+    "en": "Both rivals give their prize to Chernobyl"
+  },
+  "lead": {
+    "es": "Kasparov y Karpov entregaron su parte de la bolsa de Londres a las víctimas del accidente nuclear.",
+    "en": "Kasparov and Karpov handed their share of the London purse to victims of the nuclear accident."
+  },
+  "body": {
+    "es": [
+      "La revancha se repartió entre dos países. Las primeras doce partidas fueron en el Park Lane Hotel de Londres, donde la primera ministra Margaret Thatcher hizo el sorteo de colores. Las otras doce, en el Hotel Leningrado.",
+      "El accidente de Chernóbil había ocurrido en abril de ese mismo año. Los dos jugadores, que casi no coincidían en nada, coincidieron en donar el dinero.",
+      "Hubo otro premio que sí compartieron: 10.000 libras por la belleza de la partida 11, la mitad para cada uno."
+    ],
+    "en": [
+      "The rematch was split between two countries. The first twelve games were at the Park Lane Hotel in London, where Prime Minister Margaret Thatcher drew the colours. The other twelve were at the Hotel Leningrad.",
+      "The Chernobyl accident had happened in April of that same year. The two players, who agreed on almost nothing, agreed to donate the money.",
+      "There was another prize they shared: £10,000 for the beauty of game 11, split between them."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Mark Weeks: 1986 Kasparov - Karpov Highlights",
+      "url": "https://www.mark-weeks.com/chess/86kk$$.htm"
+    },
+    {
+      "label": "Wikipedia: World Chess Championship 1986",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1986"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "match": "1990-kasparov-karpov",
+  "champions": [
+    "kasparov",
+    "karpov"
+  ],
+  "photo": "kasparov-1988-optiebeurs",
+  "title": {
+    "es": "Tres millones de dólares y una idea que no prosperó",
+    "en": "Three million dollars and an idea that went nowhere"
+  },
+  "lead": {
+    "es": "Karpov propuso que un 12 a 12 se resolviera jugando hasta que alguien ganara. Kasparov dijo que no.",
+    "en": "Karpov proposed settling a 12–12 tie by playing until someone won. Kasparov said no."
+  },
+  "body": {
+    "es": [
+      "La propuesta tenía historia. En 1987 el empate había dejado la corona en manos de Kasparov, y Karpov quería que esta vez decidiera el tablero.",
+      "El campeón llegaba más fuerte que nunca, con 2800 puntos, un récord en ese momento. Nueva York recibió la primera mitad en el Hudson Theater, de 750 butacas, con las jugadas en un tablero electrónico de unos 4,5 metros. La segunda fue en Lyon.",
+      "De los 3 millones de dólares de la bolsa, cinco octavos eran para el ganador. El empate no llegó: Kasparov ganó 12½ a 11½ y no volvieron a enfrentarse por el título."
+    ],
+    "en": [
+      "The proposal had a history. In 1987 a tie had left the crown with Kasparov, and Karpov wanted the board to decide this time.",
+      "The champion arrived stronger than ever, with 2800 points, a record at the time. New York hosted the first half at the Hudson Theater, with 750 seats and the moves shown on a 4.5-metre electronic board. The second half was in Lyon.",
+      "Of the $3 million purse, five eighths went to the winner. The tie never came: Kasparov won 12½–11½ and they did not meet for the title again."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1990",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1990"
+    },
+    {
+      "label": "Mark Weeks: 1990 Kasparov - Karpov Highlights",
+      "url": "https://www.mark-weeks.com/chess/90kk$$.htm"
+    }
+  ]
+}

@@ -80,7 +80,6 @@ for (const seed of SEED) {
     games,
     featuredRounds: [],
     moments: [],
-    facts: [],
     photos: [],
     videos: [],
     sources: [{ label: 'Wikipedia', url: seed.wikipedia }],

@@ -1,0 +1,38 @@
+{
+  "match": "1969-spassky-petrosian",
+  "champions": [
+    "spassky",
+    "petrosian"
+  ],
+  "photo": "spassky-larsen-1970",
+  "title": {
+    "es": "Fischer se va del torneo y Spassky no desperdicia la ocasión",
+    "en": "Fischer walks out and Spassky makes the most of it"
+  },
+  "lead": {
+    "es": "El estadounidense lideraba el clasificatorio de 1967 cuando abandonó tras discutir con los organizadores.",
+    "en": "The American was leading the 1967 qualifier when he quit after a dispute with the organizers."
+  },
+  "body": {
+    "es": [
+      "En Sousse, Túnez, Bobby Fischer llevaba siete victorias y tres tablas. Iba primero, y aun así se marchó. Su duelo con Spassky tendría que esperar cinco años.",
+      "Spassky, mientras tanto, superó a Efim Geller y a Bent Larsen por el mismo marcador, 5½ a 2½, y a Viktor Korchnoi en la final de candidatos.",
+      "Era su segunda oportunidad seguida contra Petrosian. Su victoria suele explicarse por la flexibilidad: no tenía un solo estilo, y podía adaptarse a lo que pidiera cada partida."
+    ],
+    "en": [
+      "In Sousse, Tunisia, Bobby Fischer had seven wins and three draws. He was in first place, and he left anyway. His clash with Spassky would have to wait five years.",
+      "Spassky, meanwhile, beat Efim Geller and Bent Larsen by the same score, 5½–2½, and Viktor Korchnoi in the candidates final.",
+      "It was his second chance in a row against Petrosian. His win is usually put down to flexibility: he had no single style and could adapt to whatever each game asked for."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1969",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1969"
+    },
+    {
+      "label": "Wikipedia: Boris Spassky",
+      "url": "https://en.wikipedia.org/wiki/Boris_Spassky"
+    }
+  ]
+}

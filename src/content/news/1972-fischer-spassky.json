@@ -1,0 +1,38 @@
+{
+  "match": "1972-fischer-spassky",
+  "champions": [
+    "fischer",
+    "spassky"
+  ],
+  "photo": "fischer-euwe-1972",
+  "title": {
+    "es": "Una llamada de Kissinger y el doble de dinero",
+    "en": "A call from Kissinger and twice the money"
+  },
+  "lead": {
+    "es": "Fischer no quería viajar a Islandia. Lo convencieron un banquero y la Casa Blanca.",
+    "en": "Fischer did not want to go to Iceland. A banker and the White House changed his mind."
+  },
+  "body": {
+    "es": [
+      "La bolsa era de 125.000 dólares y a Fischer le parecía poca. El banquero británico Jim Slater la duplicó, Henry Kissinger lo llamó por teléfono y el estadounidense aceptó jugar.",
+      "Venía de una racha nunca vista: 6 a 0 contra Mark Taimanov y 6 a 0 contra Bent Larsen. En la lista de julio tenía 2785 puntos, 125 más que Spassky. Y, sin embargo, nunca le había ganado: en cinco partidas sumaba dos tablas y tres derrotas.",
+      "El final fue tan raro como el comienzo. La partida 21 quedó aplazada y no se reanudó, porque el 1 de septiembre Spassky abandonó por teléfono. Fischer ya era campeón, y no volvió a jugar una competencia en 20 años, hasta una revancha no oficial con Spassky en 1992."
+    ],
+    "en": [
+      "The purse was $125,000 and Fischer thought it too small. The British banker Jim Slater doubled it, Henry Kissinger phoned him and the American agreed to play.",
+      "He was on a run nobody had seen before: 6–0 against Mark Taimanov and 6–0 against Bent Larsen. On the July list he had 2785 points, 125 more than Spassky. And yet he had never beaten him: five games had brought two draws and three losses.",
+      "The end was as strange as the beginning. Game 21 was adjourned and never resumed, because on 1 September Spassky resigned by telephone. Fischer was champion, and he did not play another competition for 20 years, until an unofficial rematch with Spassky in 1992."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1972",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1972"
+    },
+    {
+      "label": "Mark Weeks: 1972 Fischer - Spassky",
+      "url": "https://www.mark-weeks.com/chess/7072$wix.htm"
+    }
+  ]
+}

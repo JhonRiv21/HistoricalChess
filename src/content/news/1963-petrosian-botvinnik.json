@@ -1,0 +1,38 @@
+{
+  "match": "1963-petrosian-botvinnik",
+  "champions": [
+    "petrosian",
+    "botvinnik"
+  ],
+  "photo": "petrosian-1964-tel-aviv",
+  "title": {
+    "es": "«Tigran de Hierro» llega al título empatando",
+    "en": "“Iron Tigran” draws his way to the title"
+  },
+  "lead": {
+    "es": "Petrosian hizo tablas en sus cinco últimas partidas de Curazao y aun así ganó el torneo.",
+    "en": "Petrosian drew his last five games in Curaçao and still won the tournament."
+  },
+  "body": {
+    "es": [
+      "El apodo se lo ganó con una defensa casi imposible de romper. En el torneo de candidatos de 1962 le bastó con no perder al final para quedar primero.",
+      "Curazao dejó acusaciones de tablas pactadas. La FIDE respondió con un cambio grande: desde el ciclo siguiente, los candidatos se eliminarían en matches y no en un torneo.",
+      "Otra regla también había cambiado. El campeón que perdía ya no tenía derecho a revancha, la misma que había salvado a Botvinnik dos veces. Siguió jugando al ajedrez, pero no volvió a pelear por la corona."
+    ],
+    "en": [
+      "He earned the nickname with a defence that was almost impossible to break. In the 1962 candidates tournament, not losing at the end was enough for first place.",
+      "Curaçao left accusations of agreed draws. FIDE responded with a big change: from the next cycle, candidates would knock each other out in matches instead of a tournament.",
+      "Another rule had changed too. A beaten champion no longer had the right to a rematch, the one that had saved Botvinnik twice. He kept playing chess but never fought for the crown again."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1963",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1963"
+    },
+    {
+      "label": "Wikipedia: Tigran Petrosian",
+      "url": "https://en.wikipedia.org/wiki/Tigran_Petrosian"
+    }
+  ]
+}

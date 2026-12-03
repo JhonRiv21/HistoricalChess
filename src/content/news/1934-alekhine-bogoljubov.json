@@ -1,0 +1,37 @@
+{
+  "match": "1934-alekhine-bogoljubov",
+  "champions": [
+    "alekhine"
+  ],
+  "photo": "alekhine-colle-1925",
+  "title": {
+    "es": "Hasta el ganador cree que sobraba la revancha",
+    "en": "Even the winner thought the rematch was pointless"
+  },
+  "lead": {
+    "es": "Alekhine defendió el título en doce ciudades alemanas y luego admitió que no tenía sentido deportivo.",
+    "en": "Alekhine defended the title in twelve German cities and later admitted it made no sporting sense."
+  },
+  "body": {
+    "es": [
+      "Cinco años antes, Alekhine le había ganado a Bogoljubov por 15½ a 9½. Muchos creían que había retadores con más méritos, pero el campeón volvió a firmar con el mismo rival y las mismas reglas: seis victorias y más de 15 puntos.",
+      "El match salió de Baden-Baden y terminó en Berlín. El marcador fue casi calcado: 15½ a 10½.",
+      "Al comentar una de las partidas en su libro, Alekhine la puso como prueba de lo inútil que había sido organizar ese segundo encuentro."
+    ],
+    "en": [
+      "Five years earlier, Alekhine had beaten Bogoljubov 15½–9½. Many thought other challengers had stronger claims, but the champion signed again with the same opponent under the same rules: six wins and more than 15 points.",
+      "The match set out from Baden-Baden and ended in Berlin. The score was nearly a copy: 15½–10½.",
+      "Commenting on one of the games in his book, Alekhine held it up as proof of how pointless that second encounter had been."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1934"
+    },
+    {
+      "label": "OlimpBase",
+      "url": "https://www.olimpbase.org/ind-wcc/wc1934-wch.html"
+    }
+  ]
+}

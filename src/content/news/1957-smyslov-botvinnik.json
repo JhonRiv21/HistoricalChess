@@ -1,0 +1,38 @@
+{
+  "match": "1957-smyslov-botvinnik",
+  "champions": [
+    "smyslov",
+    "botvinnik"
+  ],
+  "photo": "botvinnik-smyslov-1957",
+  "title": {
+    "es": "Un tropiezo de Keres le abre la puerta a Smyslov",
+    "en": "A slip by Keres opens the door for Smyslov"
+  },
+  "lead": {
+    "es": "El séptimo campeón del mundo empezó a serlo cuando otro dejó escapar una partida ganada.",
+    "en": "The seventh world champion was on his way when someone else let a won game slip."
+  },
+  "body": {
+    "es": [
+      "En el torneo de candidatos de 1956, en la penúltima ronda, Paul Keres tenía ganada su partida contra Miroslav Filip. La perdió, y Smyslov quedó con un punto de ventaja.",
+      "Smyslov preparó la nueva oportunidad con dos entrenadores, Vladimir Makogonov y Vladimir Simagin. Tres años antes había empatado con Botvinnik; esta vez le ganó seis partidas y perdió tres.",
+      "La alegría duró doce meses, hasta la revancha. Smyslov nunca se quejó: años después escribió que había cumplido su sueño de ser campeón."
+    ],
+    "en": [
+      "In the penultimate round of the 1956 candidates tournament, Paul Keres had a winning position against Miroslav Filip. He lost it, and Smyslov was left a point ahead.",
+      "Smyslov prepared for his new chance with two trainers, Vladimir Makogonov and Vladimir Simagin. Three years earlier he had tied with Botvinnik; this time he won six games and lost three.",
+      "The joy lasted twelve months, until the rematch. Smyslov never complained: years later he wrote that he had fulfilled his dream of being champion."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1957",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1957"
+    },
+    {
+      "label": "Wikipedia: Vasily Smyslov",
+      "url": "https://en.wikipedia.org/wiki/Vasily_Smyslov"
+    }
+  ]
+}

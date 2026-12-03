@@ -1,0 +1,42 @@
+{
+  "match": "1966-petrosian-spassky",
+  "champions": [
+    "petrosian",
+    "spassky"
+  ],
+  "photo": "spassky-1967-hoogovens",
+  "title": {
+    "es": "Por primera vez en 32 años, el campeón gana su match",
+    "en": "For the first time in 32 years, the champion wins his match"
+  },
+  "lead": {
+    "es": "Desde 1934, defender el título era empatar o perder. Petrosian rompió la racha contra Spassky.",
+    "en": "Since 1934, defending the title had meant a tie or a loss. Petrosian ended the run against Spassky."
+  },
+  "body": {
+    "es": [
+      "Botvinnik había conservado la corona en 1951 y 1954 con dos empates a 12. Nadie le ganaba un match a su retador desde Alekhine contra Bogoljubov.",
+      "Spassky llegaba con otra novedad: era el primer retador elegido en matches de eliminación, el formato que reemplazó al torneo de Curazao.",
+      "Empezaron con seis tablas seguidas, un récord hasta que Karpov y Korchnoi firmaron siete en 1978. Después Petrosian ganó cuatro partidas y perdió tres. Le alcanzó por un punto."
+    ],
+    "en": [
+      "Botvinnik had kept the crown in 1951 and 1954 with two 12–12 ties. Nobody had beaten a challenger in a match since Alekhine against Bogoljubov.",
+      "Spassky brought another first: he was the first challenger chosen through knockout matches, the format that replaced the Curaçao tournament.",
+      "They opened with six straight draws, a record until Karpov and Korchnoi made seven in 1978. Then Petrosian won four games and lost three. It was enough, by one point."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: World Chess Championship 1966",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1966"
+    },
+    {
+      "label": "Wikipedia: Boris Spassky",
+      "url": "https://en.wikipedia.org/wiki/Boris_Spassky"
+    },
+    {
+      "label": "Wikipedia: World Chess Championship 1978",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1978"
+    }
+  ]
+}

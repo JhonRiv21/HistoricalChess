@@ -1,0 +1,57 @@
+/* News: front page, story page, and the cards and features other pages borrow. */
+
+.news-year { font-family: var(--font-display); font-weight: 900; font-size: 2.5rem; line-height: 0.95; color: var(--accent-text); }
+.news-title { font-family: var(--font-display); font-weight: 800; font-size: 2rem; line-height: 1; text-wrap: balance; }
+.news-headline { font-family: var(--font-display); font-weight: 900; font-size: min(clamp(2.75rem, 5vw, 5rem), 13vw); line-height: calc(var(--leading) * 0.58); letter-spacing: calc(var(--tracking) - 0.01em); text-wrap: balance; overflow-wrap: break-word; }
+.news-headline a { text-decoration: none; }
+.news-lead { color: var(--ink-2); line-height: 1.45; }
+.news-note { color: var(--ink-2); font-size: 1rem; line-height: 1.45; }
+
+/* One story in large */
+.news-feature { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--surface); }
+.news-feature .news-photo { position: relative; min-height: 26rem; }
+.news-feature .news-photo img { position: absolute; inset: 0; }
+.news-feature-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 1.1rem; padding: 2.5rem var(--gutter) 2.5rem clamp(1.25rem, 4vw, 3.5rem); }
+.news-feature + .section { padding-top: 3.5rem; }
+@media (max-width: 52rem) {
+  .news-feature { grid-template-columns: minmax(0, 1fr); }
+  .news-feature .news-photo { min-height: 0; aspect-ratio: 4 / 3; }
+  .news-feature-copy { padding: 1.75rem var(--gutter) 2rem; }
+}
+
+/* Cards */
+.news-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr)); gap: 2.5rem 2rem; }
+.news-card { display: flex; flex-direction: column; gap: 0.5rem; color: inherit; text-decoration: none; }
+.news-card .news-photo { aspect-ratio: 16 / 10; margin-bottom: 0.5rem; }
+.news-card:hover, .news-row:hover { color: inherit; }
+.news-card:hover .news-title, .news-row:hover .news-title, .news-headline a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+
+/* Front page: champion on the left, headlines on the right */
+.news-jump { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.news-jump a { padding-block: 0.5rem; }
+.news-group { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 1.25rem 3rem; align-items: start; padding-top: 1.5rem; border-top: var(--rule) solid var(--ink); scroll-margin-top: 1rem; }
+.news-champion { display: flex; align-items: center; gap: 1rem; color: inherit; text-decoration: none; }
+.news-champion > :last-child { min-width: 0; }
+.news-champion .news-photo { flex: none; width: min(7rem, 28cqi); aspect-ratio: 1; }
+.news-group:nth-of-type(odd) .news-champion .news-photo { background: var(--tint-a); }
+.news-champion-name { font-family: var(--font-display); font-weight: 900; font-size: min(2.5rem, 12cqi); line-height: 1; overflow-wrap: break-word; }
+.news-champion:hover .news-champion-name { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+.news-champion-reign { color: var(--ink-2); }
+.news-list { list-style: none; margin: 0; padding: 0; }
+.news-list li + li { border-top: 1px solid var(--line); }
+.news-row { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 0.4rem 1rem; padding-block: 1.1rem; color: inherit; text-decoration: none; }
+.news-list li:first-child .news-row { padding-top: 0; }
+.news-row .news-year { grid-row: span 2; font-size: 2rem; line-height: 1; }
+@container section (max-width: 46rem) {
+  .news-group { grid-template-columns: minmax(0, 1fr); }
+}
+@container section (max-width: 26rem) {
+  .news-row { grid-template-columns: minmax(0, 1fr); }
+  .news-row .news-year { grid-row: auto; }
+}
+
+/* Story page */
+.news-article { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2.5rem 4rem; }
+.news-body { flex: 1 1 24rem; max-width: 62ch; min-width: 0; display: flex; flex-direction: column; gap: 1.25rem; font-size: 1.25rem; }
+.news-aside { flex: 0 1 20rem; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+.news-aside .news-note { margin-top: 0.75rem; }

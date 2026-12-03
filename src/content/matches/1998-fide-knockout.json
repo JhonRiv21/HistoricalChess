@@ -76,58 +76,6 @@
       }
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "La idea original era sembrar a Karpov y a Kasparov en las semifinales para unificar el título, pero Kasparov rechazó la invitación y Karpov pasó directo a la final.",
-        "en": "The original plan was to seed Karpov and Kasparov into the semifinals to reunify the title, but Kasparov declined and Karpov was seeded straight into the final."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_1998"
-      }
-    },
-    {
-      "text": {
-        "es": "Vladimir Kramnik se negó a jugar en protesta porque la final contra Karpov se jugaría justo después del torneo.",
-        "en": "Vladimir Kramnik refused to play, protesting that the final against Karpov came right after the tournament."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_1998"
-      }
-    },
-    {
-      "text": {
-        "es": "El calendario fue muy criticado: Anand tuvo que enfrentar a un Karpov descansado solo tres días después de un torneo agotador.",
-        "en": "The schedule drew heavy criticism: Anand had to face a well-rested Karpov just three days after an exhausting tournament."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_1998"
-      }
-    },
-    {
-      "text": {
-        "es": "El formato por eliminación ya se había usado en torneos como Tilburg (1992–94), pero nunca para decidir un título mundial.",
-        "en": "The knockout format had been used before, in events such as Tilburg 1992–94, but never to decide a world title."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_1998"
-      }
-    },
-    {
-      "text": {
-        "es": "Alexander Khalifman, ganador en 1999, era el número 44 del ranking mundial cuando se coronó.",
-        "en": "Alexander Khalifman, the 1999 winner, was ranked 44th in the world when he took the title."
-      },
-      "source": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championships_(1998–2004)"
-      }
-    }
-  ],
   "photos": [
     "karpov-1993",
     "anand-1992"

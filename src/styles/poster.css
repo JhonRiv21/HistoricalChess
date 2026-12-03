@@ -1,0 +1,157 @@
+/* The pieces that give the site its look: header, home poster, duel, results board, wall of champions, footer.
+   One motif runs through them all: plain, hatched and red squares. */
+
+/* ---------- Header ---------- */
+.skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 30; padding: 0.6rem 1rem; background: var(--ink); color: var(--bg); font-weight: 700; }
+.skip-link:focus { top: 1rem; color: var(--bg); }
+.site-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 2rem; padding: 0.75rem var(--gutter); border-bottom: var(--rule) solid var(--ink); }
+.wordmark { padding-block: 0.4rem; font-size: 1.375rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.site-nav a { padding-block: 0.5rem; text-decoration: none; }
+.site-nav a:hover { text-decoration: underline; }
+.site-nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--accent-text); }
+.site-tools { display: flex; align-items: center; gap: 0.75rem; margin-left: auto; }
+
+/* Language switch: the thumb covers the current language and slides across on change. */
+.lang-switch { position: relative; display: inline-grid; grid-template-columns: 1fr 1fr; width: 6rem; height: 2.75rem; border: 2px solid var(--line-strong); background: var(--surface); color: var(--ink-2); font-size: 1rem; font-weight: 700; text-decoration: none; }
+.lang-switch:hover { border-color: var(--accent-text); color: var(--ink); }
+.lang-option { display: grid; place-items: center; }
+.lang-thumb { position: absolute; top: 3px; bottom: 3px; width: calc(50% - 3px); display: grid; place-items: center; background: var(--ink); color: var(--bg); }
+.lang-thumb.is-es { left: 3px; }
+.lang-thumb.is-en { right: 3px; }
+
+@media (max-width: 52rem) {
+  .site-nav { order: 3; flex-basis: 100%; }
+  .a11y-open { width: 2.75rem; padding: 0; justify-content: center; }
+  .a11y-open span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+/* ---------- Home poster ---------- */
+.poster { --board: min(50vw, 46rem, max(26rem, 100vh - 5rem)); position: relative; display: grid; grid-template-columns: minmax(0, 1fr) var(--board); }
+.poster::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: var(--hero-hatch);
+  background: repeating-linear-gradient(135deg, var(--hatch-ink) 0 1.5px, transparent 1.5px 9px);
+  mask: conic-gradient(#000 25%, transparent 0 50%, #000 0 75%, transparent 0) 100% 0 / calc(var(--board) / 2) calc(var(--board) / 2);
+}
+.poster-copy { position: relative; container-type: inline-size; display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; padding: 2rem 1.5rem 2.25rem var(--gutter); }
+.poster-title { font-size: min(21.5cqi, 9rem); line-height: calc(var(--leading) * 0.545); white-space: pre-line; text-wrap: initial; }
+.poster-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; }
+.poster-actions p { flex: 1 1 14rem; max-width: 36ch; }
+.poster-board { position: relative; aspect-ratio: 1; background: conic-gradient(var(--hero-a) 25%, var(--hero-b) 0 50%, var(--hero-a) 0 75%, var(--hero-b) 0); }
+.poster-piece { position: absolute; left: 2%; top: 2%; width: 96%; height: 96%; }
+.poster-piece.is-white, :root[data-mode='dark'] .poster-piece.is-black { display: none; }
+:root[data-mode='dark'] .poster-piece.is-white { display: block; }
+@media (max-width: 48rem) {
+  .poster { --board: 100vw; grid-template-columns: minmax(0, 1fr); }
+  .poster-copy { padding-right: var(--gutter); }
+}
+
+/* ---------- Photos printed on tinted paper ---------- */
+.duel-photo, .wall-photo, .champion-portrait, .match-card-frame, .moment-photo, .news-photo, .gallery-open { overflow: hidden; background: var(--tint-b); }
+.duel-photo img, .wall-photo img, .champion-portrait img, .match-card-frame img, .moment-photo img, .news-photo img, .gallery-open img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: var(--photo-filter);
+  mix-blend-mode: multiply;
+}
+
+/* ---------- Duel: two photos over two score bands ---------- */
+.duel { container-type: inline-size; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.duel-photo { height: clamp(13rem, 39vw, 36rem); }
+/* The colors cross over like squares: the winner's red band sits under the blue photo. */
+.duel.is-decided .duel-photo:not(.is-won), .duel:not(.is-decided) .duel-photo.is-a { background: var(--tint-a); }
+.duel-missing { display: grid; place-items: center; height: 100%; padding: 1rem; font-family: var(--font-display); font-weight: 900; font-size: clamp(2.5rem, 8vw, 6rem); line-height: 1; color: #14213d; }
+.duel-band { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem 1.75rem; --inner: clamp(1rem, 4.4vw, 3.5rem); padding: 1.25rem var(--inner) 1.25rem var(--gutter); background: var(--band); color: var(--band-ink); }
+.duel-band.is-b { flex-direction: row-reverse; text-align: right; padding: 1.25rem var(--gutter) 1.25rem var(--inner); }
+.duel-band.is-won { background: var(--accent); color: var(--accent-ink); }
+.duel:not(.is-decided) .duel-band.is-b { background: var(--surface); color: var(--ink); }
+.duel-player { display: flex; flex-direction: column; min-width: 0; font-size: 1.1875rem; line-height: 1.35; }
+.duel-name { font-size: 1.75rem; line-height: 1.15; overflow-wrap: break-word; }
+.duel-verdict { font-weight: 700; }
+.duel-score { display: flex; flex-direction: column; align-items: center; font-family: var(--font-display); font-weight: 900; font-size: min(clamp(5rem, 12vw, 10rem), 20cqi); line-height: 0.9; letter-spacing: 0; }
+.duel-rapid { font-family: var(--font-body); font-size: 1.1875rem; font-weight: 700; line-height: 1.5; }
+.duel.is-solo .duel-band { text-align: left; flex-direction: row; }
+.duel.is-solo .duel-name { font-family: var(--font-display); font-weight: 900; font-size: clamp(2.5rem, 6vw, 5rem); line-height: 0.95; }
+@container (max-width: 46rem) {
+  .duel-band, .duel-band.is-b { flex-direction: column-reverse; align-items: flex-start; justify-content: flex-end; padding: 1rem max(0.75rem, 4cqi); }
+  .duel-band.is-b { align-items: flex-end; }
+  .duel-player { font-size: 1rem; max-width: 100%; }
+  .duel-rapid { font-size: 1rem; }
+  .duel-name { font-family: var(--font-display); font-size: min(1.875rem, 7cqi); letter-spacing: 0; font-weight: 800; line-height: 1; }
+}
+
+/* ---------- Results board ---------- */
+.results { display: flex; flex-direction: column; gap: 0.9rem; min-width: 0; }
+.results-scroll { overflow-x: auto; }
+.results-board { width: min(100%, calc(var(--games) * 4.25rem + var(--name))); min-width: calc(var(--games) * 2.6rem + var(--name)); table-layout: fixed; border-collapse: collapse; border-bottom: var(--rule) solid var(--ink); line-height: 1.2; }
+.results-board thead td { width: var(--name); padding: 0; }
+.results-board thead th { padding: 0; font-size: 1rem; font-weight: 500; }
+.results-board thead a { display: inline-block; min-width: 1.6rem; padding: 0.25rem 0; text-decoration: none; }
+.results-board thead a:hover { text-decoration: underline; }
+/* Names stay in place while a long match scrolls sideways. */
+.results-board tbody th, .results-board thead td { position: sticky; left: 0; z-index: 1; background: var(--bg); }
+.is-raised .results-board tbody th, .is-raised .results-board thead td { background: var(--surface); }
+.results-board tbody th { padding: 0 0.75rem 0 0; text-align: left; font-weight: 700; overflow-wrap: anywhere; }
+.results-board tbody tr:first-child td { border-top: var(--rule) solid var(--ink); }
+.results-board tbody td { padding: 0; }
+.results-cell { display: grid; place-items: center; aspect-ratio: 1; text-decoration: none; font-family: var(--font-display); font-weight: 800; font-size: 1.75rem; line-height: 1; }
+.results-cell > span { display: grid; place-items: center; width: 66%; aspect-ratio: 1; }
+.results-cell.is-white { background: var(--cell-white); color: var(--cell-white-ink); }
+.results-cell.is-black { background: repeating-linear-gradient(135deg, var(--hatch-ink) 0 var(--hatch-width), var(--cell-black) var(--hatch-width) 7px); color: var(--cell-black-ink); }
+.results-cell.is-black > span { background: var(--cell-black); }
+.results-cell.is-win > span { background: var(--accent); color: var(--accent-ink); }
+a.results-cell:hover { color: var(--cell-white-ink); outline: 3px solid var(--accent-text); outline-offset: -3px; }
+a.results-cell.is-black:hover { color: var(--cell-black-ink); }
+a.results-cell.is-win:hover { color: var(--accent-ink); }
+.results-legend { color: var(--ink-2); font-size: 1rem; max-width: 110ch; }
+.tiebreak { display: flex; flex-direction: column; gap: 0.9rem; padding-top: 1.25rem; }
+.tiebreak-title { font-size: 1.375rem; }
+
+/* ---------- Wall of champions ---------- */
+.wall-frame { container-type: inline-size; }
+.wall { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--surface); }
+.wall-tile { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); height: 100%; color: var(--ink); text-decoration: none; }
+/* The text square sets the height, so it can grow with the reader's text size; the photo fills the same height. */
+.wall-photo { position: relative; }
+.wall-photo img { position: absolute; inset: 0; }
+.wall-text { aspect-ratio: 1; width: 100%; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 0.75rem; padding: 1rem; line-height: 1.25; }
+.wall-order { font-family: var(--font-display); font-weight: 900; font-size: 5.25rem; line-height: 0.8; letter-spacing: 0; }
+.wall-name { display: block; font-size: 1.375rem; overflow-wrap: anywhere; }
+.wall-reign { display: block; font-size: 1.0625rem; color: var(--ink-2); }
+.wall-tile:hover .wall-text { background: var(--ink); color: var(--bg); }
+.wall-tile:hover .wall-reign { color: inherit; }
+.wall-tile:focus-visible { position: relative; z-index: 1; outline-offset: -3px; }
+.wall > li:nth-child(odd) .wall-photo { background: var(--tint-a); }
+/* Photo and name swap sides row by row; the odd/even colors follow from the number of columns. */
+.wall > li:nth-child(6n + 4) .wall-photo, .wall > li:nth-child(6n + 5) .wall-photo, .wall > li:nth-child(6n + 6) .wall-photo { order: 2; }
+@container (max-width: 62rem) {
+  .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wall > li:nth-child(n) .wall-photo { order: 0; background: var(--tint-b); }
+  .wall > li:nth-child(4n + 3) .wall-photo, .wall > li:nth-child(4n + 4) .wall-photo { order: 2; }
+  .wall > li:nth-child(4n + 1) .wall-photo, .wall > li:nth-child(4n + 4) .wall-photo { background: var(--tint-a); }
+}
+@container (max-width: 40rem) {
+  .wall { grid-template-columns: minmax(0, 1fr); }
+  .wall > li:nth-child(n) .wall-photo { order: 0; background: var(--tint-b); }
+  .wall > li:nth-child(even) .wall-photo { order: 2; }
+  .wall > li:nth-child(odd) .wall-photo { background: var(--tint-a); }
+}
+
+/* ---------- Footer ---------- */
+.site-foot { display: flex; flex-direction: column; gap: 0.75rem; padding: 2.5rem var(--gutter) 3rem; background: var(--band); color: var(--band-ink); font-size: 1rem; }
+.site-foot p { max-width: 85ch; }
+.site-foot a:hover { color: inherit; }
+.site-foot :focus-visible { outline-color: currentColor; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; font-weight: 700; }
+.foot-links a { padding-block: 0.25rem; }
+:root[data-contrast='high'] .site-foot { border-top: var(--rule) solid var(--line-strong); }
+
+/* Windows high-contrast themes drop backgrounds: keep the squares and bands outlined. */
+@media (forced-colors: active) {
+  .results-cell, .duel-band, .duel-photo, .wall-tile, .poster-board { border: 1px solid CanvasText; }
+  .results-cell.is-win > span, .lang-thumb { forced-color-adjust: none; background: Highlight; color: HighlightText; }
+}

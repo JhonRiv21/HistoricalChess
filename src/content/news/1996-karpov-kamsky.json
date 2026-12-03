@@ -1,0 +1,33 @@
+{
+  "match": "1996-karpov-kamsky",
+  "champions": [
+    "karpov"
+  ],
+  "photo": "karpov-1993",
+  "title": {
+    "es": "Karpov, 45 años; su retador, 22",
+    "en": "Karpov, 45; his challenger, 22"
+  },
+  "lead": {
+    "es": "El veterano defendió el título de la FIDE contra un rival con menos de la mitad de su edad.",
+    "en": "The veteran defended the FIDE title against an opponent less than half his age."
+  },
+  "body": {
+    "es": [
+      "Gata Kamsky se había ganado el lugar eliminando a Viswanathan Anand y a Valeri Salov. Faltaban dos nombres grandes: Kasparov y Short, que seguían fuera de la FIDE desde 1993, no jugaron el ciclo.",
+      "Al campeón tampoco le guardaron el puesto en la final, como se hacía antes. Karpov tuvo que entrar en la tercera ronda del torneo de candidatos y ganarse el match.",
+      "En Elistá, la experiencia pesó más. Karpov tomó distancia con cuatro victorias entre las partidas 4 y 9 y cerró 10½ a 7½."
+    ],
+    "en": [
+      "Gata Kamsky had earned his place by knocking out Viswanathan Anand and Valeri Salov. Two big names were missing: Kasparov and Short, outside FIDE since 1993, did not play in the cycle.",
+      "The champion did not get a reserved place in the final either, as had been the custom. Karpov had to enter in the third round of the candidates and earn his match.",
+      "In Elista, experience counted for more. Karpov pulled away with four wins between games 4 and 9 and closed it out 10½–7½."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_1996"
+    }
+  ]
+}

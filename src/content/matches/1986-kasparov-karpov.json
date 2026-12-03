@@ -338,48 +338,6 @@
       "round": 22
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "La primera ministra británica Margaret Thatcher hizo el sorteo de colores en Londres.",
-        "en": "British Prime Minister Margaret Thatcher made the draw for colours in London."
-      },
-      "source": {
-        "label": "Mark Weeks: 1986 Kasparov - Karpov Highlights",
-        "url": "https://www.mark-weeks.com/chess/86kk$$.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "Los dos jugadores donaron su parte de la bolsa de Londres a las víctimas de Chernóbil.",
-        "en": "Both players donated their share of the London prize fund to the victims of Chernobyl."
-      },
-      "source": {
-        "label": "Mark Weeks: 1986 Kasparov - Karpov Highlights",
-        "url": "https://www.mark-weeks.com/chess/86kk$$.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "La partida 11 ganó un premio de belleza de 10 000 libras esterlinas, que se repartió entre los dos jugadores.",
-        "en": "Game 11 won a brilliancy prize of 10,000 pounds sterling, which was split between the two players."
-      },
-      "source": {
-        "label": "Mark Weeks: 1986 Kasparov - Karpov Highlights",
-        "url": "https://www.mark-weeks.com/chess/86kk$$.htm"
-      }
-    },
-    {
-      "text": {
-        "es": "Las partidas 1 a 12 se jugaron en el Park Lane Hotel de Londres y las 13 a 24 en el Hotel Leningrado.",
-        "en": "Games 1–12 were played at the Park Lane Hotel in London and games 13–24 at the Hotel Leningrad."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1986",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1986"
-      }
-    }
-  ],
   "photos": [
     "kasparov-karpov-1988",
     "kasparov-1985",

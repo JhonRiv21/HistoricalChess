@@ -1,0 +1,38 @@
+{
+  "match": "1998-fide-knockout",
+  "champions": [
+    "karpov",
+    "anand"
+  ],
+  "photo": "anand-1997-dortmund",
+  "title": {
+    "es": "Anand tiene tres días para descansar; Karpov lo espera fresco",
+    "en": "Anand gets three days’ rest while Karpov waits, fresh"
+  },
+  "lead": {
+    "es": "Ganó un torneo agotador en Groninga y casi sin pausa tuvo que jugar por el título en Lausana.",
+    "en": "He won an exhausting tournament in Groningen and went almost straight into the title match in Lausanne."
+  },
+  "body": {
+    "es": [
+      "La FIDE estrenó un campeonato por eliminación directa, como un torneo de tenis. El formato ya existía, por ejemplo en Tilburg, pero nunca había decidido un título mundial.",
+      "El plan original era llevar a Karpov y a Kasparov directo a las semifinales. Kasparov dijo que no, y Karpov quedó esperando en la final. Vladimir Kramnik se negó a participar en protesta por ese privilegio.",
+      "Anand ganó el torneo y, tres días después, empató 3 a 3 con un rival descansado. Perdió en las partidas rápidas. El calendario recibió críticas de todos lados, pero la FIDE mantuvo la eliminación directa. En 1999 la ganó Alexander Khalifman, número 44 del mundo."
+    ],
+    "en": [
+      "FIDE launched a knockout championship, like a tennis tournament. The format already existed, in Tilburg for instance, but it had never decided a world title.",
+      "The original plan was to send Karpov and Kasparov straight to the semifinals. Kasparov said no, and Karpov was left waiting in the final. Vladimir Kramnik refused to take part in protest at that privilege.",
+      "Anand won the tournament and, three days later, tied 3–3 with a rested opponent. He lost in the rapid games. The schedule was widely criticized, but FIDE kept the knockout. In 1999 it was won by Alexander Khalifman, number 44 in the world."
+    ]
+  },
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championship_1998"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/FIDE_World_Chess_Championships_(1998–2004)"
+    }
+  ]
+}

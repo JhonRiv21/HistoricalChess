@@ -339,48 +339,6 @@
       "round": 24
     }
   ],
-  "facts": [
-    {
-      "text": {
-        "es": "Kasparov prefería jugar en Leningrado y hubo ofertas de Londres y Marsella, pero la FIDE eligió la Sala de Conciertos Chaikovski de Moscú.",
-        "en": "Kasparov's preferred venue was Leningrad and there were bids from London and Marseille, but FIDE chose Moscow's Tchaikovsky Concert Hall."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1985",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1985"
-      }
-    },
-    {
-      "text": {
-        "es": "Los lectores de Chess Informant eligieron la partida 16 como la mejor de los primeros 64 números de la revista.",
-        "en": "Chess Informant readers voted game 16 the best game of the first 64 issues."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1985",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1985"
-      }
-    },
-    {
-      "text": {
-        "es": "Al empezar el match, Karpov tenía 2720 de Elo y Kasparov 2700; Karpov, de 34 años, era 12 años mayor.",
-        "en": "At the start of the match Karpov was rated 2720 and Kasparov 2700; Karpov, at 34, was 12 years older."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1985",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1985"
-      }
-    },
-    {
-      "text": {
-        "es": "Como Karpov iba adelante cuando se suspendió el match de 1984, se le concedió el derecho a una revancha automática si perdía.",
-        "en": "Because Karpov had been leading when the 1984 match was stopped, he was granted an automatic rematch if he lost."
-      },
-      "source": {
-        "label": "Wikipedia: World Chess Championship 1985",
-        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_1985"
-      }
-    }
-  ],
   "photos": [
     "kasparov-1985",
     "karpov-1986-interpolis",
