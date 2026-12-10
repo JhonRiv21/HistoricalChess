@@ -253,6 +253,8 @@
     }
   ],
   "photos": [
+    "kasparov-1999-hoogovens",
+    "kramnik-leko-2006",
     "kasparov-kramnik-2001",
     "anand-kasparov-2000",
     "kasparov-linares-2005"
@@ -269,13 +271,14 @@
   ],
   "portraits": [
     {
-      "photo": "anand-kasparov-2000",
-      "focus": "100% 50%"
+      "photo": "kasparov-1999-hoogovens",
+      "focus": "90% 62%",
+      "zoom": 1.45
     },
     {
-      "photo": "kramnik-2000-dortmund",
-      "focus": "0% 0%",
-      "zoom": 1.4
+      "photo": "kramnik-leko-2006",
+      "focus": "14% 35%",
+      "zoom": 1.25
     }
   ],
   "videos": [

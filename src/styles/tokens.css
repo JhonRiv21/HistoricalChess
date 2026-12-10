@@ -2,6 +2,7 @@
    The site sets data-mode / data-contrast / data-board on <html> from the accessibility panel.
    scripts/check-contrast.mjs checks every pair against WCAG 2.2 (text 4.5:1, UI and board squares 3:1). */
 :root {
+  --page-max: 1536px;
   --bg: #e4ebf0;
   --surface: #f6f9fb;
   --surface-2: #d0dde6;
@@ -45,8 +46,7 @@
   --great: #1d55ab;
   --best: #2c6a2c;
 
-  --font-display: 'Sofia Sans Extra Condensed', 'Arial Narrow', 'Helvetica Neue', sans-serif;
-  --font-body: 'Sofia Sans', 'Helvetica Neue', Arial, sans-serif;
+  /* --font-display and --font-body come from the fonts in astro.config.mjs, served by the site itself. */
   --text-scale: 1;
   --leading: 1.55;
   --tracking: 0em;

@@ -3,6 +3,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import GameViewer from '../viewer/GameViewer.svelte';
 import { championUrl, championsUrl, hasMemorialAnalysis, memorialAnalysisPath, memorialGameUrl, resultText, type Champion, type MemorialGame } from '../../lib/champions';
+import { getEntry } from 'astro:content';
+import { breadcrumbLd } from '../../lib/seo';
 import { pick, t, type Lang } from '../../i18n/ui';
 
 interface Props { lang: Lang; champion: Champion; game: MemorialGame }
@@ -13,9 +15,15 @@ const playable = champion.data.games.filter((g) => hasMemorialAnalysis(champion.
 const index = playable.findIndex((g) => g.id === game.id);
 const prev = playable[index - 1];
 const next = playable[index + 1];
+const photo = await getEntry(champion.data.photo);
+const schema = [breadcrumbLd(lang, Astro.site!, [
+  { name: t(lang, 'memorial.title'), path: championsUrl(lang) },
+  { name: champion.data.name, path: championUrl(lang, champion.id) },
+  { name: pick(game.title, lang), path: memorialGameUrl(lang, champion.id, game.id) },
+])];
 ---
 
-<BaseLayout {lang} title={`${pick(game.title, lang)}: ${game.white} – ${game.black}`} description={pick(game.story, lang)} altPath={memorialGameUrl(other, champion.id, game.id)}>
+<BaseLayout {lang} title={`${pick(game.title, lang)}: ${game.white} – ${game.black}`} description={pick(game.story, lang)} altPath={memorialGameUrl(other, champion.id, game.id)} photo={photo?.data.file} {schema}>
   <div class="view view-game">
     <nav class="crumbs" aria-label="breadcrumb">
       <a href={championsUrl(lang)}>{t(lang, 'memorial.allChampions')}</a>{' / '}<a href={championUrl(lang, champion.id)}>{champion.data.short}</a>{' / '}{pick(game.title, lang)}

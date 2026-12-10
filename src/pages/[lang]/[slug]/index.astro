@@ -13,6 +13,7 @@ import { formatDate, half } from '../../../lib/format';
 import { galleryPhoto } from '../../../lib/images';
 import { analysisPath, finalists, gameLabel, gameTag, hasAnalysis, resultLabel, scoreRace, standings, verdict } from '../../../lib/match-view';
 import { newsItem, newsOfMatch } from '../../../lib/news';
+import { breadcrumbLd, shareImage, sportsEventLd } from '../../../lib/seo';
 import { LANGS, pick, t, type Lang } from '../../../i18n/ui';
 
 export async function getStaticPaths() {
@@ -42,9 +43,15 @@ const title = pair ? `${pair.a.short}–${pair.b.short} ${d.year}` : `${pick(d.s
 const heading = d.players.length === 2 ? `${d.players.map((p) => p.short).join(' – ')}, ${d.year}` : t(lang, 'match.tournamentOf').replace('{year}', String(d.year));
 const tableGames = d.games;
 const news = await Promise.all((await newsOfMatch(slug)).map((n) => newsItem(n, lang)));
+const sharePhoto = (d.cover ? (await getPhotos([d.cover[0]!.photo]))[0] : photos[0])?.data.file;
+const path = `/${lang}/${slug}/`;
+const schema = [
+  sportsEventLd({ name: heading, description: pick(d.summary, lang), path, site: Astro.site!, image: await shareImage(sharePhoto), start: d.dates.start, end: d.dates.end, place: pick(d.site, lang), players: d.players.map((p) => p.name) }),
+  breadcrumbLd(lang, Astro.site!, [{ name: heading, path }]),
+];
 ---
 
-<BaseLayout lang={lang} title={title} description={pick(d.summary, lang)} altPath={`/${lang === 'es' ? 'en' : 'es'}/${slug}/`}>
+<BaseLayout lang={lang} title={title} description={pick(d.summary, lang)} altPath={`/${lang === 'es' ? 'en' : 'es'}/${slug}/`} photo={sharePhoto} {schema}>
   <div class="view view-match">
     <nav class="crumbs" aria-label="breadcrumb"><a href={`/${lang}/#y-${slug}`}>{t(lang, 'match.crumbs')}</a> / {d.year}</nav>
 

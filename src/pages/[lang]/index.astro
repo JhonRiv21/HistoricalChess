@@ -1,13 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ChampionsWall from '../../components/ChampionsWall.astro';
+import FeaturedMatches from '../../components/home/FeaturedMatches.astro';
 import PosterHero from '../../components/home/PosterHero.astro';
-import Duel from '../../components/match/Duel.astro';
-import ResultsBoard from '../../components/match/ResultsBoard.astro';
 import Timeline from '../../components/Timeline.astro';
-import { FEATURED_MATCH } from '../../data/site';
-import { getMatches, matchUrl } from '../../lib/content';
-import { scoreRace } from '../../lib/match-view';
+import { getMatches } from '../../lib/content';
 import { LANGS, t, type Lang } from '../../i18n/ui';
 
 export function getStaticPaths() {
@@ -16,25 +13,12 @@ export function getStaticPaths() {
 
 const lang = Astro.params.lang as Lang;
 const matches = await getMatches();
-const featured = matches.find((m) => m.id === FEATURED_MATCH);
-const race = featured && scoreRace(featured.data, featured.id, lang);
-if (!featured || !race) throw new Error(`Featured match not found: ${FEATURED_MATCH}`);
 ---
 
 <BaseLayout lang={lang} title={t(lang, 'site.name')} description={t(lang, 'site.tagline')} altPath={`/${lang === 'es' ? 'en' : 'es'}/`}>
   <div class="view view-home">
     <PosterHero {lang} />
-    <Duel {lang} match={featured} />
-    <section class="section">
-      <div class="section-split">
-        <h2 class="section-title">{t(lang, 'home.featuredTitle')}</h2>
-        <div class="section-side">
-          <p>{t(lang, 'home.featuredText')}</p>
-          <a class="btn" href={matchUrl(lang, featured.id)}>{t(lang, 'home.featuredCta')}</a>
-        </div>
-      </div>
-      <ResultsBoard {lang} a={race.a.short} b={race.b.short} games={race.games} label={t(lang, 'match.progress')} />
-    </section>
+    <FeaturedMatches {lang} />
     <section class="section is-raised" id="timeline">
       <div class="section-split">
         <h2 class="section-title">{t(lang, 'home.title')}</h2>

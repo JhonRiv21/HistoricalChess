@@ -47,8 +47,22 @@
         { class: Accessibility, props: { language: lang === 'es' ? 'en' : lang, movePieceForm: false, boardAsTable: true, piecesAsList: true, visuallyHidden: true } },
       ],
     });
+    // cm-chessboard gives its drawing the image role without a name, and its screen-reader headings (h3, and h4
+    // redrawn on every move) sit right under the page's h1: name the drawing and keep those headings one level down.
+    host.querySelector('svg.cm-chessboard')?.setAttribute('aria-label', lang === 'es' ? 'Tablero' : 'Chessboard');
+    const a11y = host.querySelector('.cm-chessboard-accessibility');
+    const levelHeadings = () => {
+      for (const h of a11y?.querySelectorAll('h3') ?? []) h.setAttribute('aria-level', '2');
+      for (const h of a11y?.querySelectorAll('h4') ?? []) h.setAttribute('aria-level', '3');
+    };
+    levelHeadings();
+    const observer = new MutationObserver(levelHeadings);
+    if (a11y) observer.observe(a11y, { childList: true, subtree: true });
     board = instance;
-    return () => instance.destroy();
+    return () => {
+      observer.disconnect();
+      instance.destroy();
+    };
   });
 
   $effect(() => {

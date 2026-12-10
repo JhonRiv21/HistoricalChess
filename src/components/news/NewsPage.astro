@@ -8,6 +8,7 @@ import { championUrl } from '../../lib/champions';
 import { matchUrl, photoAsset } from '../../lib/content';
 import { credit } from '../../lib/images';
 import { newsAbout, newsIndexUrl, newsItem, newsUrl, sourceNames, type News } from '../../lib/news';
+import { articleLd, breadcrumbLd, shareImage } from '../../lib/seo';
 import { pick, t, type Lang } from '../../i18n/ui';
 
 interface Props { lang: Lang; news: News }
@@ -19,9 +20,15 @@ const lead = champions[0]!;
 const all = await newsAbout(lead.id);
 const start = Math.max(0, Math.min(all.findIndex((n) => n.id === news.id) - 1, all.length - 4));
 const more = await Promise.all(all.slice(start, start + 4).filter((n) => n.id !== news.id).map((n) => newsItem(n, lang)));
+const path = newsUrl(lang, news.id);
+const matchName = `${match.data.players.map((p) => p.short).join(' – ')}, ${match.data.year}`;
+const schema = [
+  articleLd({ headline: item.title, description: item.lead, path, site: Astro.site!, image: await shareImage(item.photo.data.file), lang, about: matchName }),
+  breadcrumbLd(lang, Astro.site!, [{ name: t(lang, 'news.title'), path: newsIndexUrl(lang) }, { name: item.title, path }]),
+];
 ---
 
-<BaseLayout {lang} title={item.title} description={item.lead} altPath={newsUrl(other, news.id)}>
+<BaseLayout {lang} title={item.title} description={item.lead} altPath={newsUrl(other, news.id)} photo={item.photo.data.file} type="article" {schema}>
   <div class="view">
     <nav class="crumbs" aria-label="breadcrumb"><a href={newsIndexUrl(lang)}>{t(lang, 'news.all')}</a> / <a href={`${newsIndexUrl(lang)}#${lead.id}`}>{lead.data.short}</a> / {item.year}</nav>
     <article>

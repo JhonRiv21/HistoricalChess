@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "kind": "upcoming",
+  "kind": "match",
   "era": "unified",
   "title": "undisputed",
   "players": [
@@ -25,25 +25,173 @@
       "role": "challenger"
     }
   ],
-  "winner": null,
+  "winner": "sindarov",
+  "score": {
+    "sindarov": 7.5,
+    "gukesh": 5.5
+  },
   "site": {
     "es": "Fondation Martin Bodmer, Cologny (Ginebra), Suiza",
     "en": "Fondation Martin Bodmer, Cologny (Geneva), Switzerland"
   },
   "dates": {
     "start": "2026-11-24",
-    "end": "2026-12-12"
+    "end": "2026-12-10"
   },
   "summary": {
-    "es": "Gukesh, campeón desde 2024, defenderá el título ante el uzbeko Javokhir Sindarov, ganador de la Copa del Mundo de 2025 y del Torneo de Candidatos de 2026. Los dos tendrán 20 años al empezar, así que será el match por el título más joven de la historia. Se jugará a un máximo de 14 partidas lentas, con desempates rápidos si hacen falta, en la Fondation Martin Bodmer de Cologny, junto a Ginebra.",
-    "en": "Gukesh, champion since 2024, will defend his title against Uzbekistan's Javokhir Sindarov, winner of the 2025 World Cup and the 2026 Candidates. Both will be 20 when it begins, making it the youngest title match in history. It will be played over a maximum of 14 classical games, with faster tiebreaks if needed, at the Fondation Martin Bodmer in Cologny, next to Geneva."
+    "es": "Javokhir Sindarov le ganó el título a Gukesh 7½–5½ en la Fondation Martin Bodmer de Cologny, junto a Ginebra, y se convirtió en el 19.º campeón mundial indiscutido. Ganó tres partidas, perdió una y empató nueve. Le bastaron 13 de las 14 partidas previstas: las tablas de la partida 13, el 10 de diciembre, le dieron el medio punto que le faltaba, dos días después de cumplir 21 años.",
+    "en": "Javokhir Sindarov took the title from Gukesh 7½–5½ at the Fondation Martin Bodmer in Cologny, next to Geneva, and became the 19th undisputed world champion. He won three games, lost one and drew nine. He needed only 13 of the 14 scheduled games: the draw in game 13, on 10 December, gave him the half point he was missing, two days after he turned 21."
   },
-  "note": {
-    "es": "Las fuentes no coinciden en las fechas. Al anunciar la sede en julio de 2026, la FIDE habló de un match del 25 de noviembre al 15 de diciembre. El calendario oficial publicado después fija la ceremonia de apertura el 22 de noviembre, la primera partida el 24 de noviembre, la última partida lenta el 11 de diciembre y los posibles desempates el 12 de diciembre. Aquí usamos este último calendario.",
-    "en": "Sources disagree on the dates. When it announced the venue in July 2026, FIDE spoke of a match from 25 November to 15 December. The official schedule published later sets the opening ceremony on 22 November, game one on 24 November, the last classical game on 11 December and any tiebreaks on 12 December. We use that later schedule here."
-  },
-  "games": [],
-  "featuredRounds": [],
+  "games": [
+    {
+      "round": 1,
+      "kind": "classical",
+      "white": "sindarov",
+      "black": "gukesh",
+      "result": "1/2-1/2",
+      "date": "2026-11-24",
+      "eco": "C67",
+      "plies": 76,
+      "pgnRef": "extra/WorldChamp2026.pgn#0"
+    },
+    {
+      "round": 2,
+      "kind": "classical",
+      "white": "gukesh",
+      "black": "sindarov",
+      "result": "1/2-1/2",
+      "date": "2026-11-25",
+      "eco": "D02",
+      "plies": 40,
+      "pgnRef": "extra/WorldChamp2026.pgn#1"
+    },
+    {
+      "round": 3,
+      "kind": "classical",
+      "white": "sindarov",
+      "black": "gukesh",
+      "result": "1/2-1/2",
+      "date": "2026-11-26",
+      "eco": "C67",
+      "plies": 120,
+      "pgnRef": "extra/WorldChamp2026.pgn#2"
+    },
+    {
+      "round": 4,
+      "kind": "classical",
+      "white": "gukesh",
+      "black": "sindarov",
+      "result": "1/2-1/2",
+      "date": "2026-11-28",
+      "eco": "C43",
+      "plies": 67,
+      "pgnRef": "extra/WorldChamp2026.pgn#3"
+    },
+    {
+      "round": 5,
+      "kind": "classical",
+      "white": "sindarov",
+      "black": "gukesh",
+      "result": "1-0",
+      "date": "2026-11-29",
+      "eco": "A07",
+      "plies": 93,
+      "pgnRef": "extra/WorldChamp2026.pgn#4"
+    },
+    {
+      "round": 6,
+      "kind": "classical",
+      "white": "gukesh",
+      "black": "sindarov",
+      "result": "0-1",
+      "date": "2026-11-30",
+      "eco": "B27",
+      "plies": 50,
+      "pgnRef": "extra/WorldChamp2026.pgn#5"
+    },
+    {
+      "round": 7,
+      "kind": "classical",
+      "white": "sindarov",
+      "black": "gukesh",
+      "result": "1/2-1/2",
+      "date": "2026-12-02",
+      "eco": "C01",
+      "plies": 96,
+      "pgnRef": "extra/WorldChamp2026.pgn#6"
+    },
+    {
+      "round": 8,
+      "kind": "classical",
+      "white": "gukesh",
+      "black": "sindarov",
+      "result": "1/2-1/2",
+      "date": "2026-12-03",
+      "eco": "A30",
+      "plies": 81,
+      "pgnRef": "extra/WorldChamp2026.pgn#7"
+    },
+    {
+      "round": 9,
+      "kind": "classical",
+      "white": "sindarov",
+      "black": "gukesh",
+      "result": "1/2-1/2",
+      "date": "2026-12-04",
+      "eco": "B06",
+      "plies": 81,
+      "pgnRef": "extra/WorldChamp2026.pgn#8"
+    },
+    {
+      "round": 10,
+      "kind": "classical",
+      "white": "gukesh",
+      "black": "sindarov",
+      "result": "1/2-1/2",
+      "date": "2026-12-06",
+      "eco": "C42",
+      "plies": 85,
+      "pgnRef": "extra/WorldChamp2026.pgn#9"
+    },
+    {
+      "round": 11,
+      "kind": "classical",
+      "white": "sindarov",
+      "black": "gukesh",
+      "result": "0-1",
+      "date": "2026-12-07",
+      "eco": "A07",
+      "plies": 136,
+      "pgnRef": "extra/WorldChamp2026.pgn#10"
+    },
+    {
+      "round": 12,
+      "kind": "classical",
+      "white": "gukesh",
+      "black": "sindarov",
+      "result": "0-1",
+      "date": "2026-12-08",
+      "eco": "C42",
+      "plies": 66,
+      "pgnRef": "extra/WorldChamp2026.pgn#11"
+    },
+    {
+      "round": 13,
+      "kind": "classical",
+      "white": "sindarov",
+      "black": "gukesh",
+      "result": "1/2-1/2",
+      "date": "2026-12-10",
+      "eco": "B22",
+      "plies": 137,
+      "pgnRef": "extra/WorldChamp2026.pgn#12"
+    }
+  ],
+  "featuredRounds": [
+    6,
+    12,
+    13
+  ],
   "moments": [
     {
       "id": "candidatos",
@@ -65,6 +213,66 @@
       "text": {
         "es": "Desde su título, Gukesh atravesó una mala racha de resultados en 2025 y 2026, criticada por los excampeones Magnus Carlsen y Garry Kasparov. En la Olimpiada de 2026 mostró una mejoría.",
         "en": "Since winning the title, Gukesh went through a poor run of results in 2025 and 2026, criticized by former champions Magnus Carlsen and Garry Kasparov. He showed signs of improvement at the 2026 Olympiad."
+      }
+    },
+    {
+      "id": "primera-victoria",
+      "round": 5,
+      "title": {
+        "es": "La primera victoria",
+        "en": "The first win"
+      },
+      "text": {
+        "es": "Tras cuatro tablas, Sindarov ganó con blancas la partida 5 en 47 jugadas, con el ataque indio de rey.",
+        "en": "After four draws, Sindarov won game 5 with White in 47 moves, with the King’s Indian Attack."
+      }
+    },
+    {
+      "id": "sacrificio-de-calidad",
+      "round": 6,
+      "title": {
+        "es": "Una torre por un caballo",
+        "en": "A rook for a knight"
+      },
+      "text": {
+        "es": "Al día siguiente, con negras, Sindarov entregó una torre por un caballo en la jugada 13 y ganó en 25 jugadas. Se puso 4–2.",
+        "en": "The next day, with Black, Sindarov gave up a rook for a knight on move 13 and won in 25 moves. He led 4–2."
+      }
+    },
+    {
+      "id": "gukesh-responde",
+      "round": 11,
+      "title": {
+        "es": "Gukesh recorta",
+        "en": "Gukesh hits back"
+      },
+      "text": {
+        "es": "Con negras, Gukesh ganó un final de torres de 68 jugadas y dejó el marcador 6–5.",
+        "en": "With Black, Gukesh won a 68-move rook endgame and cut the score to 6–5."
+      }
+    },
+    {
+      "id": "cumpleanos",
+      "round": 12,
+      "title": {
+        "es": "Un regalo de cumpleaños",
+        "en": "A birthday present"
+      },
+      "text": {
+        "es": "El 8 de diciembre, el día que cumplía 21 años, Sindarov ganó con negras en 33 jugadas y volvió a sacar dos puntos de ventaja: 7–5.",
+        "en": "On 8 December, the day he turned 21, Sindarov won with Black in 33 moves and went two points clear again: 7–5."
+      }
+    },
+    {
+      "id": "corona",
+      "round": 13,
+      "title": {
+        "es": "Medio punto para la corona",
+        "en": "Half a point for the crown"
+      },
+      "text": {
+        "es": "A Sindarov le bastaba un empate. Con blancas, la partida 13 terminó en tablas tras 69 jugadas, y el título fue suyo con una partida de sobra.",
+        "en": "A draw was all Sindarov needed. With White, game 13 ended in a draw after 69 moves, and the title was his with a game to spare."
       }
     }
   ],

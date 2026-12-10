@@ -92,7 +92,7 @@ const photos = defineCollection({
     caption: localized,
     alt: localized,
     author: z.string(),
-    license: z.enum(['CC0', 'Public domain', 'CC BY 2.0', 'CC BY 3.0', 'CC BY 4.0', 'CC BY-SA 2.0', 'CC BY-SA 3.0', 'CC BY-SA 3.0 NL', 'CC BY-SA 4.0']),
+    license: z.enum(['CC0', 'Public domain', 'CC BY 2.0', 'CC BY 2.5', 'CC BY 3.0', 'CC BY 4.0', 'CC BY-SA 2.0', 'CC BY-SA 3.0', 'CC BY-SA 3.0 NL', 'CC BY-SA 4.0']),
     sourceUrl: z.url(), // Commons file page
     year: z.number().int().optional(),
     focus: z.string().default('50% 35%'), // CSS object-position for crops

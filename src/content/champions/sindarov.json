@@ -1,0 +1,172 @@
+{
+  "order": 19,
+  "name": "Javokhir Sindarov",
+  "short": "Sindarov",
+  "country": {
+    "es": "Uzbekistán",
+    "en": "Uzbekistan"
+  },
+  "born": "2005-12-08",
+  "reign": {
+    "es": "2026–",
+    "en": "2026–"
+  },
+  "matches": [
+    "2026-gukesh-sindarov"
+  ],
+  "photo": "sindarov-2026",
+  "bio": {
+    "es": "Javokhir Sindarov nació en Tashkent, Uzbekistán, en 2005, y fue gran maestro a los 12 años, 10 meses y 8 días, el segundo más joven de la historia en ese momento. Formó parte del equipo de Uzbekistán que ganó el oro en la Olimpiada de Chennai de 2022. En 2025 ganó la Copa del Mundo en Goa, el más joven y el primer uzbeko en lograrlo, y en 2026 el Torneo de Candidatos de Chipre con 10 de 14 puntos. En diciembre de ese año venció a Gukesh 7½–5½ en Ginebra y, con 21 años, se convirtió en el 19.º campeón mundial.",
+    "en": "Javokhir Sindarov was born in Tashkent, Uzbekistan, in 2005, and became a grandmaster at 12 years, 10 months and 8 days, the second youngest in history at the time. He was part of the Uzbekistan team that won gold at the 2022 Chennai Olympiad. In 2025 he won the World Cup in Goa, as its youngest and first Uzbek winner, and in 2026 the Candidates in Cyprus with 10 points out of 14. That December he beat Gukesh 7½–5½ in Geneva and, at 21, became the 19th world champion."
+  },
+  "style": {
+    "es": "Un jugador agresivo y dinámico, conocido por mantener una presión constante sobre el rival.",
+    "en": "An aggressive, dynamic player, known for keeping constant pressure on his opponent."
+  },
+  "games": [
+    {
+      "id": "wei-sindarov-2025",
+      "title": {
+        "es": "La Copa del Mundo en una rápida",
+        "en": "The World Cup in a rapid game"
+      },
+      "white": "Wei Yi",
+      "black": "Javokhir Sindarov",
+      "event": {
+        "es": "Copa del Mundo de la FIDE 2025, final, segunda partida rápida",
+        "en": "FIDE World Cup 2025, final, second rapid game"
+      },
+      "site": {
+        "es": "Goa, India",
+        "en": "Goa, India"
+      },
+      "date": "2025-11-26",
+      "result": "0-1",
+      "eco": "C55",
+      "plies": 120,
+      "pgnRef": "memorial/sindarov.pgn#0",
+      "story": {
+        "es": "En la final, Sindarov empató con el chino Wei Yi las dos partidas lentas y la primera rápida. En la segunda rápida, con negras, ganó en 60 jugadas y, con 19 años, fue el campeón más joven de la Copa del Mundo y el primer uzbeko en ganarla.",
+        "en": "In the final, Sindarov drew both classical games and the first rapid game against China’s Wei Yi. In the second rapid game, with Black, he won in 60 moves and, at 19, became the youngest World Cup winner and the first from Uzbekistan."
+      },
+      "sources": [
+        {
+          "label": "Wikipedia – Chess World Cup 2025",
+          "url": "https://en.wikipedia.org/wiki/Chess_World_Cup_2025"
+        },
+        {
+          "label": "Wikipedia – Javokhir Sindarov",
+          "url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov"
+        }
+      ]
+    },
+    {
+      "id": "sindarov-caruana-2026",
+      "title": {
+        "es": "Contra el favorito",
+        "en": "Against the favourite"
+      },
+      "white": "Javokhir Sindarov",
+      "black": "Fabiano Caruana",
+      "event": {
+        "es": "Torneo de Candidatos de la FIDE 2026, ronda 4",
+        "en": "FIDE Candidates 2026, round 4"
+      },
+      "site": {
+        "es": "Pegeia, Chipre",
+        "en": "Pegeia, Cyprus"
+      },
+      "date": "2026-04-01",
+      "result": "1-0",
+      "eco": "D26",
+      "plies": 71,
+      "pgnRef": "memorial/sindarov.pgn#1",
+      "story": {
+        "es": "Caruana llegaba como favorito al Torneo de Candidatos. Sindarov le ganó con blancas en 36 jugadas, en un Gambito de Dama Aceptado. Terminó con 10 de 14 puntos, la mayor puntuación en el formato actual, y aseguró el torneo con una ronda de anticipación.",
+        "en": "Caruana came to the Candidates as the favourite. Sindarov beat him with White in 36 moves, in a Queen’s Gambit Accepted. He finished with 10 points out of 14, the highest score in the current format, and clinched the tournament with a round to spare."
+      },
+      "sources": [
+        {
+          "label": "Wikipedia – Candidates Tournament 2026",
+          "url": "https://en.wikipedia.org/wiki/Candidates_Tournament_2026"
+        },
+        {
+          "label": "Wikipedia – Javokhir Sindarov",
+          "url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov"
+        }
+      ]
+    },
+    {
+      "id": "gukesh-sindarov-2026-6",
+      "title": {
+        "es": "Una torre por un caballo",
+        "en": "A rook for a knight"
+      },
+      "white": "Gukesh Dommaraju",
+      "black": "Javokhir Sindarov",
+      "event": {
+        "es": "Campeonato del Mundo 2026, partida 6",
+        "en": "World Championship 2026, game 6"
+      },
+      "site": {
+        "es": "Cologny (Ginebra), Suiza",
+        "en": "Cologny (Geneva), Switzerland"
+      },
+      "date": "2026-11-30",
+      "result": "0-1",
+      "eco": "B27",
+      "plies": 50,
+      "pgnRef": "memorial/sindarov.pgn#2",
+      "story": {
+        "es": "Un día después de su primera victoria en el match, Sindarov jugó con negras un dragón hiperacelerado y con 13...Rxf3 entregó una torre por un caballo para abrir la gran diagonal a su alfil. Gukesh abandonó tras la jugada 25, y Sindarov se puso 4–2.",
+        "en": "A day after his first win of the match, Sindarov played a Hyperaccelerated Dragon with Black and, with 13...Rxf3, gave up a rook for a knight to open the long diagonal for his bishop. Gukesh resigned after move 25, and Sindarov led 4–2."
+      },
+      "keyPly": 26,
+      "keyMove": "Rxf3",
+      "sources": [
+        {
+          "label": "Wikipedia – World Chess Championship 2026",
+          "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+        }
+      ]
+    },
+    {
+      "id": "gukesh-sindarov-2026-12",
+      "title": {
+        "es": "Un regalo de cumpleaños",
+        "en": "A birthday present"
+      },
+      "white": "Gukesh Dommaraju",
+      "black": "Javokhir Sindarov",
+      "event": {
+        "es": "Campeonato del Mundo 2026, partida 12",
+        "en": "World Championship 2026, game 12"
+      },
+      "site": {
+        "es": "Cologny (Ginebra), Suiza",
+        "en": "Cologny (Geneva), Switzerland"
+      },
+      "date": "2026-12-08",
+      "result": "0-1",
+      "eco": "C42",
+      "plies": 66,
+      "pgnRef": "memorial/sindarov.pgn#3",
+      "story": {
+        "es": "Gukesh acababa de ganar la partida 11 y había recortado el marcador a 6–5. Al día siguiente, el día que Sindarov cumplía 21 años, ganó con negras en 33 jugadas, en una defensa Petrov, y volvió a sacar dos puntos. Dos días después, unas tablas le dieron el título.",
+        "en": "Gukesh had just won game 11 and cut the score to 6–5. The next day, on Sindarov’s 21st birthday, he won with Black in 33 moves, in a Petrov Defence, and went two points clear again. Two days later, a draw gave him the title."
+      },
+      "sources": [
+        {
+          "label": "Wikipedia – World Chess Championship 2026",
+          "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia – Javokhir Sindarov",
+      "url": "https://en.wikipedia.org/wiki/Javokhir_Sindarov"
+    }
+  ]
+}

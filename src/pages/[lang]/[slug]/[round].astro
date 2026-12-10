@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import GameViewer from '../../../components/viewer/GameViewer.svelte';
-import { gameUrl, getMatches, matchUrl, playerOf, type Game, type Match } from '../../../lib/content';
+import { gameUrl, getMatches, getPhotos, matchUrl, playerOf, type Game, type Match } from '../../../lib/content';
 import { formatDate } from '../../../lib/format';
 import { analysisPath, gameLabel, hasAnalysis, resultLabel } from '../../../lib/match-view';
+import { breadcrumbLd } from '../../../lib/seo';
 import { LANGS, pick, t, type Lang } from '../../../i18n/ui';
 
 export async function getStaticPaths() {
@@ -22,9 +23,12 @@ const label = gameLabel(d, game, lang);
 const prev = d.games.filter((g) => g.round < game.round && g.plies > 0).at(-1);
 const next = d.games.find((g) => g.round > game.round && g.plies > 0);
 const description = `${white?.name} – ${black?.name}, ${label.toLowerCase()} ${d.year}: ${resultLabel(d, game, lang)}.`;
+const sharePhoto = (await getPhotos(d.cover ? [d.cover[0]!.photo] : d.photos.slice(0, 1)))[0]?.data.file;
+const matchName = `${d.players.map((p) => p.short).join(' – ')}, ${d.year}`;
+const schema = [breadcrumbLd(lang, Astro.site!, [{ name: matchName, path: matchUrl(lang, match.id) }, { name: label, path: gameUrl(lang, match.id, game.round) }])];
 ---
 
-<BaseLayout lang={lang} title={`${white?.short}–${black?.short}, ${label.toLowerCase()}, ${d.year}`} {description} altPath={`/${lang === 'es' ? 'en' : 'es'}/${match.id}/${game.round}/`}>
+<BaseLayout lang={lang} title={`${white?.short}–${black?.short}, ${label.toLowerCase()}, ${d.year}`} {description} altPath={`/${lang === 'es' ? 'en' : 'es'}/${match.id}/${game.round}/`} photo={sharePhoto} {schema}>
   <div class="view view-game">
     <nav class="crumbs" aria-label="breadcrumb">
       <a href={`/${lang}/`}>{t(lang, 'match.crumbs')}</a> / <a href={matchUrl(lang, match.id)}>{d.year}</a> / {label}

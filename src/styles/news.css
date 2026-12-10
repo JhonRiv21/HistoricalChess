@@ -27,8 +27,26 @@
 .news-card:hover .news-title, .news-row:hover .news-title, .news-headline a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
 
 /* Front page: champion on the left, headlines on the right */
-.news-jump { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
-.news-jump a { padding-block: 0.5rem; }
+/* The champions as squares of a board, newest first: nine across, then six, then three. */
+.news-jump ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); border: var(--rule) solid var(--ink); }
+.news-jump a { display: flex; flex-direction: column; justify-content: space-between; gap: 0.6rem; height: 100%; min-height: 5.5rem; padding: 0.75rem 0.8rem; background: var(--surface); color: var(--ink); text-decoration: none; line-height: 1.2; }
+.news-jump li:nth-child(even) a { background: var(--surface-2); }
+.news-jump strong { font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; line-height: 1; letter-spacing: 0; overflow-wrap: anywhere; }
+.news-jump span { color: var(--ink-2); font-size: 0.9375rem; }
+.news-jump li:nth-child(n) a:hover { background: var(--ink); color: var(--bg); }
+.news-jump a:hover span { color: inherit; }
+.news-jump a:focus-visible { outline-offset: -3px; }
+@container section (max-width: 66rem) {
+  .news-jump ol { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  /* With an even number of columns, every other row starts on the other color. */
+  .news-jump li:nth-child(n) a { background: var(--surface); }
+  .news-jump li:is(:nth-child(12n + 2), :nth-child(12n + 4), :nth-child(12n + 6), :nth-child(12n + 7), :nth-child(12n + 9), :nth-child(12n + 11)) a { background: var(--surface-2); }
+}
+@container section (max-width: 36rem) {
+  .news-jump ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .news-jump li:nth-child(n) a { background: var(--surface); }
+  .news-jump li:nth-child(even) a { background: var(--surface-2); }
+}
 .news-group { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 1.25rem 3rem; align-items: start; padding-top: 1.5rem; border-top: var(--rule) solid var(--ink); scroll-margin-top: 1rem; }
 .news-champion { display: flex; align-items: center; gap: 1rem; color: inherit; text-decoration: none; }
 .news-champion > :last-child { min-width: 0; }

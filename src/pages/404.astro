@@ -1,0 +1,27 @@
+---
+// Page not found, in both languages: Cloudflare Pages serves it for any path that does not exist.
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout lang="es" title="Página no encontrada · Page not found" description="Esta página no existe. This page does not exist." altPath="/en/" noindex>
+  <div class="view">
+    <section class="section">
+      <div class="section-split">
+        <h1 class="section-title">Página no encontrada</h1>
+        <div class="section-side">
+          <p>La dirección no existe o cambió.</p>
+          <a class="btn" href="/es/">Ir al inicio</a>
+        </div>
+      </div>
+    </section>
+    <section class="section" lang="en">
+      <div class="section-split">
+        <h2 class="section-title">Page not found</h2>
+        <div class="section-side">
+          <p>This address does not exist or has changed.</p>
+          <a class="btn" href="/en/">Go to the home page</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

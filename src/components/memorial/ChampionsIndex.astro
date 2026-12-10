@@ -3,6 +3,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ChampionsWall from '../ChampionsWall.astro';
 import { championsUrl } from '../../lib/champions';
+import { breadcrumbLd } from '../../lib/seo';
 import { t, type Lang } from '../../i18n/ui';
 
 interface Props { lang: Lang }
@@ -10,7 +11,7 @@ const { lang } = Astro.props;
 const other: Lang = lang === 'es' ? 'en' : 'es';
 ---
 
-<BaseLayout {lang} title={t(lang, 'memorial.title')} description={t(lang, 'memorial.lede')} altPath={championsUrl(other)}>
+<BaseLayout {lang} title={t(lang, 'memorial.title')} description={t(lang, 'memorial.lede')} altPath={championsUrl(other)} schema={[breadcrumbLd(lang, Astro.site!, [{ name: t(lang, 'memorial.title'), path: championsUrl(lang) }])]}>
   <div class="view">
     <section class="section is-flush">
       <div class="section-split">

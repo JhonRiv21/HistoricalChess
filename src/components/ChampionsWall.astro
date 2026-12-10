@@ -1,16 +1,14 @@
 ---
-// The 18 champions as a wall of squares: photo and name swap sides on every row, like a board.
+// The 19 champions as a wall of squares: photo and name swap sides on every row, like a board.
 import { Picture } from 'astro:assets';
 import { getEntry } from 'astro:content';
-import { championUrl, getChampions } from '../lib/champions';
+import { championUrl, getChampions, reignLabel } from '../lib/champions';
 import { photoAsset } from '../lib/content';
-import { pick, t, type Lang } from '../i18n/ui';
+import type { Lang } from '../i18n/ui';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const champions = await Promise.all((await getChampions()).map(async (c) => ({ champion: c, photo: await getEntry(c.data.photo) })));
-// An open reign ("2024–") reads better as "Since 2024".
-const reign = (text: string) => (text.endsWith('–') ? `${t(lang, 'champion.since')} ${text.slice(0, -1)}` : text);
 ---
 
 <div class="wall-frame">
@@ -23,7 +21,7 @@ const reign = (text: string) => (text.endsWith('–') ? `${t(lang, 'champion.sin
           </span>
           <span class="wall-text">
             <span class="wall-order">{c.data.order}</span>
-            <span><strong class="wall-name">{c.data.short}</strong><span class="wall-reign">{reign(pick(c.data.reign, lang))}</span></span>
+            <span><strong class="wall-name">{c.data.short}</strong><span class="wall-reign">{reignLabel(c, lang)}</span></span>
           </span>
         </a>
       </li>

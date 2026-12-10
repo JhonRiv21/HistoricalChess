@@ -1,41 +1,38 @@
 {
   "match": "2026-gukesh-sindarov",
   "champions": [
+    "sindarov",
     "gukesh"
   ],
   "photo": "sindarov-2026",
   "title": {
-    "es": "Dos jugadores de 20 años y un título mundial",
-    "en": "Two 20-year-olds and one world title"
+    "es": "Sindarov, campeón del mundo a los 21 años",
+    "en": "Sindarov, world champion at 21"
   },
   "lead": {
-    "es": "Gukesh contra Sindarov es el match por la corona más joven de la historia.",
-    "en": "Gukesh against Sindarov is the youngest title match in history."
+    "es": "Le ganó a Gukesh 7½–5½ en Ginebra y no necesitó la última partida.",
+    "en": "He beat Gukesh 7½–5½ in Geneva and did not need the last game."
   },
   "body": {
     "es": [
-      "Javokhir Sindarov es el primer jugador de Uzbekistán que llega a un match por el título indiscutido. Se lo ganó en el torneo de candidatos de 2026, después de llevarse la Copa del Mundo de 2025.",
-      "India, Estados Unidos y Chipre también querían recibirlos, pero la FIDE eligió Ginebra. Suiza no tenía un match por el título desde el de Kramnik y Leko, en Brissago, en 2004.",
-      "La bolsa es de 2,5 millones de dólares, y se juega a un máximo de 14 partidas lentas, con desempate rápido si hace falta."
+      "Tras cuatro tablas, Sindarov ganó las partidas 5 y 6 en días seguidos. En la segunda entregó una torre por un caballo y se puso 4–2.",
+      "Gukesh respondió en la partida 11 con un final de torres de 68 jugadas. Al día siguiente, el día que cumplía 21 años, Sindarov volvió a ganar, y unas tablas en la partida 13 cerraron el match con una partida de sobra.",
+      "Había llegado como el primer jugador de Uzbekistán en un match por el título indiscutido, después de ganar la Copa del Mundo de 2025 y el Torneo de Candidatos de 2026. La bolsa era de 2,5 millones de dólares: 200.000 por cada partida ganada y el resto, a partes iguales."
     ],
     "en": [
-      "Javokhir Sindarov is the first player from Uzbekistan to reach a match for the undisputed title. He earned it in the 2026 candidates tournament, after winning the 2025 World Cup.",
-      "India, the United States and Cyprus also wanted to host them, but FIDE chose Geneva. Switzerland had not seen a title match since Kramnik and Leko in Brissago in 2004.",
-      "The purse is $2.5 million, and it is played over 14 slow games at most, with a rapid tiebreak if needed."
+      "After four draws, Sindarov won games 5 and 6 on consecutive days. In the second he gave up a rook for a knight and went 4–2 up.",
+      "Gukesh hit back in game 11 with a 68-move rook endgame. The next day, on his 21st birthday, Sindarov won again, and a draw in game 13 closed the match with a game to spare.",
+      "He had arrived as the first player from Uzbekistan in a match for the undisputed title, after winning the 2025 World Cup and the 2026 Candidates. The purse was $2.5 million: $200,000 for each game won and the rest split equally."
     ]
   },
   "sources": [
-    {
-      "label": "FIDE – Schedule, format and prize fund confirmed",
-      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
-    },
     {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
     },
     {
-      "label": "FIDE – Geneva to host the 2026 match",
-      "url": "https://www.fide.com/geneva-to-host-fide-world-championship-match-2026/"
+      "label": "FIDE – Schedule, format and prize fund confirmed",
+      "url": "https://www.fide.com/salesforce-fide-world-championship-match-2026-schedule-format-and-prize-fund-confirmed/"
     }
   ]
 }

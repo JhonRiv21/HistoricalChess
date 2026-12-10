@@ -1,0 +1,164 @@
+---
+// The great matches as a carousel: each slide is the duel, a short story and the results board.
+// Slides sit side by side in a scroll strip, so a swipe moves them too; the years above jump to any of them.
+import Duel from '../match/Duel.astro';
+import ResultsBoard from '../match/ResultsBoard.astro';
+import { FEATURED_MATCHES } from '../../data/featured';
+import { getMatches, matchUrl } from '../../lib/content';
+import { scoreRace } from '../../lib/match-view';
+import { pick, t, type Lang } from '../../i18n/ui';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const matches = await getMatches();
+const slides = FEATURED_MATCHES.map((item) => {
+  const match = matches.find((m) => m.id === item.id);
+  const race = match && scoreRace(match.data, match.id, lang);
+  if (!match || !race) throw new Error(`Featured match not found: ${item.id}`);
+  const names = match.data.players.map((p) => p.short).join(' – ');
+  return { match, race, names, year: match.data.year, title: pick(item.title, lang), text: pick(item.text, lang) };
+});
+const total = String(slides.length);
+---
+
+<section class="featured" data-featured aria-roledescription={t(lang, 'featured.roledesc')} aria-labelledby="featured-label">
+  <div class="featured-head">
+    <h2 class="featured-label" id="featured-label">{t(lang, 'featured.label')}</h2>
+    <ol class="featured-years" data-featured-years>
+      {slides.map((s, i) => (
+        <li>
+          <button type="button" class="featured-year" data-featured-go={i} aria-current={i === 0 ? 'true' : undefined}>
+            {s.year}<span class="visually-hidden">, {s.names}</span>
+          </button>
+        </li>
+      ))}
+    </ol>
+    <div class="featured-arrows">
+      <button type="button" class="ctrl featured-play" data-featured-play aria-label={t(lang, 'featured.pause')} data-label-play={t(lang, 'featured.play')} data-label-pause={t(lang, 'featured.pause')}>
+        <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12" /></svg>
+        <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" /></svg>
+      </button>
+      <button type="button" class="ctrl" data-featured-step="-1" aria-label={t(lang, 'featured.prev')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-7 6 7 6" /></svg></button>
+      <button type="button" class="ctrl" data-featured-step="1" aria-label={t(lang, 'featured.next')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l7 6-7 6" /></svg></button>
+    </div>
+  </div>
+  <div class="featured-track" data-featured-track>
+    {slides.map((s, i) => (
+      <div class="featured-slide" data-featured-slide role="group" aria-roledescription={t(lang, 'featured.slideRole')} aria-label={`${t(lang, 'featured.slide').replace('{n}', String(i + 1)).replace('{total}', total)}: ${s.title}`} inert={i > 0}>
+        <Duel {lang} match={s.match} eager={i === 0} />
+        <div class="section">
+          <div class="section-split">
+            <h3 class="section-title">{s.title}</h3>
+            <div class="section-side">
+              <p>{s.text}</p>
+              <a class="btn" href={matchUrl(lang, s.match.id)}>{t(lang, 'featured.cta').replace('{year}', String(s.year))}</a>
+            </div>
+          </div>
+          <ResultsBoard {lang} a={s.race.a.short} b={s.race.b.short} games={s.race.games} label={t(lang, 'match.progress')} />
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+
+<script>
+  // Buttons scroll the strip to a slide; the strip's position decides which slide is current, so swipes and
+  // buttons stay in step. While a button-driven scroll runs, the slides it passes are not marked current.
+  // Slides advance on their own every INTERVAL ms: the timer stops with the pause button, under keyboard focus
+  // and off screen, and starts paused when the reader asked for reduced motion. Hidden slides are inert.
+  const INTERVAL = 7000;
+  let teardown: (() => void)[] = [];
+
+  function setup() {
+    for (const root of document.querySelectorAll<HTMLElement>('[data-featured]')) {
+      const track = root.querySelector<HTMLElement>('[data-featured-track]')!;
+      const years = root.querySelector<HTMLElement>('[data-featured-years]')!;
+      const slides = [...root.querySelectorAll<HTMLElement>('[data-featured-slide]')];
+      const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-featured-go]')];
+      const [prev, next] = root.querySelectorAll<HTMLButtonElement>('[data-featured-step]');
+      const play = root.querySelector<HTMLButtonElement>('[data-featured-play]')!;
+      const reduced = () => document.documentElement.dataset.motion === 'reduced' || matchMedia('(prefers-reduced-motion: reduce)').matches;
+      root.style.setProperty('--interval', `${INTERVAL}ms`);
+      let current = 0;
+      let target = -1;
+      let playing = !reduced();
+      let held = false;
+      let visible = false;
+      let timer = 0;
+      let remaining = INTERVAL;
+      let startedAt = 0;
+
+      const running = () => playing && !held && visible && !document.hidden;
+      const stopClock = () => {
+        if (timer) remaining -= performance.now() - startedAt;
+        clearTimeout(timer);
+        timer = 0;
+      };
+      const sync = () => {
+        stopClock();
+        root.classList.toggle('is-playing', playing);
+        root.classList.toggle('is-held', playing && !running());
+        play.setAttribute('aria-label', (playing ? play.dataset.labelPause : play.dataset.labelPlay)!);
+        if (!running()) return;
+        startedAt = performance.now();
+        timer = window.setTimeout(() => { timer = 0; go(current + 1); }, Math.max(remaining, 0));
+      };
+      const show = (index: number) => {
+        if (index === current) return;
+        current = index;
+        slides.forEach((slide, i) => { slide.inert = i !== index; });
+        tabs.forEach((tab, i) => (i === index ? tab.setAttribute('aria-current', 'true') : tab.removeAttribute('aria-current')));
+        const tab = tabs[index]!.parentElement!;
+        if (tab.offsetLeft < years.scrollLeft || tab.offsetLeft + tab.offsetWidth > years.scrollLeft + years.clientWidth) {
+          years.scrollTo({ left: tab.offsetLeft - years.clientWidth / 2 + tab.offsetWidth / 2, behavior: reduced() ? 'auto' : 'smooth' });
+        }
+        stopClock();
+        remaining = INTERVAL;
+        sync();
+      };
+      const go = (index: number) => {
+        const wrapped = (index + slides.length) % slides.length;
+        // Back to the start in one jump instead of sliding past every match.
+        const jump = reduced() || Math.abs(wrapped - index) > 0;
+        target = jump ? -1 : wrapped;
+        track.scrollTo({ left: wrapped * track.clientWidth, behavior: jump ? 'auto' : 'smooth' });
+        show(wrapped);
+      };
+      const onScroll = () => {
+        const index = Math.round(track.scrollLeft / track.clientWidth);
+        if (target >= 0) {
+          if (Math.abs(track.scrollLeft - target * track.clientWidth) > 2) return;
+          target = -1;
+        }
+        show(index);
+      };
+
+      tabs.forEach((tab, i) => tab.addEventListener('click', () => go(i)));
+      prev!.addEventListener('click', () => go(current - 1));
+      next!.addEventListener('click', () => go(current + 1));
+      play.addEventListener('click', () => { playing = !playing; remaining = INTERVAL; sync(); });
+      track.addEventListener('scroll', onScroll, { passive: true });
+      track.addEventListener('scrollend', () => { target = -1; onScroll(); });
+      // A swipe or a wheel takes over from a scroll started by a button.
+      for (const type of ['pointerdown', 'wheel', 'touchstart'] as const) track.addEventListener(type, () => { target = -1; }, { passive: true });
+      // Keyboard focus on a slide or a year holds the carousel; the play button itself never does.
+      const holdFor = (el: Element | null) => !!el && root.contains(el) && el !== play && el.matches(':focus-visible');
+      root.addEventListener('focusin', (event) => { held = holdFor(event.target as Element); sync(); });
+      root.addEventListener('focusout', (event) => { held = holdFor(event.relatedTarget as Element | null); sync(); });
+      document.addEventListener('visibilitychange', sync);
+      const seen = new IntersectionObserver(([entry]) => { visible = entry!.isIntersecting; sync(); }, { threshold: 0 });
+      seen.observe(track);
+      const resized = new ResizeObserver(() => track.scrollTo({ left: current * track.clientWidth }));
+      resized.observe(track);
+      teardown.push(() => {
+        clearTimeout(timer);
+        seen.disconnect();
+        resized.disconnect();
+        document.removeEventListener('visibilitychange', sync);
+      });
+      sync();
+    }
+  }
+  document.addEventListener('astro:page-load', setup);
+  document.addEventListener('astro:before-swap', () => { teardown.forEach((stop) => stop()); teardown = []; });
+</script>

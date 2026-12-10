@@ -84,6 +84,34 @@
   .duel-name { font-family: var(--font-display); font-size: min(1.875rem, 7cqi); letter-spacing: 0; font-weight: 800; line-height: 1; }
 }
 
+/* ---------- Great matches: a carousel of duels, picked by year ---------- */
+.featured { display: flex; flex-direction: column; min-width: 0; }
+.featured-head { display: flex; align-items: center; gap: 0.75rem 2rem; padding: 0.9rem var(--gutter); border-top: var(--rule) solid var(--ink); }
+.featured-label { font-family: var(--font-display); font-weight: 900; font-size: 2.25rem; line-height: 1; letter-spacing: 0; min-width: 0; overflow-wrap: break-word; }
+.featured-years { position: relative; flex: 1 1 0; min-width: 0; list-style: none; margin: 0; padding: 0; display: flex; gap: 0; overflow-x: auto; scrollbar-width: none; }
+.featured-year { min-height: 2.75rem; padding: 0.35rem 0.45rem; border: 2px solid transparent; background: none; font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; line-height: 1; letter-spacing: 0; color: var(--ink-2); }
+.featured-year:hover { color: var(--ink); border-color: var(--line-strong); }
+.featured-year { position: relative; }
+.featured-year[aria-current] { background: var(--ink); color: var(--bg); }
+/* While the carousel plays, a red bar fills under the current year until the next match. */
+.featured.is-playing .featured-year[aria-current]::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--accent); transform-origin: left; animation: featured-fill var(--interval, 7s) linear forwards; }
+.featured.is-held .featured-year[aria-current]::after { animation-play-state: paused; }
+@keyframes featured-fill { from { transform: scaleX(0); } }
+.featured-play .icon-play, .featured.is-playing .featured-play .icon-pause { display: block; }
+.featured-play .icon-pause, .featured.is-playing .featured-play .icon-play { display: none; }
+.featured-play .icon-play path { fill: currentColor; stroke: none; }
+.featured-year:focus-visible { outline-offset: -3px; }
+.featured-year[aria-current]:focus-visible { outline-color: var(--accent); }
+.featured-arrows { display: flex; gap: 0.5rem; }
+.featured-track { position: relative; display: flex; align-items: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+.featured-track::-webkit-scrollbar, .featured-years::-webkit-scrollbar { display: none; }
+.featured-slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+@media (max-width: 52rem) {
+  .featured-head { flex-wrap: wrap; }
+  .featured-arrows { margin-left: auto; }
+  .featured-years { order: 3; flex-basis: 100%; }
+}
+
 /* ---------- Results board ---------- */
 .results { display: flex; flex-direction: column; gap: 0.9rem; min-width: 0; }
 .results-scroll { overflow-x: auto; }

@@ -3,10 +3,11 @@
 import { Picture } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import NewsFeature from './NewsFeature.astro';
-import { championUrl } from '../../lib/champions';
+import { championUrl, reignLabel } from '../../lib/champions';
 import { photoAsset } from '../../lib/content';
 import { getNews, newsByChampion, newsIndexUrl, newsItem } from '../../lib/news';
-import { pick, t, type Lang } from '../../i18n/ui';
+import { breadcrumbLd } from '../../lib/seo';
+import { t, type Lang } from '../../i18n/ui';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -15,7 +16,7 @@ const [latest] = await getNews();
 const groups = await newsByChampion(lang);
 ---
 
-<BaseLayout {lang} title={t(lang, 'news.title')} description={t(lang, 'news.lede')} altPath={newsIndexUrl(other)}>
+<BaseLayout {lang} title={t(lang, 'news.title')} description={t(lang, 'news.lede')} altPath={newsIndexUrl(other)} schema={[breadcrumbLd(lang, Astro.site!, [{ name: t(lang, 'news.title'), path: newsIndexUrl(lang) }])]}>
   <div class="view">
     <section class="section">
       <div class="section-split">
@@ -26,7 +27,11 @@ const groups = await newsByChampion(lang);
     {latest && <NewsFeature {lang} item={await newsItem(latest, lang)} />}
     <section class="section">
       <nav class="news-jump" aria-label={t(lang, 'news.jump')}>
-        {groups.map(({ champion }) => <a href={`#${champion.id}`}>{champion.data.short}</a>)}
+        <ol>
+          {groups.map(({ champion }) => (
+            <li><a href={`#${champion.id}`}><strong>{champion.data.short}</strong><span>{reignLabel(champion, lang)}</span></a></li>
+          ))}
+        </ol>
       </nav>
       {groups.map(({ champion, photo, items }) => (
         <section class="news-group" id={champion.id} aria-labelledby={`news-${champion.id}`}>
@@ -34,7 +39,7 @@ const groups = await newsByChampion(lang);
             <span class="news-photo"><Picture src={photoAsset(photo.data.file)} formats={['avif', 'webp']} widths={[240, 420]} sizes="(max-width: 640px) 30vw, 16rem" alt="" style={`object-position:${photo.data.focus}`} /></span>
             <span>
               <h2 class="news-champion-name" id={`news-${champion.id}`}>{champion.data.short}</h2>
-              <span class="news-champion-reign">{t(lang, 'champion.title')} {pick(champion.data.reign, lang)}</span>
+              <span class="news-champion-reign">{reignLabel(champion, lang)}</span>
             </span>
           </a>
           <ul class="news-list">

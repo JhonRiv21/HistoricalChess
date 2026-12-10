@@ -21,6 +21,8 @@
 .viewer-graph { grid-area: graph; display: flex; flex-direction: column; gap: 0.6rem; min-width: 0; padding-top: 0.5rem; }
 .graph-title { font-size: 1.1875rem; }
 .viewer-status { padding: 1.25rem; border: 2px dashed var(--line-strong); color: var(--ink-2); }
+/* Room for the viewer while the analysis loads, a little under its final height, so what follows does not jump. */
+.viewer-status[aria-busy='true'] { min-height: 66rem; }
 .game-nav { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 0 var(--gutter) 3.5rem; }
 
 /* Player plates above (black) and below (white) the board. The chips use the piece colors on purpose. */
@@ -159,6 +161,7 @@
 
 /* ---------- Narrow columns (small screens or large text) ---------- */
 @container section (max-width: 50rem) {
+  .viewer-status[aria-busy='true'] { min-height: calc(100cqi + 70rem); }
   .viewer { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'board' 'controls' 'side' 'graph'; }
   .controls { margin-left: 0; }
   .key-move { margin-left: 0; }

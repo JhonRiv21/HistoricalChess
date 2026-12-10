@@ -287,6 +287,7 @@
     }
   ],
   "photos": [
+    "kramnik-2006-dortmund",
     "topalov-2005",
     "kramnik-2006",
     "topalov-2007",
@@ -332,6 +333,16 @@
     {
       "label": "Mark Weeks – World Chess Championship",
       "url": "https://www.mark-weeks.com/chess/a5a7uwix.htm"
+    }
+  ],
+  "portraits": [
+    {
+      "photo": "topalov-2005",
+      "focus": "50% 35%"
+    },
+    {
+      "photo": "kramnik-2006-dortmund",
+      "focus": "45% 28%"
     }
   ]
 }

@@ -2,10 +2,16 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import type { Lang } from '../i18n/ui';
+import { pick, t, type Lang } from '../i18n/ui';
 
 export type Champion = CollectionEntry<'champions'>;
 export type MemorialGame = Champion['data']['games'][number];
+
+/** Years as champion; an open reign ("2024–") reads "Since 2024". */
+export function reignLabel(champion: Champion, lang: Lang) {
+  const text = pick(champion.data.reign, lang);
+  return text.endsWith('–') ? `${t(lang, 'champion.since')} ${text.slice(0, -1)}` : text;
+}
 
 export async function getChampions() {
   return (await getCollection('champions')).sort((a, b) => a.data.order - b.data.order);

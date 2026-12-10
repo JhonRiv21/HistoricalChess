@@ -9,6 +9,7 @@ import { matchCard } from '../../lib/match-cards';
 import { newsAbout, newsItem } from '../../lib/news';
 import MatchCard from '../MatchCard.astro';
 import NewsCard from '../news/NewsCard.astro';
+import { breadcrumbLd, personLd, shareImage } from '../../lib/seo';
 import { pick, t, type Lang } from '../../i18n/ui';
 
 interface Props { lang: Lang; champion: Champion }
@@ -18,10 +19,15 @@ const other: Lang = lang === 'es' ? 'en' : 'es';
 const photo = await getEntry(d.photo);
 const titleMatches = await Promise.all((await getMatches()).filter((m) => d.matches.includes(m.id)).map((m) => matchCard(m, lang)));
 const news = await Promise.all((await newsAbout(champion.id)).map((n) => newsItem(n, lang)));
+const path = championUrl(lang, champion.id);
+const schema = [
+  personLd({ name: d.name, description: pick(d.bio, lang), path, site: Astro.site!, image: await shareImage(photo?.data.file), born: d.born, died: d.died, country: pick(d.country, lang), award: `${t(lang, 'seo.award')} (${pick(d.reign, lang)})` }),
+  breadcrumbLd(lang, Astro.site!, [{ name: t(lang, 'memorial.title'), path: championsUrl(lang) }, { name: d.name, path }]),
+];
 const lifespan = d.died ? `${d.born.slice(0, 4)}–${d.died.slice(0, 4)}` : `${t(lang, 'memorial.born')} ${d.born.slice(0, 4)}`;
 ---
 
-<BaseLayout {lang} title={d.name} description={pick(d.bio, lang)} altPath={championUrl(other, champion.id)}>
+<BaseLayout {lang} title={d.name} description={pick(d.bio, lang)} altPath={championUrl(other, champion.id)} photo={photo?.data.file} {schema}>
   <div class="view">
     <nav class="crumbs" aria-label="breadcrumb"><a href={championsUrl(lang)}>{t(lang, 'memorial.allChampions')}</a> / {d.short}</nav>
     <header class="champion-head">

@@ -45,6 +45,17 @@ npm run data:validate    # placeholders, score consistency, cross references
 npm run check:contrast   # color pairs of the four reading modes against WCAG 2.2
 ```
 
+### Deploy (Cloudflare Pages)
+
+Connect the GitHub repository in Cloudflare → Workers & Pages → Create → Pages, with:
+
+- Build command: `npm run build` · Output directory: `dist` (also in `wrangler.toml`)
+- Node: read from `.node-version`; no other variables are needed. Optional: `PUBLIC_UMAMI_WEBSITE_ID`.
+- Custom domain `historicalchess.com`, the value of `site` in `astro.config.mjs`.
+- In the domain's Security → Bots settings, leave AI crawlers allowed and turn off the managed robots.txt, so `public/robots.txt` is the one served.
+
+`public/_headers` sets long caching for hashed files and the security headers; `src/pages/404.astro` is served for unknown paths. Search and AI metadata: canonical and `hreflang` links, Open Graph and Twitter cards with a 1200×630 image per page, schema.org data (`src/lib/seo.ts`), `sitemap-index.xml`, `robots.txt` and `llms.txt`.
+
 ### Credits
 
 Games: pgnmentor.com and Lichess studies. Photos: Wikimedia Commons (Nationaal Archief / Anefo, Agence Rol and others), each with its license on the About page. Pieces: Cburnett, CC BY-SA 3.0, via cm-chessboard. Analysis: Stockfish. Opening names: Lichess chess-openings (CC0), in `data/openings/`.
@@ -95,6 +106,17 @@ npm run data:openings    # nombres de apertura por jugada, sin volver a correr e
 npm run data:validate    # marcadores pendientes, coherencia del marcador, referencias cruzadas
 npm run check:contrast   # pares de color de los cuatro modos de lectura contra WCAG 2.2
 ```
+
+### Despliegue (Cloudflare Pages)
+
+Conecta el repositorio de GitHub en Cloudflare → Workers & Pages → Create → Pages, con:
+
+- Comando de build: `npm run build` · Carpeta de salida: `dist` (también en `wrangler.toml`)
+- Node: lo toma de `.node-version`; no hace falta ninguna otra variable. Opcional: `PUBLIC_UMAMI_WEBSITE_ID`.
+- Dominio propio `historicalchess.com`, el mismo valor de `site` en `astro.config.mjs`.
+- En Security → Bots del dominio, deja permitidos los rastreadores de IA y apaga el robots.txt administrado, para que se sirva `public/robots.txt`.
+
+`public/_headers` fija la caché larga de los archivos con huella y las cabeceras de seguridad; `src/pages/404.astro` se sirve para rutas inexistentes. Metadatos para buscadores e IA: enlaces canónicos y `hreflang`, tarjetas de Open Graph y Twitter con una imagen de 1200×630 por página, datos de schema.org (`src/lib/seo.ts`), `sitemap-index.xml`, `robots.txt` y `llms.txt`.
 
 ### Créditos
 

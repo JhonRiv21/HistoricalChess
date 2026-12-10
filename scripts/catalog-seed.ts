@@ -132,5 +132,5 @@ export const SEED: SeedMatch[] = [
   m('2021-carlsen-nepomniachtchi', ['carlsen', 'nepomniachtchi'], 'carlsen', ['Dubái', 'Dubai']),
   m('2023-ding-nepomniachtchi', ['nepomniachtchi', 'ding'], 'ding', ['Astaná, Kazajistán', 'Astana, Kazakhstan'], { pgn: 'extra/WorldChamp2023-full.pgn' }),
   m('2024-gukesh-ding', ['ding', 'gukesh'], 'gukesh', ['Singapur', 'Singapore']),
-  { slug: '2026-gukesh-sindarov', year: 2026, kind: 'upcoming', era: 'unified', title: 'undisputed', players: ['gukesh', 'sindarov'], winner: null, site: { es: 'Cologny (Ginebra), Suiza', en: 'Cologny (Geneva), Switzerland' }, wikipedia: wiki('World_Chess_Championship_2026') },
+  m('2026-gukesh-sindarov', ['gukesh', 'sindarov'], 'sindarov', ['Cologny (Ginebra), Suiza', 'Cologny (Geneva), Switzerland'], { pgn: 'extra/WorldChamp2026.pgn' }),
 ];
