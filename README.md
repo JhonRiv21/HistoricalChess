@@ -11,7 +11,7 @@ Every World Chess Championship, from Steinitz–Zukertort (1886) to Gukesh–Sin
 - **Checked by hand, not copied.** Every match was checked against Wikipedia, Mark Weeks and Edward Winter. Wrong results in the source PGNs were corrected and annotated (for example, game 7 of Karpov–Korchnoi 1981 was a draw, not a Korchnoi win).
 - **Engine analysis precomputed.** About 1,100 games analyzed offline with Stockfish 17.1 at depth 18. Pages load a small JSON per game, with no engine running in the reader's browser.
 - **Readable for everyone.** Tournament-poster design with light and dark modes, high contrast in both, text size from 87.5 % to 150 %, wider spacing, a color-blind friendly board and figurine or letter notation. All color pairs meet WCAG 2.2 (`npm run check:contrast`).
-- **No ads, no sign-up, no cookies.** Anonymous, cookieless analytics with Umami (optional, see `.env.example`). YouTube players load only when the reader presses play.
+- **No ads, no sign-up, no cookies.** Anonymous, cookieless analytics with Umami, only on the public domain. YouTube players load only when the reader presses play.
 
 ### Stack
 
@@ -50,8 +50,8 @@ npm run check:contrast   # color pairs of the four reading modes against WCAG 2.
 Connect the GitHub repository in Cloudflare → Workers & Pages → Create → Pages, with:
 
 - Build command: `npm run build` · Output directory: `dist` (also in `wrangler.toml`)
-- Node: read from `.node-version`; no other variables are needed. Optional: `PUBLIC_UMAMI_WEBSITE_ID`.
-- Custom domain `historicalchess.com`, the value of `site` in `astro.config.mjs`.
+- Node: read from `.node-version`; no variables are needed (the Umami website id is in `src/data/site.ts`).
+- Custom domain `historical-chess.riverogz.com`, the value of `site` in `astro.config.mjs`.
 - In the domain's Security → Bots settings, leave AI crawlers allowed and turn off the managed robots.txt, so `public/robots.txt` is the one served.
 
 `public/_headers` sets long caching for hashed files and the security headers; `src/pages/404.astro` is served for unknown paths. Search and AI metadata: canonical and `hreflang` links, Open Graph and Twitter cards with a 1200×630 image per page, schema.org data (`src/lib/seo.ts`), `sitemap-index.xml`, `robots.txt` and `llms.txt`.
@@ -73,7 +73,7 @@ Todos los campeonatos del mundo de ajedrez, de Steinitz–Zukertort (1886) a Guk
 - **Revisado a mano, no copiado.** Cada match se revisó contra Wikipedia, Mark Weeks y Edward Winter. Los resultados equivocados de los PGN de origen se corrigieron y quedaron anotados (por ejemplo, la partida 7 de Karpov–Korchnoi 1981 fue tablas, no victoria de Korchnoi).
 - **Análisis de motor precalculado.** Unas 1.100 partidas analizadas con Stockfish 17.1 a profundidad 18. Cada página carga un JSON pequeño por partida; el navegador del lector no corre ningún motor.
 - **Legible para todos.** Diseño de cartel de torneo con modo claro y oscuro, alto contraste en los dos, tamaño de texto de 87,5 % a 150 %, espaciado amplio, tablero apto para daltonismo y notación con figuras o letras. Todos los pares de color cumplen WCAG 2.2 (`npm run check:contrast`).
-- **Sin anuncios, registro ni cookies.** Medición anónima y sin cookies con Umami (opcional, ver `.env.example`). El reproductor de YouTube carga solo cuando el lector le da reproducir.
+- **Sin anuncios, registro ni cookies.** Medición anónima y sin cookies con Umami, solo en el dominio público. El reproductor de YouTube carga solo cuando el lector le da reproducir.
 
 ### Tecnología
 
@@ -112,8 +112,8 @@ npm run check:contrast   # pares de color de los cuatro modos de lectura contra 
 Conecta el repositorio de GitHub en Cloudflare → Workers & Pages → Create → Pages, con:
 
 - Comando de build: `npm run build` · Carpeta de salida: `dist` (también en `wrangler.toml`)
-- Node: lo toma de `.node-version`; no hace falta ninguna otra variable. Opcional: `PUBLIC_UMAMI_WEBSITE_ID`.
-- Dominio propio `historicalchess.com`, el mismo valor de `site` en `astro.config.mjs`.
+- Node: lo toma de `.node-version`; no hace falta ninguna variable (el id del sitio en Umami está en `src/data/site.ts`).
+- Dominio propio `historical-chess.riverogz.com`, el mismo valor de `site` en `astro.config.mjs`.
 - En Security → Bots del dominio, deja permitidos los rastreadores de IA y apaga el robots.txt administrado, para que se sirva `public/robots.txt`.
 
 `public/_headers` fija la caché larga de los archivos con huella y las cabeceras de seguridad; `src/pages/404.astro` se sirve para rutas inexistentes. Metadatos para buscadores e IA: enlaces canónicos y `hreflang`, tarjetas de Open Graph y Twitter con una imagen de 1200×630 por página, datos de schema.org (`src/lib/seo.ts`), `sitemap-index.xml`, `robots.txt` y `llms.txt`.

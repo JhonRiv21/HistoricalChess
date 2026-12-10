@@ -4,7 +4,7 @@ import svelte from '@astrojs/svelte';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://historicalchess.com',
+  site: 'https://historical-chess.riverogz.com',
   output: 'static',
   // The site root only sends readers to /es/ or /en/, so it stays out of the sitemap.
   integrations: [svelte(), sitemap({ filter: (page) => new URL(page).pathname !== '/' })],

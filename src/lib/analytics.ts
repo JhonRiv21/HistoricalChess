@@ -1,5 +1,5 @@
 // Cookieless analytics (Umami). Every call is a no-op when the script is not loaded: local development,
-// a missing PUBLIC_UMAMI_WEBSITE_ID, blockers, or readers with Do Not Track on.
+// any domain other than the site's (previews), blockers, or readers with Do Not Track on.
 type EventData = Record<string, string | number | boolean>;
 
 declare global {

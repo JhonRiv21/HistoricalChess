@@ -10,7 +10,7 @@ import '../styles/viewer.css';
 import A11yPanel from '../components/A11yPanel.svelte';
 import LangSwitch from '../components/LangSwitch.astro';
 import { t, type Lang } from '../i18n/ui';
-import { CONTACT_EMAIL } from '../data/site';
+import { CONTACT_EMAIL, UMAMI_WEBSITE_ID } from '../data/site';
 import { championsUrl } from '../lib/champions';
 import { newsIndexUrl } from '../lib/news';
 import { ClientRouter } from 'astro:transitions';
@@ -38,7 +38,6 @@ const other: Lang = lang === 'es' ? 'en' : 'es';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const alternate = new URL(altPath, Astro.site);
 const pageTitle = title === t(lang, 'site.name') ? title : `${title} | ${t(lang, 'site.name')}`;
-const umamiId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID;
 const site = Astro.site!;
 const isHome = Astro.url.pathname === `/${lang}/`;
 const image = new URL(await shareImage(photo), site);
@@ -76,8 +75,8 @@ const inSection = (url: string) => (Astro.url.pathname.startsWith(url) ? 'true' 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <Font cssVariable="--font-display" preload={[{ subset: 'latin' }]} />
     <Font cssVariable="--font-body" preload={[{ subset: 'latin' }]} />
-    {import.meta.env.PROD && umamiId && (
-      <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id={umamiId} data-do-not-track="true"></script>
+    {import.meta.env.PROD && (
+      <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id={UMAMI_WEBSITE_ID} data-domains={site.hostname} data-do-not-track="true"></script>
     )}
     <script is:inline>
       // Apply saved reading preferences before first paint (same keys as src/lib/settings.svelte.ts).
