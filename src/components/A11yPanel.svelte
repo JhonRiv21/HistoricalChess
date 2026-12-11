@@ -48,7 +48,7 @@
   const step = (dir: number) => updateSettings({ scale: TEXT_SCALES[Math.max(0, Math.min(TEXT_SCALES.length - 1, scaleIndex + dir))]! });
 </script>
 
-<button type="button" class="btn a11y-open" aria-haspopup="dialog" onclick={() => sheet.showModal()}>
+<button type="button" class="btn a11y-open" aria-haspopup="dialog" data-track="a11y_open" onclick={() => sheet.showModal()}>
   <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="1.8" /><path d="M5 8.5l7 1.5 7-1.5M12 10v5M12 15l-3.5 6M12 15l3.5 6" /></svg>
   <span>{copy.open}</span>
 </button>

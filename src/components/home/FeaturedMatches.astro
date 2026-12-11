@@ -27,7 +27,7 @@ const total = String(slides.length);
     <ol class="featured-years" data-featured-years>
       {slides.map((s, i) => (
         <li>
-          <button type="button" class="featured-year" data-featured-go={i} aria-current={i === 0 ? 'true' : undefined}>
+          <button type="button" class="featured-year" data-featured-go={i} data-track="carousel_year" data-track-match={s.match.id} aria-current={i === 0 ? 'true' : undefined}>
             {s.year}<span class="visually-hidden">, {s.names}</span>
           </button>
         </li>
@@ -51,7 +51,7 @@ const total = String(slides.length);
             <h3 class="section-title">{s.title}</h3>
             <div class="section-side">
               <p>{s.text}</p>
-              <a class="btn" href={matchUrl(lang, s.match.id)}>{t(lang, 'featured.cta').replace('{year}', String(s.year))}</a>
+              <a class="btn" href={matchUrl(lang, s.match.id)} data-track="carousel_open" data-track-match={s.match.id}>{t(lang, 'featured.cta').replace('{year}', String(s.year))}</a>
             </div>
           </div>
           <ResultsBoard {lang} a={s.race.a.short} b={s.race.b.short} games={s.race.games} label={t(lang, 'match.progress')} />

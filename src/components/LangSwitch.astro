@@ -7,7 +7,7 @@ interface Props { lang: Lang; other: Lang; href: string }
 const { lang, other, href } = Astro.props;
 ---
 
-<a class="lang-switch" {href} hreflang={other} data-lang={other} data-umami-event="language" data-umami-event-to={other}>
+<a class="lang-switch" {href} hreflang={other} data-lang={other} data-track="language" data-track-to={other}>
   <span class="visually-hidden">{t(lang, 'lang.switch')}</span>
   <span class="lang-option" aria-hidden="true">ES</span>
   <span class="lang-option" aria-hidden="true">EN</span>

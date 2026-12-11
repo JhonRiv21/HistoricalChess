@@ -13,8 +13,8 @@ const { lang, item } = Astro.props;
   <div class="news-photo"><Picture src={photoAsset(item.photo.data.file)} formats={['avif', 'webp']} widths={[420, 720, 1080]} sizes="(max-width: 820px) 100vw, 50vw" alt="" style={`object-position:${item.photo.data.focus}`} /></div>
   <div class="news-feature-copy">
     <p class="news-year">{item.year}</p>
-    <h2 class="news-headline"><a href={item.href}>{item.title}</a></h2>
+    <h2 class="news-headline"><a href={item.href} data-track="news_open" data-track-news={item.id}>{item.title}</a></h2>
     <p class="lede">{item.lead}</p>
-    <a class="btn" href={item.href} aria-label={`${t(lang, 'news.read')}: ${item.title}`}>{t(lang, 'news.read')}</a>
+    <a class="btn" href={item.href} data-track="news_open" data-track-news={item.id} aria-label={`${t(lang, 'news.read')}: ${item.title}`}>{t(lang, 'news.read')}</a>
   </div>
 </article>

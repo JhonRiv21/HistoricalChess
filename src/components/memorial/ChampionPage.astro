@@ -79,7 +79,7 @@ const lifespan = d.died ? `${d.born.slice(0, 4)}–${d.died.slice(0, 4)}` : `${t
       <h2 class="section-title">{t(lang, 'match.sources')}</h2>
       <ul class="credits-list">
         {[...d.sources, ...d.games.flatMap((g) => g.sources)].filter((s, i, all) => all.findIndex((x) => x.url === s.url) === i)
-          .map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.label}</a></li>)}
+          .map((s) => <li><a href={s.url} target="_blank" rel="noopener" data-track="source_open" data-track-site={new URL(s.url).hostname}>{s.label}</a></li>)}
       </ul>
     </section>
   </div>

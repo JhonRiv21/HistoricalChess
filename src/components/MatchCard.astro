@@ -6,7 +6,7 @@ interface Props { card: Awaited<ReturnType<typeof matchCard>> }
 const { card } = Astro.props;
 ---
 
-<a class="match-card" href={card.href}>
+<a class="match-card" href={card.href} data-track="match_open" data-track-match={card.id}>
   <span class:list={['match-card-media', { 'is-split': card.cover.length > 1, 'is-empty': !card.cover.length }]}>
     {!card.cover.length && card.names.map((name) => <span class="match-card-name">{name}</span>)}
     {card.cover.map((img) => (

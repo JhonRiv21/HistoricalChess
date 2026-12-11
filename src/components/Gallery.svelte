@@ -94,7 +94,7 @@
     {#if current}
       <div class="lightbox-text">
         <p class="lightbox-caption">{current.caption}</p>
-        <p class="lightbox-credit">{current.credit} · <a href={current.sourceUrl} target="_blank" rel="noopener">Wikimedia Commons</a></p>
+        <p class="lightbox-credit">{current.credit} · <a href={current.sourceUrl} target="_blank" rel="noopener" data-track="source_open" data-track-site="commons.wikimedia.org">Wikimedia Commons</a></p>
       </div>
     {/if}
   </dialog>

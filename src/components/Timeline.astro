@@ -59,7 +59,7 @@ const eras = ERAS.map((era) => {
             {list.map((c) => (
               <li class:list={['tl-item', { 'is-upcoming': c.upcoming }]} id={`y-${c.id}`} style={`--gap:${Math.min(c.gap, 12)}`}>
                 {c.gapNote && <span class="tl-gap">{c.gapNote}</span>}
-                <a class="tl-link" href={c.href}>
+                <a class="tl-link" href={c.href} data-track="timeline_open" data-track-match={c.id}>
                   <span class="tl-year">{c.year}</span>
                   <span class="tl-node" aria-hidden="true"></span>
                   <span class="tl-card">

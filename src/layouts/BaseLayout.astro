@@ -106,6 +106,15 @@ const inSection = (url: string) => (Astro.url.pathname.startsWith(url) ? 'true' 
         if (!link) return;
         try { localStorage.setItem('historical-chess.lang', link.dataset.lang); } catch (error) { console.warn('Language preference not saved', error); }
       });
+      // Links and buttons marked data-track="event" send that event to Umami, with their data-track-* attributes as data.
+      // Not Umami's own data-umami-event: it holds a link until the event is sent, which turns the page swap into a full load.
+      document.addEventListener('click', (event) => {
+        const el = event.target instanceof Element && event.target.closest('[data-track]');
+        if (!el || !window.umami) return;
+        const data = {};
+        for (const [key, value] of Object.entries(el.dataset)) if (key.startsWith('track') && key !== 'track') data[key.slice(5).toLowerCase()] = value;
+        try { window.umami.track(el.dataset.track, data); } catch (error) { console.warn('Analytics event not sent', error); }
+      });
     </script>
     <ClientRouter fallback="animate" />
   </head>
@@ -114,9 +123,9 @@ const inSection = (url: string) => (Astro.url.pathname.startsWith(url) ? 'true' 
     <header class="site-head" transition:name="site-head" transition:animate="none">
       <a class="wordmark" href={`/${lang}/`}>{t(lang, 'site.name')}</a>
       <nav class="site-nav" aria-label={t(lang, 'nav.label')}>
-        <a href={`/${lang}/#timeline`}>{t(lang, 'nav.championships')}</a>
-        <a href={championsUrl(lang)} aria-current={inSection(championsUrl(lang))}>{t(lang, 'nav.champions')}</a>
-        <a href={newsIndexUrl(lang)} aria-current={inSection(newsIndexUrl(lang))}>{t(lang, 'nav.news')}</a>
+        <a href={`/${lang}/#timeline`} data-track="nav" data-track-to="championships">{t(lang, 'nav.championships')}</a>
+        <a href={championsUrl(lang)} aria-current={inSection(championsUrl(lang))} data-track="nav" data-track-to="champions">{t(lang, 'nav.champions')}</a>
+        <a href={newsIndexUrl(lang)} aria-current={inSection(newsIndexUrl(lang))} data-track="nav" data-track-to="news">{t(lang, 'nav.news')}</a>
       </nav>
       <div class="site-tools">
         <LangSwitch {lang} {other} href={altPath} />
@@ -128,8 +137,8 @@ const inSection = (url: string) => (Astro.url.pathname.startsWith(url) ? 'true' 
     </main>
     <footer class="site-foot">
       <nav class="foot-links" aria-label={t(lang, 'footer.label')}>
-        <a href={`/${lang}/${lang === 'es' ? 'sobre' : 'about'}/`}>{t(lang, 'nav.about')}</a>
-        <a href={`mailto:${CONTACT_EMAIL}`} data-umami-event="contact">{CONTACT_EMAIL}</a>
+        <a href={`/${lang}/${lang === 'es' ? 'sobre' : 'about'}/`} data-track="nav" data-track-to="about">{t(lang, 'nav.about')}</a>
+        <a href={`mailto:${CONTACT_EMAIL}`} data-track="contact">{CONTACT_EMAIL}</a>
       </nav>
       <p>{t(lang, 'footer.author')}</p>
       <p>{t(lang, 'footer.credits')}</p>

@@ -20,7 +20,7 @@ const forfeits = games.filter((g) => g.forfeit);
           <td></td>
           {games.map((g) => (
             <th scope="col">
-              {g.href ? <a href={g.href} aria-label={g.label}>{g.tag}</a> : <span>{g.tag}</span>}{g.forfeit && <span aria-hidden="true">*</span>}
+              {g.href ? <a href={g.href} aria-label={g.label} data-track="results_game" data-track-game={g.href}>{g.tag}</a> : <span>{g.tag}</span>}{g.forfeit && <span aria-hidden="true">*</span>}
             </th>
           ))}
         </tr>

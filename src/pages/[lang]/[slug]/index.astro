@@ -184,7 +184,7 @@ const schema = [
 
     <section class="section">
       <h2 class="section-title">{t(lang, 'match.sources')}</h2>
-      <ul class="credits-list">{d.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.label}</a></li>)}</ul>
+      <ul class="credits-list">{d.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener" data-track="source_open" data-track-site={new URL(s.url).hostname}>{s.label}</a></li>)}</ul>
     </section>
   </div>
 </BaseLayout>

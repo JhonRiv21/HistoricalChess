@@ -15,7 +15,7 @@ const champions = await Promise.all((await getChampions()).map(async (c) => ({ c
   <ol class="wall">
     {champions.map(({ champion: c, photo }) => (
       <li>
-        <a class="wall-tile" href={championUrl(lang, c.id)}>
+        <a class="wall-tile" href={championUrl(lang, c.id)} data-track="champion_open" data-track-champion={c.id}>
           <span class="wall-photo" transition:name={`champion-${c.id}`}>
             {photo && <Picture src={photoAsset(photo.data.file)} formats={['avif', 'webp']} widths={[240, 420, 640]} sizes="(max-width: 640px) 50vw, (max-width: 1000px) 25vw, 17vw" alt="" style={`object-position:${photo.data.focus}`} />}
           </span>

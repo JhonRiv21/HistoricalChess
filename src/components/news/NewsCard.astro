@@ -8,7 +8,7 @@ interface Props { item: NewsItem }
 const { item } = Astro.props;
 ---
 
-<a class="news-card" href={item.href}>
+<a class="news-card" href={item.href} data-track="news_open" data-track-news={item.id}>
   <span class="news-photo"><Picture src={photoAsset(item.photo.data.file)} formats={['avif', 'webp']} widths={[360, 640]} sizes="(max-width: 600px) 90vw, 30vw" alt="" style={`object-position:${item.photo.data.focus}`} /></span>
   <span class="news-year">{item.year}</span>
   <strong class="news-title">{item.title}</strong>
