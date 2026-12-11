@@ -1,4 +1,9 @@
-# Cloudflare Pages project. Build command: npm run build. Output: dist. Node comes from .node-version.
-name = "historical-chess"
-pages_build_output_dir = "./dist"
+# Cloudflare Worker serving the static build (Workers static assets). Build command: npm run build; deploy: npx wrangler deploy.
+# The name must match the Worker in the Cloudflare dashboard. Node comes from .node-version.
+name = "historicalchess"
 compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"

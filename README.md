@@ -45,11 +45,11 @@ npm run data:validate    # placeholders, score consistency, cross references
 npm run check:contrast   # color pairs of the four reading modes against WCAG 2.2
 ```
 
-### Deploy (Cloudflare Pages)
+### Deploy (Cloudflare Workers)
 
-Connect the GitHub repository in Cloudflare → Workers & Pages → Create → Pages, with:
+A Worker with static assets, no server code. Connect the GitHub repository in Cloudflare → Workers & Pages → Create → Import a repository, with:
 
-- Build command: `npm run build` · Output directory: `dist` (also in `wrangler.toml`)
+- Build command: `npm run build` · Deploy command: `npx wrangler deploy` (it serves `dist`, as `wrangler.toml` says; the Worker's name there must match the dashboard's)
 - Node: read from `.node-version`; no variables are needed (the Umami website id is in `src/data/site.ts`).
 - Custom domain `historical-chess.riverogz.com`, the value of `site` in `astro.config.mjs`.
 - In the domain's Security → Bots settings, leave AI crawlers allowed and turn off the managed robots.txt, so `public/robots.txt` is the one served.
@@ -107,11 +107,11 @@ npm run data:validate    # marcadores pendientes, coherencia del marcador, refer
 npm run check:contrast   # pares de color de los cuatro modos de lectura contra WCAG 2.2
 ```
 
-### Despliegue (Cloudflare Pages)
+### Despliegue (Cloudflare Workers)
 
-Conecta el repositorio de GitHub en Cloudflare → Workers & Pages → Create → Pages, con:
+Un Worker con archivos estáticos, sin código de servidor. Conecta el repositorio de GitHub en Cloudflare → Workers & Pages → Create → Import a repository, con:
 
-- Comando de build: `npm run build` · Carpeta de salida: `dist` (también en `wrangler.toml`)
+- Comando de build: `npm run build` · Comando de despliegue: `npx wrangler deploy` (sirve `dist`, como dice `wrangler.toml`; el nombre del Worker ahí debe ser el mismo del panel)
 - Node: lo toma de `.node-version`; no hace falta ninguna variable (el id del sitio en Umami está en `src/data/site.ts`).
 - Dominio propio `historical-chess.riverogz.com`, el mismo valor de `site` en `astro.config.mjs`.
 - En Security → Bots del dominio, deja permitidos los rastreadores de IA y apaga el robots.txt administrado, para que se sirva `public/robots.txt`.
