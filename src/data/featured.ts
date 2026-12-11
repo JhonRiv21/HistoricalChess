@@ -1,4 +1,4 @@
-// Matches in the home carousel. The latest championship opens it while it is news; then the classics, most important first.
+// Matches in the home carousel, most important first; 1972 always opens it.
 import type { Localized } from '../i18n/ui';
 
 export interface FeaturedMatch {
@@ -8,14 +8,6 @@ export interface FeaturedMatch {
 }
 
 export const FEATURED_MATCHES: FeaturedMatch[] = [
-  {
-    id: '2026-gukesh-sindarov',
-    title: { es: 'Ginebra, 2026', en: 'Geneva, 2026' },
-    text: {
-      es: 'Sindarov, de Uzbekistán, le ganó a Gukesh 7½–5½ y es el 19.º campeón del mundo. Le sobró una partida: el título fue suyo dos días después de cumplir 21 años.',
-      en: 'Uzbekistan’s Sindarov beat Gukesh 7½–5½ to become the 19th world champion. He had a game to spare: the title was his two days after he turned 21.',
-    },
-  },
   {
     id: '1972-fischer-spassky',
     title: { es: 'Reikiavik, 1972', en: 'Reykjavík, 1972' },
@@ -110,6 +102,14 @@ export const FEATURED_MATCHES: FeaturedMatch[] = [
     text: {
       es: 'Gukesh, de 18 años, fue el campeón más joven de la historia. Lo definió en la última partida, cuando Ding se equivocó en un final que parecía tablas.',
       en: 'Gukesh, 18, became the youngest champion in history. It came down to the last game, when Ding went wrong in an endgame that looked drawn.',
+    },
+  },
+  {
+    id: '2026-gukesh-sindarov',
+    title: { es: 'Ginebra, 2026', en: 'Geneva, 2026' },
+    text: {
+      es: 'Sindarov, de Uzbekistán, le ganó a Gukesh 7½–5½ y es el 19.º campeón del mundo. Le sobró una partida: el título fue suyo dos días después de cumplir 21 años.',
+      en: 'Uzbekistan’s Sindarov beat Gukesh 7½–5½ to become the 19th world champion. He had a game to spare: the title was his two days after he turned 21.',
     },
   },
 ];
