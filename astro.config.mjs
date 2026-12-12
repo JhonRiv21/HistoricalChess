@@ -36,6 +36,7 @@ export default defineConfig({
   i18n: {
     locales: ['es', 'en'],
     defaultLocale: 'es',
-    routing: { prefixDefaultLocale: true, redirectToDefaultLocale: true },
+    // The root is src/pages/index.astro, which picks the reader's language; Astro's own redirect page waits 2 s.
+    routing: { prefixDefaultLocale: true, redirectToDefaultLocale: false },
   },
 });

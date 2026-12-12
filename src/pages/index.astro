@@ -1,5 +1,8 @@
 ---
 // Site root: opens the reader's language (saved choice, then browser language), Spanish by default.
+// The redirect runs in <head>, before anything paints; the page is in the site's colors so there is no white flash,
+// and the two links are only seen without JavaScript.
+const url = (path: string) => new URL(path, Astro.site).href;
 ---
 
 <!doctype html>
@@ -8,20 +11,34 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Historical Chess</title>
-    <link rel="alternate" hreflang="es" href="/es/" />
-    <link rel="alternate" hreflang="en" href="/en/" />
+    <link rel="alternate" hreflang="es" href={url('/es/')} />
+    <link rel="alternate" hreflang="en" href={url('/en/')} />
+    <link rel="alternate" hreflang="x-default" href={url('/')} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script is:inline>
       let lang = 'es';
+      let dark = false;
       try {
         lang = localStorage.getItem('historical-chess.lang') || (navigator.language.toLowerCase().startsWith('es') ? 'es' : 'en');
+        const mode = JSON.parse(localStorage.getItem('historical-chess.reading') || '{}').mode;
+        dark = mode === 'dark' || (mode === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
       } catch (error) {
         lang = navigator.language.toLowerCase().startsWith('es') ? 'es' : 'en';
       }
+      if (dark) document.documentElement.classList.add('dark');
       location.replace(`/${lang === 'en' ? 'en' : 'es'}/`);
     </script>
     <noscript><meta http-equiv="refresh" content="0; url=/es/" /></noscript>
+    <style>
+      html { background: #e4ebf0; color: #14213d; color-scheme: light; }
+      html.dark { background: #101a33; color: #eef3f7; color-scheme: dark; }
+      body { margin: 0; min-height: 100vh; display: grid; place-content: center; gap: 1rem; text-align: center; font: 600 1.125rem/1.4 'Helvetica Neue', Arial, sans-serif; }
+      strong { font-size: 2rem; letter-spacing: -0.01em; }
+      a { color: inherit; }
+    </style>
   </head>
   <body>
+    <strong>Historical Chess</strong>
     <p><a href="/es/">Español</a> · <a href="/en/">English</a></p>
   </body>
 </html>
