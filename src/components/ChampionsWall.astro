@@ -6,18 +6,19 @@ import { championUrl, getChampions, reignLabel } from '../lib/champions';
 import { photoAsset } from '../lib/content';
 import type { Lang } from '../i18n/ui';
 
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+/** `lead`: the wall opens the page, so its first row loads first. */
+interface Props { lang: Lang; lead?: boolean }
+const { lang, lead = false } = Astro.props;
 const champions = await Promise.all((await getChampions()).map(async (c) => ({ champion: c, photo: await getEntry(c.data.photo) })));
 ---
 
 <div class="wall-frame">
   <ol class="wall">
-    {champions.map(({ champion: c, photo }) => (
+    {champions.map(({ champion: c, photo }, i) => (
       <li>
         <a class="wall-tile" href={championUrl(lang, c.id)} data-track="champion_open" data-track-champion={c.id}>
           <span class="wall-photo" transition:name={`champion-${c.id}`}>
-            {photo && <Picture src={photoAsset(photo.data.file)} formats={['avif', 'webp']} widths={[240, 420, 640]} sizes="(max-width: 640px) 50vw, (max-width: 1000px) 25vw, 17vw" alt="" style={`object-position:${photo.data.focus}`} />}
+            {photo && <Picture src={photoAsset(photo.data.file)} formats={['avif', 'webp']} widths={[240, 420, 640]} sizes="(max-width: 640px) 50vw, (max-width: 1000px) 25vw, 17vw" alt="" style={`object-position:${photo.data.focus}`} priority={lead && i < 2} />}
           </span>
           <span class="wall-text">
             <span class="wall-order">{c.data.order}</span>

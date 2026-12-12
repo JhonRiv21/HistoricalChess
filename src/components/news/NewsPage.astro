@@ -33,7 +33,7 @@ const schema = [
     <nav class="crumbs" aria-label="breadcrumb"><a href={newsIndexUrl(lang)}>{t(lang, 'news.all')}</a> / <a href={`${newsIndexUrl(lang)}#${lead.id}`}>{lead.data.short}</a> / {item.year}</nav>
     <article>
       <header class="news-feature is-page">
-        <div class="news-photo"><Picture src={photoAsset(item.photo.data.file)} formats={['avif', 'webp']} widths={[420, 720, 1080]} sizes="(max-width: 820px) 100vw, 50vw" alt={pick(item.photo.data.alt, lang)} style={`object-position:${item.photo.data.focus}`} loading="eager" /></div>
+        <div class="news-photo"><Picture src={photoAsset(item.photo.data.file)} formats={['avif', 'webp']} widths={[420, 720, 1080]} sizes="(max-width: 820px) 100vw, 50vw" alt={pick(item.photo.data.alt, lang)} style={`object-position:${item.photo.data.focus}`} priority /></div>
         <div class="news-feature-copy">
           <p class="news-year">{item.year}</p>
           <h1 class="news-headline">{item.title}</h1>

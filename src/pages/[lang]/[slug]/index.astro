@@ -55,10 +55,10 @@ const schema = [
   <div class="view view-match">
     <nav class="crumbs" aria-label="breadcrumb"><a href={`/${lang}/#y-${slug}`}>{t(lang, 'match.crumbs')}</a> / {d.year}</nav>
 
-    <Duel {lang} {match} />
+    <Duel {lang} {match} priority />
     {solo && (
       <div class="duel is-solo is-decided">
-        <div class="duel-photo is-a is-won"><Picture src={photoAsset(solo.photo.data.file)} formats={['avif', 'webp']} widths={[420, 720, 1080]} sizes="50vw" alt={pick(solo.photo.data.alt, lang)} style={`object-position:${solo.focus}`} loading="eager" /></div>
+        <div class="duel-photo is-a is-won"><Picture src={photoAsset(solo.photo.data.file)} formats={['avif', 'webp']} widths={[420, 720, 1080]} sizes="50vw" alt={pick(solo.photo.data.alt, lang)} style={`object-position:${solo.focus}`} priority /></div>
         <div class="duel-band is-b is-won"><p class="duel-player"><strong class="duel-name">{verdict(d, lang)}</strong></p></div>
       </div>
     )}

@@ -5,8 +5,9 @@ import { photoAsset, type Match } from '../../lib/content';
 import { duel } from '../../lib/duel';
 import { pick, type Lang } from '../../i18n/ui';
 
-interface Props { lang: Lang; match: Match; eager?: boolean }
-const { lang, match, eager = true } = Astro.props;
+/** `priority` is for the page's main picture; `eager` only skips lazy loading. */
+interface Props { lang: Lang; match: Match; eager?: boolean; priority?: boolean }
+const { lang, match, eager = false, priority = false } = Astro.props;
 const sides = await duel(match, lang);
 const decided = sides?.some((side) => side.won);
 ---
@@ -16,7 +17,7 @@ const decided = sides?.some((side) => side.won);
     {sides.map((side, i) => (
       <div class:list={['duel-photo', i ? 'is-b' : 'is-a', { 'is-won': side.won }]}>
         {side.shot
-          ? <Picture src={photoAsset(side.shot.photo.data.file)} formats={['avif', 'webp']} widths={[420, 720, 1080]} sizes="(min-width: 1536px) 768px, 50vw" alt={pick(side.shot.photo.data.alt, lang)} style={`object-position:${side.shot.focus}${side.shot.zoom ? `;transform:scale(${side.shot.zoom});transform-origin:${side.shot.focus}` : ''}`} loading={eager ? 'eager' : 'lazy'} />
+          ? <Picture src={photoAsset(side.shot.photo.data.file)} formats={['avif', 'webp']} widths={[420, 720, 1080]} sizes="(min-width: 1536px) 768px, 50vw" alt={pick(side.shot.photo.data.alt, lang)} style={`object-position:${side.shot.focus}${side.shot.zoom ? `;transform:scale(${side.shot.zoom});transform-origin:${side.shot.focus}` : ''}`} {...(priority ? { priority } : { loading: eager ? 'eager' : 'lazy' })} />
           : <span class="duel-missing" aria-hidden="true">{side.short}</span>}
       </div>
     ))}
