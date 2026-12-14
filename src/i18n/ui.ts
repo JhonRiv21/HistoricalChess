@@ -170,6 +170,8 @@ const ui = {
   },
 
   'footer.label': { es: 'Información del sitio', en: 'Site information' },
+  'footer.portfolio': { es: 'Creado por Jhon Rivero', en: 'Built by Jhon Rivero' },
+  'footer.repo': { es: 'Código en GitHub', en: 'Code on GitHub' },
   'footer.author': {
     es: '© 2026 Jhon Rivero. Todos los derechos reservados, salvo las fotos y las piezas, que conservan su propia licencia.',
     en: '© 2026 Jhon Rivero. All rights reserved, except the photos and the chess pieces, which keep their own licenses.',

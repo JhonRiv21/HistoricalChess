@@ -40,7 +40,7 @@ const schema = [breadcrumbLd(lang, Astro.site!, [{ name: matchName, path: matchU
           {label}, {pick(d.site, lang)}{game.date && `, ${formatDate(game.date, lang)}`}. {resultLabel(d, game, lang)}{game.eco && ` (${game.eco})`}.
           {game.note && ` ${pick(game.note, lang)}`}
         </p>
-        <p class="section-sub">{t(lang, 'viewer.keys')}</p>
+        <p class="section-sub keys-hint">{t(lang, 'viewer.keys')}</p>
       </div>
       <GameViewer client:load src={analysisPath(match.id, game.round)} {lang}
         white={white?.short ?? game.white} black={black?.short ?? game.black}

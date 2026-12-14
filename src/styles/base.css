@@ -52,6 +52,8 @@ main { display: block; }
 .section-head { display: flex; flex-direction: column; gap: 0.6rem; }
 .section-sub, .lede { color: var(--ink-2); max-width: 65ch; }
 .lede { color: var(--ink); font-size: 1.1875rem; }
+/* Touch screens have no arrow keys: the buttons under the board do the same. */
+@media (hover: none) and (pointer: coarse) { .keys-hint { display: none; } }
 /* Title on the left, text on the right, stacked when there is no room. */
 .section-split { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 1rem 3.5rem; }
 .section-split > :first-child { flex: 1 1 20rem; min-width: 0; max-width: 100%; }

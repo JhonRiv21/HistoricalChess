@@ -10,7 +10,7 @@ import '../styles/viewer.css';
 import A11yPanel from '../components/A11yPanel.svelte';
 import LangSwitch from '../components/LangSwitch.astro';
 import { t, type Lang } from '../i18n/ui';
-import { CONTACT_EMAIL, UMAMI_WEBSITE_ID } from '../data/site';
+import { CONTACT_EMAIL, PORTFOLIO_URL, REPO_URL, UMAMI_WEBSITE_ID } from '../data/site';
 import { championsUrl } from '../lib/champions';
 import { newsIndexUrl } from '../lib/news';
 import { ClientRouter } from 'astro:transitions';
@@ -138,6 +138,8 @@ const inSection = (url: string) => (Astro.url.pathname.startsWith(url) ? 'true' 
     <footer class="site-foot">
       <nav class="foot-links" aria-label={t(lang, 'footer.label')}>
         <a href={`/${lang}/${lang === 'es' ? 'sobre' : 'about'}/`} data-track="nav" data-track-to="about">{t(lang, 'nav.about')}</a>
+        <a href={PORTFOLIO_URL} target="_blank" rel="noopener" data-track="portfolio">{t(lang, 'footer.portfolio')}</a>
+        <a href={REPO_URL} target="_blank" rel="noopener" data-track="repo">{t(lang, 'footer.repo')}</a>
         <a href={`mailto:${CONTACT_EMAIL}`} data-track="contact">{CONTACT_EMAIL}</a>
       </nav>
       <p>{t(lang, 'footer.author')}</p>

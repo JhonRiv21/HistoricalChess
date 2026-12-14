@@ -106,7 +106,7 @@ const schema = [
       <section class="section" id="partida">
         <div class="section-head">
           <h2 class="section-title">{t(lang, 'match.featured')}: {gameLabel(d, featuredGame, lang).toLowerCase()}</h2>
-          <p class="section-sub">{playerOf(d, featuredGame.white)?.short} – {playerOf(d, featuredGame.black)?.short}, {featuredGame.result.replace('1/2-1/2', '½–½')}. {t(lang, 'viewer.keys')}</p>
+          <p class="section-sub">{playerOf(d, featuredGame.white)?.short} – {playerOf(d, featuredGame.black)?.short}, {featuredGame.result.replace('1/2-1/2', '½–½')}. <span class="keys-hint">{t(lang, 'viewer.keys')}</span></p>
         </div>
         <GameViewer client:visible src={analysisPath(slug, featuredGame.round)} {lang}
           white={playerOf(d, featuredGame.white)?.short ?? featuredGame.white}
